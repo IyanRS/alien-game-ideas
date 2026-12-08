@@ -445,10 +445,32 @@ it into play. At about 40% of the signal in the hard setting, a 9B model still i
 The next step is a stronger picker (Claude) on the same harness. The 74th-percentile check is a cheap first
 read on any new picker, before the full run.
 
-`--llm claude-haiku-5-5` (or any `claude-*` model) runs both pickers through the Claude API (`ant auth login` or `ANTHROPIC_API_KEY`
-first; `--effort` sets thinking depth, default medium). Answers go into the same cache under the model's
-name, and the run reports the tokens it used. A run with no siblings hidden is about 830 calls of 1–2k
-input tokens each. The drop-3 and drop-8 runs reuse the genre/mechanic picks and add about 420 calls each.
+### Claude Haiku as the picker
+
+`--llm claude-haiku-5-5` (or any `claude-*` model) runs both pickers through the Claude API (`ant auth login`
+or `ANTHROPIC_API_KEY` first; `--effort` sets thinking depth, default medium). Answers go into the same cache
+under the model's name, and the run reports the tokens it used. Results: `bridge_haiku.json`,
+`bridge_haiku_drop3.json`, `bridge_haiku_drop8.json`. All three runs together were 1,678 calls, 3.57M input
+and 0.68M output tokens, about $0.70.
+
+Set-level AUC, qwen → Haiku (story-form Spearman in brackets):
+
+| hidden closest siblings | knn | llm | llm-form | llm+llm-form |
+|---|---|---|---|---|
+| 0 | 0.608 (0.58) | 0.625 → **0.657** (0.66) | 0.628 → 0.651 (0.62) | 0.632 → **0.660** (**0.69**) |
+| 3 | 0.571 (0.43) | 0.595 → 0.629 (0.56) | 0.604 → 0.629 (0.55) | 0.604 → **0.633** (**0.61**) |
+| 8 | 0.537 (0.25) | 0.566 → 0.605 (0.43) | 0.586 → 0.609 (0.47) | 0.582 → **0.610** (**0.50**) |
+
+- **Haiku beats qwen everywhere, by 0.02–0.04 AUC.** With 8 siblings hidden, `llm+llm-form` recovers 51% of
+  the reachable gap (qwen's best: 40%, kNN: 17%).
+- **Its genre and mechanic picks are sharper:** 84th percentile of true pair scores, against qwen's 74th.
+- **The same-facet picker gains most.** It went from qwen's weakest predictor to level with `llm-form`, and
+  the two now add up. Pair by pair, Haiku's `llm` agrees with the full model far better than qwen's did
+  (Spearman 0.43 against 0.27 at drop 8).
+- Outside subjects: Haiku's genre picks fix the two that qwen got wrong (khipu: Logic, Puzzle, Investigation,
+  Resource Management, Management; nomad mail: Investigation, Conversation, Inventory Management, Sandbox,
+  Time Management) and keep the good ones (bell-ringing: Rhythm, Music-Based Procedural Generation, ...).
+  Its same-facet picks still lean on "working an everyday job".
 
 The embedding cache (`data/llm/atom_embeddings.json`, ~20 MB) is not committed; LM Studio rebuilds it in
 under a minute.

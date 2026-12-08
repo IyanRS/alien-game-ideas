@@ -1,0 +1,204 @@
+{
+  "text": "definition",
+  "model": "text-embedding-nomic-embed-text-v1.5",
+  "k": 10,
+  "alpha": 1.0,
+  "drop_near": 0,
+  "hidden_atoms": 417,
+  "pairs": {
+    "facet mean": {
+      "all": 0.168,
+      "story-form": 0.089,
+      "story-story": 0.165,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    },
+    "knn": {
+      "all": 0.608,
+      "story-form": 0.583,
+      "story-story": 0.614,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    },
+    "ridge": {
+      "all": 0.513,
+      "story-form": 0.497,
+      "story-story": 0.514,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    },
+    "llm": {
+      "all": 0.669,
+      "story-form": 0.659,
+      "story-story": 0.669,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    },
+    "llm+knn": {
+      "all": 0.689,
+      "story-form": 0.677,
+      "story-story": 0.691,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    },
+    "llm-form": {
+      "all": 0.626,
+      "story-form": 0.624,
+      "story-story": 0.625,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    },
+    "llm+llm-form": {
+      "all": 0.693,
+      "story-form": 0.69,
+      "story-story": 0.691,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    }
+  },
+  "sets": {
+    "facet mean": 0.5,
+    "knn": 0.608,
+    "ridge": 0.564,
+    "llm": 0.657,
+    "llm+knn": 0.639,
+    "llm-form": 0.651,
+    "llm+llm-form": 0.66,
+    "full": 0.716
+  },
+  "form_pick_percentile": 0.841,
+  "by_similarity": [
+    {
+      "band": "least similar third",
+      "sim_from": 0.843,
+      "sim_to": 0.905,
+      "median_rho": 0.596,
+      "atoms": 114
+    },
+    {
+      "band": "middle third",
+      "sim_from": 0.905,
+      "sim_to": 0.924,
+      "median_rho": 0.644,
+      "atoms": 113
+    },
+    {
+      "band": "most similar third",
+      "sim_from": 0.925,
+      "sim_to": 0.962,
+      "median_rho": 0.556,
+      "atoms": 113
+    }
+  ],
+  "outside_examples": [
+    {
+      "text": "change-ringing church bells: A band of ringers pulls ropes to sound a tower's bells in mathematically ordered sequences, each ringer tracking their bell's changing place by ear and memory.",
+      "max_sim": 0.84,
+      "nearest": "ascending a deadly tower",
+      "llm_picks": [
+        "puzzles unlocking art rewards",
+        "working an everyday job",
+        "cozy small-town life",
+        "friends' party game night"
+      ],
+      "llm_form_picks": [
+        "Rhythm",
+        "Music-Based Procedural Generation",
+        "Logic",
+        "Puzzle",
+        "Party Game"
+      ]
+    },
+    {
+      "text": "keeping records with knotted cords (khipu): Recording a community's census, tribute and history in knotted cords, where knot type, position and colour encode numbers that must be tied and read accurately.",
+      "max_sim": 0.817,
+      "nearest": "expedition to uncharted lands",
+      "llm_picks": [
+        "working an everyday job",
+        "puzzles unlocking art rewards",
+        "building a business from nothing",
+        "ruling an empire's court"
+      ],
+      "llm_form_picks": [
+        "Logic",
+        "Puzzle",
+        "Investigation",
+        "Resource Management",
+        "Management"
+      ]
+    },
+    {
+      "text": "running a village barbershop: Cutting hair to each customer's taste, keeping regulars happy and hearing the town's news from the chair.",
+      "max_sim": 0.856,
+      "nearest": "cozy small-town life",
+      "llm_picks": [
+        "working an everyday job",
+        "cozy small-town life",
+        "building a business from nothing",
+        "restoring an inherited property"
+      ],
+      "llm_form_picks": [
+        "Shop Keeper",
+        "Character Customization",
+        "Conversation",
+        "Life Sim",
+        "Visual Novel"
+      ]
+    },
+    {
+      "text": "night shift at a sleep clinic: Watching sleeping patients' monitors and brainwave traces through the night, scoring sleep stages and responding to anything unusual.",
+      "max_sim": 0.894,
+      "nearest": "night shift horror job",
+      "llm_picks": [
+        "night shift horror job",
+        "working an everyday job",
+        "haunted house investigation"
+      ],
+      "llm_form_picks": [
+        "Medical Sim",
+        "Time Management",
+        "Job Simulator",
+        "Investigation",
+        "Horror"
+      ]
+    },
+    {
+      "text": "delivering mail to nomadic herders: Carrying letters across open steppe to herding families who move with the seasons, finding each camp from clues, landmarks and word of mouth.",
+      "max_sim": 0.883,
+      "nearest": "expedition to uncharted lands",
+      "llm_picks": [
+        "working an everyday job",
+        "expedition to uncharted lands",
+        "small creature's long journey",
+        "detective solving murders"
+      ],
+      "llm_form_picks": [
+        "Investigation",
+        "Conversation",
+        "Inventory Management",
+        "Sandbox",
+        "Time Management"
+      ]
+    }
+  ],
+  "claude_usage": {
+    "input": 1810372,
+    "output": 296448,
+    "new_calls": 844,
+    "effort": "medium"
+  }
+}
