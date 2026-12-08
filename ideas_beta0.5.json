@@ -1,0 +1,863 @@
+{
+  "beta": 0.5,
+  "facets": [
+    "genre",
+    "mechanic",
+    "setting",
+    "narrative",
+    "tone",
+    "aesthetic"
+  ],
+  "ideas": [
+    {
+      "rank": 1,
+      "atoms": {
+        "genre": "Action RPG",
+        "mechanic": "Dice",
+        "setting": "Sci-fi",
+        "narrative": "Choices Matter",
+        "tone": "Funny",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 2.09,
+      "z_coherence": 2.849,
+      "z_unavailability": 1.331,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Space Yandere",
+          "shared_atoms": 5
+        },
+        {
+          "name": "I Bring The Chaos",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Heroines of Swords & Spells",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "Jump Over The Age",
+        "Element Games",
+        "Auroch Digital"
+      ]
+    },
+    {
+      "rank": 2,
+      "atoms": {
+        "genre": "Immersive Sim",
+        "mechanic": "Procedural Generation",
+        "setting": "Mars",
+        "narrative": "Lore-Rich",
+        "tone": "Cute",
+        "aesthetic": "2.5D"
+      },
+      "F": 2.049,
+      "z_coherence": 2.35,
+      "z_unavailability": 1.748,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "The Territory of Egg",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Plan B: Terraform",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Koi Farm",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Ambiera",
+        "The Wild Gentlemen",
+        "Yobob"
+      ]
+    },
+    {
+      "rank": 3,
+      "atoms": {
+        "genre": "2D Platformer",
+        "mechanic": "Cooking",
+        "setting": "Snow",
+        "narrative": "Artificial Intelligence",
+        "tone": "Dark Humor",
+        "aesthetic": "1990's"
+      },
+      "F": 2.013,
+      "z_coherence": 2.327,
+      "z_unavailability": 1.699,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Oddworld: Soulstorm Enhanced Edition",
+          "shared_atoms": 3
+        },
+        {
+          "name": "From Lex to Rex",
+          "shared_atoms": 3
+        },
+        {
+          "name": "White Hell",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "VidyGames",
+        "lightUP",
+        "Stas Paty9mkin"
+      ]
+    },
+    {
+      "rank": 4,
+      "atoms": {
+        "genre": "3D Platformer",
+        "mechanic": "Archery",
+        "setting": "Snow",
+        "narrative": "Lore-Rich",
+        "tone": "Dark Humor",
+        "aesthetic": "Old School"
+      },
+      "F": 2.0,
+      "z_coherence": 2.348,
+      "z_unavailability": 1.653,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Torqued Up Legends",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Strawhart",
+          "shared_atoms": 3
+        },
+        {
+          "name": "White Hell",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "quicktequila",
+        "cream",
+        "Scythe Dev Team"
+      ]
+    },
+    {
+      "rank": 5,
+      "atoms": {
+        "genre": "2D Platformer",
+        "mechanic": "Fishing",
+        "setting": "Vampire",
+        "narrative": "Nonlinear",
+        "tone": "Emotional",
+        "aesthetic": "Instrumental Music"
+      },
+      "F": 1.975,
+      "z_coherence": 1.752,
+      "z_unavailability": 2.199,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Upstream",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Rebel Transmute",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Imp of the Sun",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Enchant Games",
+        "Lavaboots Studios",
+        "TYPE-MOON"
+      ]
+    },
+    {
+      "rank": 6,
+      "atoms": {
+        "genre": "Pool",
+        "mechanic": "Collectathon",
+        "setting": "Modern",
+        "narrative": "Artificial Intelligence",
+        "tone": "Funny",
+        "aesthetic": "1980s"
+      },
+      "F": 1.972,
+      "z_coherence": 1.988,
+      "z_unavailability": 1.956,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Disc Creatures",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Goblin Dungeoneer",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Aesthetic Melody",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "ondydev",
+        "Playful Corp.",
+        "SharF Co."
+      ]
+    },
+    {
+      "rank": 7,
+      "atoms": {
+        "genre": "FPS",
+        "mechanic": "Score Attack",
+        "setting": "Futuristic",
+        "narrative": "Female Protagonist",
+        "tone": "Surreal",
+        "aesthetic": "Electronic"
+      },
+      "F": 1.957,
+      "z_coherence": 2.288,
+      "z_unavailability": 1.626,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "COGEN: Sword of Rewind / COGEN: 大鳥こはくと刻の剣",
+          "shared_atoms": 3
+        },
+        {
+          "name": "G-Darius HD",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Super Laura Up",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Hyperstrange",
+        "Somepx",
+        "1CC Games"
+      ]
+    },
+    {
+      "rank": 8,
+      "atoms": {
+        "genre": "Management",
+        "mechanic": "Procedural Generation",
+        "setting": "Steampunk",
+        "narrative": "Nonlinear",
+        "tone": "Cute",
+        "aesthetic": "Instrumental Music"
+      },
+      "F": 1.955,
+      "z_coherence": 2.015,
+      "z_unavailability": 1.894,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Merchant of the Skies",
+          "shared_atoms": 4
+        },
+        {
+          "name": "STEEL GULLET",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Mind Over Magic",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Triskell Interactive",
+        "Rain Games",
+        "VRKiwi"
+      ]
+    },
+    {
+      "rank": 9,
+      "atoms": {
+        "genre": "Trivia",
+        "mechanic": "Time Manipulation",
+        "setting": "Dragons",
+        "narrative": "Mystery",
+        "tone": "Relaxing",
+        "aesthetic": "1990's"
+      },
+      "F": 1.945,
+      "z_coherence": 1.868,
+      "z_unavailability": 2.022,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Mirrorama",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Trivia Vault: Classic Rock Trivia 2",
+          "shared_atoms": 3
+        },
+        {
+          "name": "A Space For The Unbound - Prologue",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Studio Bean",
+        "致意",
+        "Frosted Wings Studio"
+      ]
+    },
+    {
+      "rank": 10,
+      "atoms": {
+        "genre": "Mahjong",
+        "mechanic": "Dice",
+        "setting": "Fantasy",
+        "narrative": "Choices Matter",
+        "tone": "Family Friendly",
+        "aesthetic": "Minimalist"
+      },
+      "F": 1.929,
+      "z_coherence": 1.635,
+      "z_unavailability": 2.222,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Roll",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Burly Men at Sea",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Luckitown",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "Mixed Realms Pte Ltd",
+        "Turtle Cream",
+        "Jump Over The Age"
+      ]
+    },
+    {
+      "rank": 11,
+      "atoms": {
+        "genre": "2D Platformer",
+        "mechanic": "Dice",
+        "setting": "Medieval",
+        "narrative": "Satire",
+        "tone": "Relaxing",
+        "aesthetic": "1990's"
+      },
+      "F": 1.924,
+      "z_coherence": 1.72,
+      "z_unavailability": 2.128,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "拾光集",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Godstone",
+          "shared_atoms": 3
+        },
+        {
+          "name": "GuardGrave",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "@unepic_fran",
+        "AppleCoffee",
+        "Zima software"
+      ]
+    },
+    {
+      "rank": 12,
+      "atoms": {
+        "genre": "Puzzle",
+        "mechanic": "Procedural Generation",
+        "setting": "Sci-fi",
+        "narrative": "Female Protagonist",
+        "tone": "Cute",
+        "aesthetic": "Ambient"
+      },
+      "F": 1.911,
+      "z_coherence": 2.564,
+      "z_unavailability": 1.257,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Timelie",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Road Not Taken",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Growbot",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "Stephane Valverde",
+        "Pixelnest Studio",
+        "Finite Reflection Studios"
+      ]
+    },
+    {
+      "rank": 13,
+      "atoms": {
+        "genre": "Hero Shooter",
+        "mechanic": "Collectathon",
+        "setting": "Steampunk",
+        "narrative": "Nonlinear",
+        "tone": "Nostalgia",
+        "aesthetic": "Hand-drawn"
+      },
+      "F": 1.883,
+      "z_coherence": 1.896,
+      "z_unavailability": 1.87,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Poi",
+          "shared_atoms": 3
+        },
+        {
+          "name": "My Little Blood Cult: Let's Summon Demons",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Blood of Titans",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Leonn Camayo",
+        "Disillusion Dev",
+        "SkyBrave"
+      ]
+    },
+    {
+      "rank": 14,
+      "atoms": {
+        "genre": "Puzzle",
+        "mechanic": "Physics",
+        "setting": "Dog",
+        "narrative": "Artificial Intelligence",
+        "tone": "Difficult",
+        "aesthetic": "Ambient"
+      },
+      "F": 1.878,
+      "z_coherence": 2.589,
+      "z_unavailability": 1.167,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "The Entropy Centre",
+          "shared_atoms": 4
+        },
+        {
+          "name": "The God Unit",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Osmos",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "Casey Donnellan Games LLC",
+        "Ionized Games",
+        "Pandaroo Interactive"
+      ]
+    },
+    {
+      "rank": 15,
+      "atoms": {
+        "genre": "Real Time Tactics",
+        "mechanic": "Character Customization",
+        "setting": "Offroad",
+        "narrative": "Lore-Rich",
+        "tone": "Relaxing",
+        "aesthetic": "Cartoony"
+      },
+      "F": 1.854,
+      "z_coherence": 2.239,
+      "z_unavailability": 1.468,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Farm Together 2",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Barbie Project Friendship™",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Melodramatica",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "GameFormatic S.A.",
+        "Runner Duck",
+        "Stas Paty9mkin"
+      ]
+    },
+    {
+      "rank": 16,
+      "atoms": {
+        "genre": "Mystery Dungeon",
+        "mechanic": "Hunting",
+        "setting": "Mythology",
+        "narrative": "Based On A Novel",
+        "tone": "Dark",
+        "aesthetic": "2.5D"
+      },
+      "F": 1.853,
+      "z_coherence": 2.011,
+      "z_unavailability": 1.695,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Falsepine",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Chupacabra Hunt",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Jung's Labyrinth",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Monolith Productions",
+        "游戏养家工作室",
+        "Ocean Drive Studio"
+      ]
+    },
+    {
+      "rank": 17,
+      "atoms": {
+        "genre": "Point & Click",
+        "mechanic": "Time Manipulation",
+        "setting": "Snow",
+        "narrative": "Silent Protagonist",
+        "tone": "Surreal",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.85,
+      "z_coherence": 2.377,
+      "z_unavailability": 1.324,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Azazel's Christmas Fable",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Strange Telephone",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Escape from Mutation Station",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "K App.",
+        "VidyGames",
+        "Scott Cawthon"
+      ]
+    },
+    {
+      "rank": 18,
+      "atoms": {
+        "genre": "Tactical RPG",
+        "mechanic": "Deckbuilding",
+        "setting": "Demons",
+        "narrative": "Satire",
+        "tone": "Unforgiving",
+        "aesthetic": "2.5D"
+      },
+      "F": 1.85,
+      "z_coherence": 1.864,
+      "z_unavailability": 1.836,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Demon Loop",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Siege of Dungeon",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Gloomhaven",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Dead Drop Studios LLC",
+        "Shiny Shoe",
+        "One Up Plus Entertainment"
+      ]
+    },
+    {
+      "rank": 19,
+      "atoms": {
+        "genre": "Hero Shooter",
+        "mechanic": "Loot",
+        "setting": "Vampire",
+        "narrative": "Based On A Novel",
+        "tone": "Funny",
+        "aesthetic": "Hand-drawn"
+      },
+      "F": 1.85,
+      "z_coherence": 1.947,
+      "z_unavailability": 1.753,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "The Incredible Adventures of Van Helsing",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Magicbook AutoBattler: Contract",
+          "shared_atoms": 3
+        },
+        {
+          "name": "The Incredible Adventures of Van Helsing II",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "NeocoreGames",
+        "diedemor studio",
+        "The Secret Games Company"
+      ]
+    },
+    {
+      "rank": 20,
+      "atoms": {
+        "genre": "Spectacle fighter",
+        "mechanic": "Archery",
+        "setting": "Dog",
+        "narrative": "Transhumanism",
+        "tone": "Nostalgia",
+        "aesthetic": "Retro"
+      },
+      "F": 1.833,
+      "z_coherence": 1.325,
+      "z_unavailability": 2.341,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "DogDogDog",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Sniper Ships: Shoot'em Up on Rails",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Kingdom Shell",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Eutechnyx",
+        "Morningstar Game Studio",
+        "Epyx"
+      ]
+    },
+    {
+      "rank": 21,
+      "atoms": {
+        "genre": "Immersive Sim",
+        "mechanic": "Underground",
+        "setting": "Pirates",
+        "narrative": "Mystery",
+        "tone": "Comedy",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.827,
+      "z_coherence": 2.162,
+      "z_unavailability": 1.492,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Kiosk",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Timeloop: Sink Again Beach",
+          "shared_atoms": 4
+        },
+        {
+          "name": "DogDogDog",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Terrible Toybox",
+        "Odencat",
+        "Application Systems Heidelberg"
+      ]
+    },
+    {
+      "rank": 22,
+      "atoms": {
+        "genre": "Match 3",
+        "mechanic": "Quick-Time Events",
+        "setting": "Superhero",
+        "narrative": "Female Protagonist",
+        "tone": "Nostalgia",
+        "aesthetic": "Hand-drawn"
+      },
+      "F": 1.8,
+      "z_coherence": 1.808,
+      "z_unavailability": 1.791,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "The Day Before You Gone",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Battle Chef Brigade Deluxe",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Azkend 2: The World Beneath",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Capcom",
+        "Nevosoft",
+        "Sonic Team"
+      ]
+    },
+    {
+      "rank": 23,
+      "atoms": {
+        "genre": "Character Action Game",
+        "mechanic": "Minigames",
+        "setting": "Assassin",
+        "narrative": "LGBTQ+",
+        "tone": "Violent",
+        "aesthetic": "Retro"
+      },
+      "F": 1.786,
+      "z_coherence": 1.837,
+      "z_unavailability": 1.735,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "No More Heroes 2: Desperate Struggle",
+          "shared_atoms": 4
+        },
+        {
+          "name": "I Am Your Beast",
+          "shared_atoms": 3
+        },
+        {
+          "name": "No More Heroes",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "GRASSHOPPER MANUFACTURE INC.",
+        "Sos Sosowski",
+        "Sundae Month"
+      ]
+    },
+    {
+      "rank": 24,
+      "atoms": {
+        "genre": "Action RPG",
+        "mechanic": "Time Manipulation",
+        "setting": "Post-apocalyptic",
+        "narrative": "Narration",
+        "tone": "Gothic",
+        "aesthetic": "Realistic"
+      },
+      "F": 1.781,
+      "z_coherence": 2.559,
+      "z_unavailability": 1.002,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Clair Obscur: Expedition 33",
+          "shared_atoms": 4
+        },
+        {
+          "name": "ELEX II",
+          "shared_atoms": 4
+        },
+        {
+          "name": "DEATH REALM",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Piranha Bytes",
+        "Fair Games Studio",
+        "Sicarius"
+      ]
+    },
+    {
+      "rank": 25,
+      "atoms": {
+        "genre": "FPS",
+        "mechanic": "Class-Based",
+        "setting": "Spaceships",
+        "narrative": "Time Travel",
+        "tone": "Difficult",
+        "aesthetic": "Retro"
+      },
+      "F": 1.769,
+      "z_coherence": 2.397,
+      "z_unavailability": 1.142,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Day of Defeat",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Sniper Ships: Shoot'em Up on Rails",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Bloodhound",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Pug Fugly Games",
+        "Torn Banner Studios",
+        "Just Add Water (Developments)"
+      ]
+    }
+  ]
+}

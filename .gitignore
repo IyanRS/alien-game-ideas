@@ -1,0 +1,8 @@
+# raw dataset and caches (re-download / rebuild, see README)
+data/games.csv
+data/corpus.pkl
+data/llm/batch_state.json
+__pycache__/
+*.pyc
+# answer key for the blind review: keep it out of sight until you've rated
+blind_key.json

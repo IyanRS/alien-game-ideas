@@ -1,0 +1,100 @@
+"""Turn sampled atom sets into readable game pitches with Claude.
+
+    python decode.py ideas_beta0.5.json              # calls the API, writes pitches_beta0.5.md
+    python decode.py ideas_beta0.5.json --dry-run    # only writes the prompts
+
+Credentials: `ant auth login`, or set ANTHROPIC_API_KEY.
+"""
+
+import argparse
+import json
+from pathlib import Path
+
+import anthropic
+
+MODEL = "claude-opus-5-5"
+
+SYSTEM = """You are a senior game designer. You turn a set of design atoms into one original game pitch.
+
+Rules:
+- Use every atom, in a way a player would actually feel. Reinterpret an atom when the literal reading is weak
+  (for example "Dice" can be a mechanic of chance, not literal dice), and say how you read it.
+- The atoms were chosen because they rarely appear together. Do not water that down into a familiar game;
+  find the reading where they reinforce each other.
+- Do not use existing franchises, characters or studios. The nearest existing games are listed only so you
+  can make the pitch clearly different from them.
+- Be concrete: verbs, a moment-to-moment loop, a scene. No marketing adjectives.
+
+Format (markdown, under 350 words):
+### <Title>
+**Logline:** one sentence.
+**Core loop:** 3-5 bullet points.
+**Story & setting:** a short paragraph.
+**Ambience:** look, sound and mood in 2-3 sentences.
+**How the atoms fit:** one line per atom.
+**Biggest risk:** one sentence on what could make this not fun, and one idea to test it cheaply."""
+
+
+def prompt_for(idea, facets):
+    atoms = "\n".join(f"- {f}: {idea['atoms'][f]}" for f in facets)
+    near = ", ".join(g["name"] for g in idea["nearest_games"])
+    return (f"Design atoms:\n{atoms}\n\nNearest existing games (share the most atoms; stay clearly different): {near}\n\n"
+            f"Write the pitch.")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("ideas")
+    ap.add_argument("--n", type=int, default=None, help="only the first n ideas")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"])
+    args = ap.parse_args()
+
+    data = json.loads(Path(args.ideas).read_text(encoding="utf-8"))
+    ideas = data["ideas"][: args.n]
+    stem = Path(args.ideas).stem.replace("ideas", "pitches")
+
+    if args.dry_run:
+        out = Path(f"{stem}_prompts.md")
+        parts = [f"## System\n\n{SYSTEM}\n"]
+        parts += [f"## Idea {i['rank']}\n\n{prompt_for(i, data['facets'])}\n" for i in ideas]
+        out.write_text("\n".join(parts), encoding="utf-8")
+        print(f"wrote {out}")
+        return
+
+    client = anthropic.Anthropic()
+    sections = [f"# Pitches (beta = {data['beta']})\n"]
+    for idea in ideas:
+        try:
+            resp = client.beta.messages.create(
+                model=MODEL,
+                max_tokens=16000,
+                system=SYSTEM,
+                output_config={"effort": args.effort},
+                # if Opus declines on a safety classifier, let the API retry on a suitable model
+                betas=["server-side-fallback-2026-07-01"],
+                fallbacks="default",
+                messages=[{"role": "user", "content": prompt_for(idea, data["facets"])}],
+            )
+        except anthropic.AuthenticationError:
+            raise SystemExit("No Claude API credentials. Run `ant auth login` or set ANTHROPIC_API_KEY, "
+                             "or use --dry-run to only write the prompts.")
+        except anthropic.APIStatusError as e:
+            print(f"idea {idea['rank']}: API error {e.status_code}, skipped")
+            continue
+        if resp.stop_reason == "refusal":
+            print(f"idea {idea['rank']}: declined, skipped")
+            continue
+        text = "".join(b.text for b in resp.content if b.type == "text").strip()
+        atoms = " · ".join(idea["atoms"].values())
+        sections.append(f"## {idea['rank']}. {atoms}\n\n*zC {idea['z_coherence']:+.2f}, "
+                        f"zU {idea['z_unavailability']:+.2f}*\n\n{text}\n")
+        print(f"idea {idea['rank']} done")
+
+    out = Path(f"{stem}.md")
+    out.write_text("\n".join(sections), encoding="utf-8")
+    print(f"wrote {out}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,693 @@
+{
+  "beta": 0.3,
+  "facets": [
+    "genre",
+    "mechanic",
+    "setting",
+    "narrative",
+    "tone",
+    "aesthetic"
+  ],
+  "ideas": [
+    {
+      "rank": 1,
+      "atoms": {
+        "genre": "Puzzle",
+        "mechanic": "Physics",
+        "setting": "Sci-fi",
+        "narrative": "Silent Protagonist",
+        "tone": "Gore",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 2.359,
+      "z_coherence": 2.882,
+      "z_unavailability": 1.137,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "CARRION",
+          "shared_atoms": 5
+        },
+        {
+          "name": "白昼梦 · 心象病院",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Give Me More Pills",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "Valve",
+        "Data Realms",
+        "Stormind Games"
+      ]
+    },
+    {
+      "rank": 2,
+      "atoms": {
+        "genre": "Action RPG",
+        "mechanic": "Dice",
+        "setting": "Fantasy",
+        "narrative": "Nonlinear",
+        "tone": "Comedy",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 2.34,
+      "z_coherence": 2.885,
+      "z_unavailability": 1.068,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Diesel The Pug Warrior",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Evoland",
+          "shared_atoms": 4
+        },
+        {
+          "name": "DELTARUNE",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "bluffman",
+        "Evan Szymanski",
+        "Mixed Realms Pte Ltd"
+      ]
+    },
+    {
+      "rank": 3,
+      "atoms": {
+        "genre": "2D Platformer",
+        "mechanic": "Mining",
+        "setting": "Aliens",
+        "narrative": "Artificial Intelligence",
+        "tone": "Family Friendly",
+        "aesthetic": "2.5D"
+      },
+      "F": 2.298,
+      "z_coherence": 2.853,
+      "z_unavailability": 1.004,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "From the Shadows",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Shift Happens",
+          "shared_atoms": 3
+        },
+        {
+          "name": "All Over",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Sub Orbital Software",
+        "CrazyLabs",
+        "Milkbag Games"
+      ]
+    },
+    {
+      "rank": 4,
+      "atoms": {
+        "genre": "Hockey",
+        "mechanic": "Character Customization",
+        "setting": "Aliens",
+        "narrative": "Lore-Rich",
+        "tone": "Comedy",
+        "aesthetic": "Cartoony"
+      },
+      "F": 2.251,
+      "z_coherence": 2.759,
+      "z_unavailability": 1.063,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Dark Riddle",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Frebbventure",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Billion Beat",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "netmin games",
+        "The Behemoth",
+        "Loren Lemcke"
+      ]
+    },
+    {
+      "rank": 5,
+      "atoms": {
+        "genre": "2D Platformer",
+        "mechanic": "Procedural Generation",
+        "setting": "Fantasy",
+        "narrative": "Lore-Rich",
+        "tone": "Surreal",
+        "aesthetic": "Instrumental Music"
+      },
+      "F": 2.25,
+      "z_coherence": 2.488,
+      "z_unavailability": 1.696,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Ticket",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Existensis",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Wizard Shrimp",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "magicdweedoo",
+        "Kitsune Games",
+        "Melos Han-Tani"
+      ]
+    },
+    {
+      "rank": 6,
+      "atoms": {
+        "genre": "Shooter",
+        "mechanic": "Quick-Time Events",
+        "setting": "Alternate History",
+        "narrative": "Nonlinear",
+        "tone": "Dark Humor",
+        "aesthetic": "2.5D"
+      },
+      "F": 2.239,
+      "z_coherence": 2.744,
+      "z_unavailability": 1.059,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "C.A.S.T. (CHERNOZEM ANOMALY STRIKE TEAM)",
+          "shared_atoms": 3
+        },
+        {
+          "name": "IS Defense",
+          "shared_atoms": 3
+        },
+        {
+          "name": "1976 - Back to midway",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "7DOTS",
+        "Crush-vAdin",
+        "Superstring"
+      ]
+    },
+    {
+      "rank": 7,
+      "atoms": {
+        "genre": "Action RPG",
+        "mechanic": "Archery",
+        "setting": "Mythology",
+        "narrative": "Transhumanism",
+        "tone": "Gothic",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 2.23,
+      "z_coherence": 2.727,
+      "z_unavailability": 1.068,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Tales of Sintra: The Dark Vortex",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Cold Shell",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Guild of Darksteel",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Object Software",
+        "Leikir Studio",
+        "YCJY Games"
+      ]
+    },
+    {
+      "rank": 8,
+      "atoms": {
+        "genre": "3D Platformer",
+        "mechanic": "Archery",
+        "setting": "Modern",
+        "narrative": "Narration",
+        "tone": "Family Friendly",
+        "aesthetic": "Minimalist"
+      },
+      "F": 2.218,
+      "z_coherence": 2.697,
+      "z_unavailability": 1.098,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "STRAYLIGHT",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Frisbee For Fun",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Ben 10: Power Trip",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "quicktequila",
+        "Playful Corp.",
+        "SAT-BOX"
+      ]
+    },
+    {
+      "rank": 9,
+      "atoms": {
+        "genre": "Sports",
+        "mechanic": "Collectathon",
+        "setting": "Modern",
+        "narrative": "Artificial Intelligence",
+        "tone": "Funny",
+        "aesthetic": "1980s"
+      },
+      "F": 2.186,
+      "z_coherence": 2.64,
+      "z_unavailability": 1.127,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Disc Creatures",
+          "shared_atoms": 3
+        },
+        {
+          "name": "ChanceBall",
+          "shared_atoms": 3
+        },
+        {
+          "name": "X Run 3",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "veryOK",
+        "Mana Games",
+        "Supra Games"
+      ]
+    },
+    {
+      "rank": 10,
+      "atoms": {
+        "genre": "MMORPG",
+        "mechanic": "Mining",
+        "setting": "Fantasy",
+        "narrative": "Nonlinear",
+        "tone": "Cute",
+        "aesthetic": "Cartoon"
+      },
+      "F": 2.119,
+      "z_coherence": 2.578,
+      "z_unavailability": 1.048,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "The Legend of Santa",
+          "shared_atoms": 4
+        },
+        {
+          "name": "FANTATALE",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Gnome Online",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "Rocket Boy Games",
+        "Colorgrave",
+        "Mandinga"
+      ]
+    },
+    {
+      "rank": 11,
+      "atoms": {
+        "genre": "Spectacle fighter",
+        "mechanic": "Procedural Generation",
+        "setting": "Sci-fi",
+        "narrative": "Lore-Rich",
+        "tone": "Immersive",
+        "aesthetic": "Hand-drawn"
+      },
+      "F": 2.105,
+      "z_coherence": 2.529,
+      "z_unavailability": 1.115,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Cogmind",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Original Journey",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Cold Start: The Callisto",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Maximum Entertainment",
+        "Kerberos Productions",
+        "Machine 22"
+      ]
+    },
+    {
+      "rank": 12,
+      "atoms": {
+        "genre": "Trivia",
+        "mechanic": "Gun Customization",
+        "setting": "Modern",
+        "narrative": "Choices Matter",
+        "tone": "Funny",
+        "aesthetic": "1990's"
+      },
+      "F": 2.094,
+      "z_coherence": 2.468,
+      "z_unavailability": 1.221,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Trivia Vault: Classic Rock Trivia 2",
+          "shared_atoms": 3
+        },
+        {
+          "name": "The Ultimate Shot",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Trivia Vault Baseball Trivia",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Erlend Kirkeboe",
+        "Snap Finger Click",
+        "Balio Studio"
+      ]
+    },
+    {
+      "rank": 13,
+      "atoms": {
+        "genre": "Platformer",
+        "mechanic": "Physics",
+        "setting": "Superhero",
+        "narrative": "Silent Protagonist",
+        "tone": "Nostalgia",
+        "aesthetic": "2.5D"
+      },
+      "F": 2.089,
+      "z_coherence": 2.255,
+      "z_unavailability": 1.703,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Darkanoid",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Trine 4: The Nightmare Prince",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Mussaverse The Game",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Noble Muffins",
+        "Capcom",
+        "Apogee Software"
+      ]
+    },
+    {
+      "rank": 14,
+      "atoms": {
+        "genre": "Action RPG",
+        "mechanic": "Procedural Generation",
+        "setting": "Vampire",
+        "narrative": "Transhumanism",
+        "tone": "Funny",
+        "aesthetic": "Hand-drawn"
+      },
+      "F": 2.079,
+      "z_coherence": 2.438,
+      "z_unavailability": 1.243,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Scarlet Tower",
+          "shared_atoms": 4
+        },
+        {
+          "name": "#BLUD",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Let's Journey",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "Morningstar Game Studio",
+        "Drinkbox Studios",
+        "Ska Studios"
+      ]
+    },
+    {
+      "rank": 15,
+      "atoms": {
+        "genre": "2D Platformer",
+        "mechanic": "Character Customization",
+        "setting": "Sci-fi",
+        "narrative": "Female Protagonist",
+        "tone": "Dark Humor",
+        "aesthetic": "Ambient"
+      },
+      "F": 2.072,
+      "z_coherence": 2.515,
+      "z_unavailability": 1.04,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Saints Row IV: Re-Elected",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Alpha Version.0",
+          "shared_atoms": 4
+        },
+        {
+          "name": "ROLLING STAR",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "Deep Silver Volition",
+        "Miroko",
+        "Reine Works"
+      ]
+    },
+    {
+      "rank": 16,
+      "atoms": {
+        "genre": "Idler",
+        "mechanic": "Physics",
+        "setting": "Dinosaurs",
+        "narrative": "Artificial Intelligence",
+        "tone": "Cute",
+        "aesthetic": "1980s"
+      },
+      "F": 2.072,
+      "z_coherence": 2.39,
+      "z_unavailability": 1.33,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Di-Da-Dobble",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Desktop Pet Project",
+          "shared_atoms": 4
+        },
+        {
+          "name": "The Bibites: Digital Life",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "Marginalact",
+        "Efecto Studios",
+        "Casey Donnellan Games LLC"
+      ]
+    },
+    {
+      "rank": 17,
+      "atoms": {
+        "genre": "Immersive Sim",
+        "mechanic": "Time Manipulation",
+        "setting": "Snow",
+        "narrative": "Narration",
+        "tone": "Cute",
+        "aesthetic": "Retro"
+      },
+      "F": 2.031,
+      "z_coherence": 2.421,
+      "z_unavailability": 1.12,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Snowyland",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Penguin Helper",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Kujlevka",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "Archiact",
+        "Dynamic Games",
+        "MyGrandfather Games"
+      ]
+    },
+    {
+      "rank": 18,
+      "atoms": {
+        "genre": "Trivia",
+        "mechanic": "Loot",
+        "setting": "Dragons",
+        "narrative": "Choices Matter",
+        "tone": "Relaxing",
+        "aesthetic": "Realistic"
+      },
+      "F": 1.972,
+      "z_coherence": 2.356,
+      "z_unavailability": 1.076,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "WikiArena",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Fuel Station Simulator",
+          "shared_atoms": 3
+        },
+        {
+          "name": "I Can't Believe It's Not Gambling",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Mutant Entertainment Studios",
+        "Ludokultur",
+        "Smart Tale Games"
+      ]
+    },
+    {
+      "rank": 19,
+      "atoms": {
+        "genre": "Creature Collector",
+        "mechanic": "Typing",
+        "setting": "Futuristic",
+        "narrative": "Multiple Endings",
+        "tone": "Relaxing",
+        "aesthetic": "Retro"
+      },
+      "F": 1.965,
+      "z_coherence": 2.237,
+      "z_unavailability": 1.331,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Temple of Starlight",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Deadeye Deepfake Simulacrum",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Detective Holmes: Hidden Objects",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "CapPlay Interactive Inc.",
+        "Kyle Seeley",
+        "Nukearts Studio"
+      ]
+    },
+    {
+      "rank": 20,
+      "atoms": {
+        "genre": "God Game",
+        "mechanic": "Time Management",
+        "setting": "Aliens",
+        "narrative": "Time Travel",
+        "tone": "Family Friendly",
+        "aesthetic": "1980s"
+      },
+      "F": 1.942,
+      "z_coherence": 2.331,
+      "z_unavailability": 1.035,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Game Tycoon 2",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Pyramids and Aliens: Escape Room",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Trivia Vault Baseball Trivia",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Unexpected",
+        "Mega Cat Studios",
+        "Artificial Worlds"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+# Alien game ideas
+
+A prototype that applies *The Alien Space of Science* (arXiv 2603.01092) to video game ideas. It looks for
+combinations of genre, mechanic, setting, story, tone and aesthetic that **make sense** (coherent) but that
+**no existing developer is close to** (cognitively unavailable). Claude then turns each combination into a pitch.
+
+## Pipeline
+
+| Step | Paper | Here |
+|---|---|---|
+| Corpus | ~16k LLM papers | 44k Steam games with ≥ 20 reviews ([FronkonGames/steam-games-dataset](https://huggingface.co/datasets/FronkonGames/steam-games-dataset), MIT) |
+| Idea atoms | 273 LLM-extracted concept clusters | 376 Steam user tags, hand-sorted into 7 facets (`facets.py`) |
+| Coherence C | 43M-parameter transformer, set log-likelihood | pairwise log-linear model: smoothed PMI + low-rank prior + tag frequency (`alien.Coherence`) |
+| Availability | dual encoder over author repertoires | developer repertoires: smoothed per-tag lift; median of the 10 closest developers (`alien.Availability`) |
+| Sampling | score all 3.4M triples | one atom per facet (6 by default); local search with soft floors on both scores, then diverse selection (`sample.py`) |
+| Decoder | Claude turns atoms into an idea | `decode.py` (Claude Opus 5.5) |
+
+Score: `F = (1 − β)·z(C) + β·z(U)`, with z-scores taken against random faceted sets.
+β = 0 gives the most plausible combinations, β = 1 the most alien ones.
+
+## Validation (`validate.py` → `validation.json`)
+
+Fit on games released before 2023 (32k), tested on 2023–2026 releases (11.6k).
+
+- **Coherence vs real games:** later games' faceted tag sets outscore random sets with AUC 0.985, and outscore
+  the same set with one atom swapped with AUC 0.72.
+- **Predicting new combinations:** 7.1M tag triples had never appeared together before 2023, and 26.6k of them
+  then appeared in at least 3 later games. The top 1% by coherence holds **21% of those** (21× chance).
+  The paper reports 36× on its own data.
+- **β trade-off** (recall in top 1%, on a 300k sample):
+
+  | β | 0.0 | 0.2 | 0.4 | 0.5 | 0.6 | 0.7 |
+  |---|---|---|---|---|---|---|
+  | lift | 22.6× | 23.1× | 16.3× | 8.8× | 3.1× | 1.3× |
+
+  A small availability weight slightly *improves* prediction of what gets made next. Above about β = 0.5 the
+  sampler leaves the region the industry reached in 2023–26, which is the intended behavior for alien ideas.
+  At that point it can't be validated this way any more; judging those ideas takes human review.
+
+## Run
+
+```
+pip install pandas pyarrow anthropic
+python validate.py
+python sample.py --beta 0.5 --k 25          # -> ideas_beta0.5.json
+python decode.py ideas_beta0.5.json         # -> pitches_beta0.5.md (needs credentials)
+python decode.py ideas_beta0.5.json --dry-run
+```
+
+`data/games.csv` (526 MB) is not in the repo. Get it from the dataset above:
+
+```
+curl -L -o data/games.csv "https://huggingface.co/datasets/FronkonGames/steam-games-dataset/resolve/main/games.csv?download=true"
+```
+
+The first run builds `data/corpus.pkl`. The LLM atoms (`data/llm/`) are committed, so you don't need to pay to extract them again.
+
+Useful knobs: `--beta`, `--floor-c` / `--floor-u` (minimum z-scores, default 1.0),
+`--facets ... structure` (also choose perspective or multiplayer mode), and `UMBRELLA` in `facets.py`
+(tags too vague to be atoms).
+
+Decoder credentials: `ant auth login`, or set `ANTHROPIC_API_KEY`. The decoder enables the API's server-side
+refusal fallback (`fallbacks="default"`), so a request Opus declines is retried on another model.
+
+## Story, mood and ambience atoms (`llm_atoms.py`)
+
+Steam tags are coarse for story and atmosphere, so Claude reads store descriptions and extracts richer atoms
+in 7 new facets: **premise, conflict, theme, protagonist, place, mood, ambience**. As in the paper, it extracts
+first, then clusters:
+
+1. `select`: picks ~5k trial games by whole developers (each with ≥ 3 games), so availability still has
+   repertoires to compare against. No API calls.
+2. `estimate`: token and cost estimate. No API calls. About $2.60–4.60 for the 5k trial.
+3. `propose`: Claude Haiku 5.5 writes free-text phrases per facet for 600 games.
+4. `vocab`: Claude Opus 5.5 clusters each facet's phrases into 30–60 named atoms, saved to
+   `data/llm/vocab.json`. **Read and edit it before tagging**: it's your design vocabulary.
+5. `tag` / `collect`: Claude Haiku 5.5 tags every trial game with 0–3 atoms per facet, choosing only from the
+   vocabulary (structured output, Batch API at half price, vocabulary prompt cached).
+
+Then use the same tools with `--atoms llm`:
+
+```
+python validate.py --atoms llm               # held-out AUC and future-combination recovery on the trial set
+python sample.py --atoms llm --beta 0.5      # ideas over genre, mechanic, place, premise, theme, mood, ambience
+python decode.py ideas_llm_beta0.5.json
+```
+
+### Is it better than plain Claude?
+
+```
+python baseline.py --n 15 --mode independent     # same pitch format, no atoms
+python blind.py pitches_llm_beta0.5.md pitches_baseline_independent.md --n 15
+```
+
+`blind.py` prints a diversity score per source (Vendi score and near-duplicate share, as in the paper) and
+writes `blind_review.md`: the pitches shuffled, sources hidden, with a rating line under each. Rate them, then
+run `python blind.py --score blind_review.md`.
+
+## Known limitations
+
+- **Steam tags are thin for story and ambience.** "Mystery" or "Atmospheric" are coarse. The next step is the paper's
+  own: have Claude extract richer atoms (story premise, themes, mood, art direction) from each game's
+  description and cluster them.
+- **The coherence model is pairwise.** It can't learn three-way interactions; a small set transformer as in the
+  paper would.
+- **Availability is limited to Steam developers** with ≥ 3 qualifying games (3.5k). Individual designer credits
+  (MobyGames) would be a better repertoire.
+- **Tags measure co-occurrence, not fun.** Treat the output as prompts for a designer, not a green light.
+- `decode.py`'s live API path has not been run here (no credentials in this session); `--dry-run` has.

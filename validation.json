@@ -1,0 +1,82 @@
+{
+  "atoms": "tags",
+  "facets": [
+    "genre",
+    "mechanic",
+    "setting",
+    "narrative",
+    "tone",
+    "aesthetic"
+  ],
+  "cutoff": "2023-01-01",
+  "train_games": 32456,
+  "test_games": 11629,
+  "auc_real_vs_random": 0.985,
+  "auc_real_vs_one_swapped": 0.72,
+  "targets": 26642,
+  "unseen_triples": 7121928,
+  "beta0_all_unseen": {
+    "top_fraction": 0.01,
+    "recall": 0.2139,
+    "lift_over_chance": 21.39
+  },
+  "beta_sweep_sample": {
+    "sample": 300000,
+    "targets_in_sample": 1103,
+    "rows": [
+      {
+        "beta": 0.0,
+        "recall": 0.2257,
+        "lift": 22.57,
+        "mean_zU_of_top": -0.89
+      },
+      {
+        "beta": 0.2,
+        "recall": 0.2312,
+        "lift": 23.12,
+        "mean_zU_of_top": -0.34
+      },
+      {
+        "beta": 0.4,
+        "recall": 0.1632,
+        "lift": 16.32,
+        "mean_zU_of_top": 0.77
+      },
+      {
+        "beta": 0.5,
+        "recall": 0.0879,
+        "lift": 8.79,
+        "mean_zU_of_top": 1.45
+      },
+      {
+        "beta": 0.6,
+        "recall": 0.0308,
+        "lift": 3.08,
+        "mean_zU_of_top": 1.92
+      },
+      {
+        "beta": 0.7,
+        "recall": 0.0127,
+        "lift": 1.27,
+        "mean_zU_of_top": 2.13
+      }
+    ]
+  },
+  "top_recovered_examples": [
+    "City Builder + Grand Strategy + Real-Time with Pause",
+    "Deckbuilding + Hex Grid + Turn-Based",
+    "4X + Historical + Strategy RPG",
+    "Clicker + Logic + Word Game",
+    "Investigation + Narrative + Walking Simulator",
+    "Roguelike Deckbuilder + Tabletop + Turn-Based Tactics",
+    "Economy + Strategy RPG + Tactical",
+    "Cinematic + Crime + Immersive Sim",
+    "Artificial Intelligence + Immersive Sim + Wargame",
+    "Crime + Dark Comedy + Interactive Fiction",
+    "Base-Building + Inventory Management + Medieval",
+    "Narration + Noir + Supernatural",
+    "Emotional + Multiple Endings + Mythology",
+    "Clicker + Collectathon + Nature",
+    "CRPG + Choose Your Own Adventure + Romance"
+  ]
+}

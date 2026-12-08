@@ -1,0 +1,693 @@
+{
+  "beta": 0.7,
+  "facets": [
+    "genre",
+    "mechanic",
+    "setting",
+    "narrative",
+    "tone",
+    "aesthetic"
+  ],
+  "ideas": [
+    {
+      "rank": 1,
+      "atoms": {
+        "genre": "Skateboarding",
+        "mechanic": "Physics",
+        "setting": "Underwater",
+        "narrative": "Nonlinear",
+        "tone": "Wholesome",
+        "aesthetic": "Instrumental Music"
+      },
+      "F": 2.27,
+      "z_coherence": 1.308,
+      "z_unavailability": 2.683,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "UNDER the WATER - an ocean survival game",
+          "shared_atoms": 3
+        },
+        {
+          "name": "subROV : Underwater Discoveries",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Upstream",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Little Chicken Game Company",
+        "Starpixel Studios",
+        "Highwalls"
+      ]
+    },
+    {
+      "rank": 2,
+      "atoms": {
+        "genre": "Traditional Roguelike",
+        "mechanic": "Character Customization",
+        "setting": "Bikes",
+        "narrative": "Artificial Intelligence",
+        "tone": "Wholesome",
+        "aesthetic": "Ambient"
+      },
+      "F": 2.22,
+      "z_coherence": 1.05,
+      "z_unavailability": 2.722,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Ithya: Magic Studies",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Spirit City: Lofi Sessions",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Synthwave Racers",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Ogre Pixel",
+        "Movavi Software",
+        "Superstring"
+      ]
+    },
+    {
+      "rank": 3,
+      "atoms": {
+        "genre": "MOBA",
+        "mechanic": "Hacking",
+        "setting": "Motorbike",
+        "narrative": "Artificial Intelligence",
+        "tone": "Funny",
+        "aesthetic": "Voxel"
+      },
+      "F": 2.196,
+      "z_coherence": 1.131,
+      "z_unavailability": 2.652,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "富甲天下W",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Dr. Derk's Mutant Battlegrounds",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Grow Big (or Go Home): Ultimate Edition",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Doborog Games",
+        "Milkbag Games",
+        "T-Time Technology CO."
+      ]
+    },
+    {
+      "rank": 4,
+      "atoms": {
+        "genre": "MOBA",
+        "mechanic": "Vehicular Combat",
+        "setting": "Modern",
+        "narrative": "Episodic",
+        "tone": "Funny",
+        "aesthetic": "Electronic"
+      },
+      "F": 2.116,
+      "z_coherence": 1.068,
+      "z_unavailability": 2.565,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Rage of Car Force: Car Crashing Games",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Heroic Armored Company",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Battlefield™ 2042",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "XDEVS LTD",
+        "Skunkape Games",
+        "Bugbear Entertainment"
+      ]
+    },
+    {
+      "rank": 5,
+      "atoms": {
+        "genre": "Snowboarding",
+        "mechanic": "Procedural Generation",
+        "setting": "Nature",
+        "narrative": "Silent Protagonist",
+        "tone": "Cute",
+        "aesthetic": "Ambient"
+      },
+      "F": 2.102,
+      "z_coherence": 1.51,
+      "z_unavailability": 2.356,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Steep Slopes",
+          "shared_atoms": 4
+        },
+        {
+          "name": "The Territory of Egg",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Koi Farm",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Marc Zimmermann",
+        "Ubisoft Annecy",
+        "TOYBOX Inc."
+      ]
+    },
+    {
+      "rank": 6,
+      "atoms": {
+        "genre": "Creature Collector",
+        "mechanic": "Gambling",
+        "setting": "Snow",
+        "narrative": "Illuminati",
+        "tone": "Cute",
+        "aesthetic": "Ambient"
+      },
+      "F": 2.081,
+      "z_coherence": 1.257,
+      "z_unavailability": 2.434,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "I commissioned some bees 12 Days",
+          "shared_atoms": 3
+        },
+        {
+          "name": "I commissioned some bees (advent)",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Spirit City: Lofi Sessions",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Shoho Games",
+        "Kavorkaplay",
+        "GDNomaD"
+      ]
+    },
+    {
+      "rank": 7,
+      "atoms": {
+        "genre": "Cycling",
+        "mechanic": "Gun Customization",
+        "setting": "Pirates",
+        "narrative": "Based On A Novel",
+        "tone": "Funny",
+        "aesthetic": "1990's"
+      },
+      "F": 2.031,
+      "z_coherence": 1.109,
+      "z_unavailability": 2.426,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Tales of Monkey Island: Complete Season",
+          "shared_atoms": 3
+        },
+        {
+          "name": "I Have No Mouth, and I Must Scream",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Return to Monkey Island",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Terrible Toybox",
+        "[2.21]",
+        "Pandaroo Interactive"
+      ]
+    },
+    {
+      "rank": 8,
+      "atoms": {
+        "genre": "Mahjong",
+        "mechanic": "Dice",
+        "setting": "Fantasy",
+        "narrative": "Nonlinear",
+        "tone": "Emotional",
+        "aesthetic": "Cartoon"
+      },
+      "F": 2.03,
+      "z_coherence": 1.408,
+      "z_unavailability": 2.296,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Arcana Alchemia",
+          "shared_atoms": 3
+        },
+        {
+          "name": "VED",
+          "shared_atoms": 3
+        },
+        {
+          "name": "HUMANS CONNECT",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Mixed Realms Pte Ltd",
+        "SOFTSTAR TECHNOLOGY(SHANGHAI)",
+        "Jump Over The Age"
+      ]
+    },
+    {
+      "rank": 9,
+      "atoms": {
+        "genre": "Spectacle fighter",
+        "mechanic": "Archery",
+        "setting": "Nature",
+        "narrative": "Lore-Rich",
+        "tone": "Nostalgia",
+        "aesthetic": "Retro"
+      },
+      "F": 2.017,
+      "z_coherence": 1.667,
+      "z_unavailability": 2.167,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Pocket Bravery",
+          "shared_atoms": 3
+        },
+        {
+          "name": "FINAL FANTASY III",
+          "shared_atoms": 3
+        },
+        {
+          "name": "FINAL FANTASY",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Lazy Bear Games",
+        "Jagex Ltd",
+        "Glitchr Studio"
+      ]
+    },
+    {
+      "rank": 10,
+      "atoms": {
+        "genre": "Mahjong",
+        "mechanic": "Character Customization",
+        "setting": "Submarine",
+        "narrative": "Choices Matter",
+        "tone": "Cozy",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 2.015,
+      "z_coherence": 1.025,
+      "z_unavailability": 2.439,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Cattle Country",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Fishing Tale",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Detective Dotson",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Castle Pixel",
+        "Targon Studios",
+        "Creative Hand"
+      ]
+    },
+    {
+      "rank": 11,
+      "atoms": {
+        "genre": "Mahjong",
+        "mechanic": "Parkour",
+        "setting": "Dinosaurs",
+        "narrative": "Artificial Intelligence",
+        "tone": "Family Friendly",
+        "aesthetic": "Voxel"
+      },
+      "F": 2.007,
+      "z_coherence": 1.392,
+      "z_unavailability": 2.27,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Spooky Mahjong",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Hello Neighbor 2",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Grow Big (or Go Home): Ultimate Edition",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Efecto Studios",
+        "Snail Games USA",
+        "Eerie Guest"
+      ]
+    },
+    {
+      "rank": 12,
+      "atoms": {
+        "genre": "Basketball",
+        "mechanic": "Logic",
+        "setting": "Mythology",
+        "narrative": "Transhumanism",
+        "tone": "Dark Comedy",
+        "aesthetic": "Comic Book"
+      },
+      "F": 2.002,
+      "z_coherence": 1.133,
+      "z_unavailability": 2.375,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Nelson and the Magic Cauldron: The Journey",
+          "shared_atoms": 3
+        },
+        {
+          "name": "PINEAPPLE: A Bittersweet Revenge",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Duks",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "DIRIGO GAMES",
+        "PATRONES & ESCONDITES",
+        "Adipson Studio"
+      ]
+    },
+    {
+      "rank": 13,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Parkour",
+        "setting": "Fantasy",
+        "narrative": "Nonlinear",
+        "tone": "Cute",
+        "aesthetic": "Electronic"
+      },
+      "F": 1.974,
+      "z_coherence": 1.029,
+      "z_unavailability": 2.379,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Spring Dash",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Puppet Kings",
+          "shared_atoms": 3
+        },
+        {
+          "name": "DEPO : Death Epileptic Pixel Origins",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "nStarcube",
+        "NEXT Studios",
+        "BiteMe Games"
+      ]
+    },
+    {
+      "rank": 14,
+      "atoms": {
+        "genre": "Sandbox",
+        "mechanic": "Archery",
+        "setting": "Vikings",
+        "narrative": "Lore-Rich",
+        "tone": "Wholesome",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.945,
+      "z_coherence": 1.383,
+      "z_unavailability": 2.186,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Call Of The Mighty Warriors",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Luna's Fishing Garden",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Vanildo's Journey",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Stoic",
+        "Lasse Zacho Malver",
+        "Mutiny Software"
+      ]
+    },
+    {
+      "rank": 15,
+      "atoms": {
+        "genre": "Metroidvania",
+        "mechanic": "Archery",
+        "setting": "Snow",
+        "narrative": "Lore-Rich",
+        "tone": "Dark Humor",
+        "aesthetic": "Electronic"
+      },
+      "F": 1.938,
+      "z_coherence": 1.014,
+      "z_unavailability": 2.334,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Alexey's Winter: Night Adventure",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Aestik",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Orten Was The Case",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "oates",
+        "CASCHA GAMES",
+        "Redblack Spade"
+      ]
+    },
+    {
+      "rank": 16,
+      "atoms": {
+        "genre": "Runner",
+        "mechanic": "Dice",
+        "setting": "Submarine",
+        "narrative": "Faith",
+        "tone": "Relaxing",
+        "aesthetic": "Old School"
+      },
+      "F": 1.904,
+      "z_coherence": 1.156,
+      "z_unavailability": 2.225,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Razortron 2000",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Riding Seas",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Synthwave Driver",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Sonalysts",
+        "二色幽紫蝶",
+        "Re零同人社"
+      ]
+    },
+    {
+      "rank": 17,
+      "atoms": {
+        "genre": "Idler",
+        "mechanic": "Destruction",
+        "setting": "Alternate History",
+        "narrative": "Based On A Novel",
+        "tone": "Memes",
+        "aesthetic": "1990's"
+      },
+      "F": 1.899,
+      "z_coherence": 1.314,
+      "z_unavailability": 2.149,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "FACEMINER",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Casual Desktop Game",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Placid Plastic Duck Simulator",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Brenntkopf Development",
+        "Stainless Games Ltd",
+        "游戏养家工作室"
+      ]
+    },
+    {
+      "rank": 18,
+      "atoms": {
+        "genre": "Traditional Roguelike",
+        "mechanic": "Stealth",
+        "setting": "Mars",
+        "narrative": "Parody",
+        "tone": "Psychedelic",
+        "aesthetic": "2.5D"
+      },
+      "F": 1.888,
+      "z_coherence": 1.212,
+      "z_unavailability": 2.178,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Code Brown: A Game About Pooping",
+          "shared_atoms": 3
+        },
+        {
+          "name": "The Zebra-Man!",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Planet Surf: The Last Wave",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "CreaTeam",
+        "Slippy Floor",
+        "Zeno Rogue"
+      ]
+    },
+    {
+      "rank": 19,
+      "atoms": {
+        "genre": "Boxing",
+        "mechanic": "Time Management",
+        "setting": "Nature",
+        "narrative": "Based On A Novel",
+        "tone": "Experimental",
+        "aesthetic": "1990's"
+      },
+      "F": 1.887,
+      "z_coherence": 1.135,
+      "z_unavailability": 2.209,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Punch Club",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Portable Farm",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Trivia Vault: Boxing Trivia",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Lazy Bear Games",
+        "DEKLAZON",
+        "Badru"
+      ]
+    },
+    {
+      "rank": 20,
+      "atoms": {
+        "genre": "2D Platformer",
+        "mechanic": "Physics",
+        "setting": "Science",
+        "narrative": "Silent Protagonist",
+        "tone": "Emotional",
+        "aesthetic": "Instrumental Music"
+      },
+      "F": 1.884,
+      "z_coherence": 1.035,
+      "z_unavailability": 2.247,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "How I learned to Skate",
+          "shared_atoms": 3
+        },
+        {
+          "name": "CODE Bunny",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Atom",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Enchant Games",
+        "cream",
+        "Free Lives"
+      ]
+    }
+  ]
+}
