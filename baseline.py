@@ -2,6 +2,8 @@
 
     python baseline.py --n 15 --mode independent   # n separate requests (the paper's "Claude independent")
     python baseline.py --n 15 --mode batch         # one request for n distinct ideas ("Claude batch")
+    python baseline.py --n 100 --mode batch --per-call 20   # one conversation, 20 more per turn,
+                                                            # each turn told to differ from all above
 """
 
 import argparse
@@ -23,12 +25,12 @@ SYSTEM_BASE = ("You are a senior game designer. Pitch original video game ideas 
                    "**How the atoms fit:** one line per atom.\n", ""))
 
 
-def ask(client, user, effort):
+def ask(client, user, effort, history=()):
     with client.beta.messages.stream(   # long outputs (15 pitches) need streaming
         model=MODEL, max_tokens=32000, system=SYSTEM_BASE,
         output_config={"effort": effort},
         betas=["server-side-fallback-2026-07-01"], fallbacks="default",
-        messages=[{"role": "user", "content": user}],
+        messages=[*history, {"role": "user", "content": user}],
     ) as stream:
         resp = stream.get_final_message()
     if resp.stop_reason == "refusal":
@@ -41,6 +43,8 @@ def main():
     ap.add_argument("--n", type=int, default=15)
     ap.add_argument("--mode", choices=["independent", "batch"], default="independent")
     ap.add_argument("--effort", default="medium")
+    ap.add_argument("--per-call", type=int, default=None,
+                    help="batch mode: ask for this many per turn of one conversation (needed past ~20)")
     args = ap.parse_args()
 
     client = anthropic.Anthropic()
@@ -49,13 +53,23 @@ def main():
             with ThreadPoolExecutor(5) as pool:
                 texts = list(pool.map(lambda _: ask(client, "Write one pitch.", args.effort), range(args.n)))
         else:
-            text = ask(client, f"Write {args.n} pitches, each as different from the others as you can make it.",
-                       args.effort)
-            texts = ["### " + t.strip() for t in re.split(r"^### ", text, flags=re.M) if t.strip()]
+            per = args.per_call or args.n
+            history, texts = [], []
+            while len(texts) < args.n:
+                m = min(per, args.n - len(texts))
+                user = (f"Write {m} pitches, each as different from the others as you can make it." if not texts
+                        else f"Write {m} more pitches, each as different as you can make it from each other "
+                             f"and from every pitch above.")
+                text = ask(client, user, args.effort, history)
+                new = ["### " + t.strip() for t in re.split(r"^### ", text, flags=re.M) if "**Logline" in t]
+                texts += new
+                history += [{"role": "user", "content": user}, {"role": "assistant", "content": text}]
+                print(f"{len(texts)} pitches so far")
+            texts = texts[:args.n]
     except anthropic.AuthenticationError:
         raise SystemExit("No Claude API credentials. Run `ant auth login` or set ANTHROPIC_API_KEY.")
 
-    out = Path(f"pitches_baseline_{args.mode}.md")
+    out = Path(f"pitches_baseline_{args.mode}{'' if args.n <= 15 else args.n}.md")
     sections = [f"# Baseline pitches ({args.mode}, plain Claude)\n"]
     sections += [f"## {i}. baseline\n\n{t}\n" for i, t in enumerate(texts, 1) if t]
     out.write_text("\n".join(sections), encoding="utf-8")

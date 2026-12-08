@@ -1,0 +1,404 @@
+{
+ "n": 95,
+ "facets": {
+  "premise": {
+   "vocab_size": 60,
+   "pitches_llm5_100.md": {
+    "distinct": 53,
+    "effective": 40.7,
+    "top3_share": 0.19,
+    "top": [
+     [
+      "survivors rebuilding after collapse",
+      26
+     ],
+     [
+      "searching for missing family",
+      17
+     ],
+     [
+      "lone fighter versus hordes",
+      16
+     ],
+     [
+      "holding out against waves",
+      12
+     ],
+     [
+      "quest for legendary relics",
+      12
+     ]
+    ]
+   },
+   "pitches_baseline_batch100.md": {
+    "distinct": 50,
+    "effective": 28.8,
+    "top3_share": 0.31,
+    "top": [
+     [
+      "working an everyday job",
+      40
+     ],
+     [
+      "survivors rebuilding after collapse",
+      33
+     ],
+     [
+      "struggling artist chasing success",
+      16
+     ],
+     [
+      "stranded far from home",
+      15
+     ],
+     [
+      "detective solving murders",
+      13
+     ]
+    ]
+   }
+  },
+  "conflict": {
+   "vocab_size": 58,
+   "pitches_llm5_100.md": {
+    "distinct": 53,
+    "effective": 38.1,
+    "top3_share": 0.18,
+    "top": [
+     [
+      "ominous unknown mystery",
+      22
+     ],
+     [
+      "ai opponents head to head",
+      20
+     ],
+     [
+      "factions vying for control",
+      19
+     ],
+     [
+      "escalating enemy waves",
+      17
+     ],
+     [
+      "harsh environment and disasters",
+      17
+     ]
+    ]
+   },
+   "pitches_baseline_batch100.md": {
+    "distinct": 47,
+    "effective": 27.7,
+    "top3_share": 0.3,
+    "top": [
+     [
+      "harsh environment and disasters",
+      36
+     ],
+     [
+      "minimal or no opposition",
+      34
+     ],
+     [
+      "ominous unknown mystery",
+      27
+     ],
+     [
+      "demanding bosses and deadlines",
+      22
+     ],
+     [
+      "dwindling survival supplies",
+      18
+     ]
+    ]
+   }
+  },
+  "theme": {
+   "vocab_size": 59,
+   "pitches_llm5_100.md": {
+    "distinct": 53,
+    "effective": 41.7,
+    "top3_share": 0.14,
+    "top": [
+     [
+      "rebuilding after ruin",
+      18
+     ],
+     [
+      "trust and betrayal",
+      17
+     ],
+     [
+      "competition and rivalry",
+      17
+     ],
+     [
+      "uncovering hidden truths",
+      15
+     ],
+     [
+      "sacrifice for others",
+      15
+     ]
+    ]
+   },
+   "pitches_baseline_batch100.md": {
+    "distinct": 52,
+    "effective": 39.0,
+    "top3_share": 0.15,
+    "top": [
+     [
+      "mastery through practice",
+      22
+     ],
+     [
+      "rebuilding after ruin",
+      17
+     ],
+     [
+      "uncovering hidden truths",
+      16
+     ],
+     [
+      "competition and rivalry",
+      16
+     ],
+     [
+      "survival under scarcity",
+      16
+     ]
+    ]
+   }
+  },
+  "protagonist": {
+   "vocab_size": 59,
+   "pitches_llm5_100.md": {
+    "distinct": 52,
+    "effective": 40.2,
+    "top3_share": 0.16,
+    "top": [
+     [
+      "lone survivor",
+      14
+     ],
+     [
+      "searcher for a lost loved one",
+      13
+     ],
+     [
+      "private detective investigator",
+      9
+     ],
+     [
+      "hands-on squad leader",
+      9
+     ],
+     [
+      "small animal hero",
+      9
+     ]
+    ]
+   },
+   "pitches_baseline_batch100.md": {
+    "distinct": 47,
+    "effective": 36.1,
+    "top3_share": 0.2,
+    "top": [
+     [
+      "everyday office worker",
+      19
+     ],
+     [
+      "working vehicle operator",
+      11
+     ],
+     [
+      "private detective investigator",
+      10
+     ],
+     [
+      "lone survivor",
+      9
+     ],
+     [
+      "struggling creative artist",
+      8
+     ]
+    ]
+   }
+  },
+  "place": {
+   "vocab_size": 68,
+   "pitches_llm5_100.md": {
+    "distinct": 61,
+    "effective": 49.5,
+    "top3_share": 0.12,
+    "top": [
+     [
+      "small coastal town",
+      12
+     ],
+     [
+      "sprawling open city",
+      12
+     ],
+     [
+      "quiet small town",
+      11
+     ],
+     [
+      "survivor settlement",
+      10
+     ],
+     [
+      "ancient ruins and temples",
+      10
+     ]
+    ]
+   },
+   "pitches_baseline_batch100.md": {
+    "distinct": 59,
+    "effective": 41.8,
+    "top3_share": 0.19,
+    "top": [
+     [
+      "small coastal town",
+      19
+     ],
+     [
+      "countryside farm",
+      17
+     ],
+     [
+      "office workplace",
+      12
+     ],
+     [
+      "quiet small town",
+      10
+     ],
+     [
+      "historical era lands",
+      10
+     ]
+    ]
+   }
+  },
+  "mood": {
+   "vocab_size": 54,
+   "pitches_llm5_100.md": {
+    "distinct": 48,
+    "effective": 34.4,
+    "top3_share": 0.22,
+    "top": [
+     [
+      "tense strategic pressure",
+      26
+     ],
+     [
+      "bittersweet melancholy",
+      25
+     ],
+     [
+      "grim desperate determination",
+      22
+     ],
+     [
+      "whimsical wonder",
+      18
+     ],
+     [
+      "frantic urgent rush",
+      17
+     ]
+    ]
+   },
+   "pitches_baseline_batch100.md": {
+    "distinct": 44,
+    "effective": 30.6,
+    "top3_share": 0.22,
+    "top": [
+     [
+      "bittersweet melancholy",
+      35
+     ],
+     [
+      "tense strategic pressure",
+      16
+     ],
+     [
+      "warm camaraderie",
+      16
+     ],
+     [
+      "curious discovery",
+      15
+     ],
+     [
+      "methodical tactical focus",
+      14
+     ]
+    ]
+   }
+  },
+  "ambience": {
+   "vocab_size": 60,
+   "pitches_llm5_100.md": {
+    "distinct": 57,
+    "effective": 45.2,
+    "top3_share": 0.17,
+    "top": [
+     [
+      "eerie unsettling soundscape",
+      26
+     ],
+     [
+      "storybook watercolor illustration",
+      16
+     ],
+     [
+      "bright cartoony colors",
+      14
+     ],
+     [
+      "chiptune soundtrack",
+      13
+     ],
+     [
+      "thunderous war battlefield",
+      12
+     ]
+    ]
+   },
+   "pitches_baseline_batch100.md": {
+    "distinct": 49,
+    "effective": 33.6,
+    "top3_share": 0.2,
+    "top": [
+     [
+      "eerie unsettling soundscape",
+      22
+     ],
+     [
+      "historical period warfare",
+      20
+     ],
+     [
+      "bustling urban city",
+      20
+     ],
+     [
+      "sunlit pastoral countryside",
+      16
+     ],
+     [
+      "calm ambient music",
+      15
+     ]
+    ]
+   }
+  }
+ }
+}

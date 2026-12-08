@@ -7,6 +7,7 @@ Credentials: `ant auth login`, or set ANTHROPIC_API_KEY.
 """
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import json
 from pathlib import Path
 
@@ -46,6 +47,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("ideas")
     ap.add_argument("--n", type=int, default=None, help="only the first n ideas")
+    ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"])
     args = ap.parse_args()
@@ -63,8 +65,13 @@ def main():
         return
 
     client = anthropic.Anthropic()
-    sections = [f"# Pitches (beta = {data['beta']})\n"]
-    for idea in ideas:
+    try:
+        client.models.retrieve(MODEL)   # fail fast on missing credentials, before the thread pool
+    except anthropic.AuthenticationError:
+        raise SystemExit("No Claude API credentials. Run `ant auth login` or set ANTHROPIC_API_KEY, "
+                         "or use --dry-run to only write the prompts.")
+
+    def pitch(idea):
         try:
             resp = client.beta.messages.create(
                 model=MODEL,
@@ -76,20 +83,21 @@ def main():
                 fallbacks="default",
                 messages=[{"role": "user", "content": prompt_for(idea, data["facets"])}],
             )
-        except anthropic.AuthenticationError:
-            raise SystemExit("No Claude API credentials. Run `ant auth login` or set ANTHROPIC_API_KEY, "
-                             "or use --dry-run to only write the prompts.")
         except anthropic.APIStatusError as e:
             print(f"idea {idea['rank']}: API error {e.status_code}, skipped")
-            continue
+            return None
         if resp.stop_reason == "refusal":
             print(f"idea {idea['rank']}: declined, skipped")
-            continue
+            return None
         text = "".join(b.text for b in resp.content if b.type == "text").strip()
         atoms = " · ".join(idea["atoms"].values())
-        sections.append(f"## {idea['rank']}. {atoms}\n\n*zC {idea['z_coherence']:+.2f}, "
-                        f"zU {idea['z_unavailability']:+.2f}*\n\n{text}\n")
         print(f"idea {idea['rank']} done")
+        return (f"## {idea['rank']}. {atoms}\n\n*zC {idea['z_coherence']:+.2f}, "
+                f"zU {idea['z_unavailability']:+.2f}*\n\n{text}\n")
+
+    with ThreadPoolExecutor(args.workers) as pool:
+        results = list(pool.map(pitch, ideas))   # keeps rank order
+    sections = [f"# Pitches (beta = {data['beta']})\n"] + [r for r in results if r]
 
     out = Path(f"{stem}.md")
     out.write_text("\n".join(sections), encoding="utf-8")

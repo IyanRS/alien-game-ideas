@@ -90,6 +90,7 @@ python decode.py ideas_llm_beta0.5.json
 ```
 python baseline.py --n 15 --mode independent     # same pitch format, no atoms
 python blind.py pitches_llm_beta0.5.md pitches_baseline_independent.md --n 15
+python coverage.py pitches_llm5_100.md pitches_baseline_batch100.md --n 95   # concept coverage
 ```
 
 `blind.py` prints a diversity score per source (Vendi score and near-duplicate share, as in the paper) and
@@ -129,6 +130,48 @@ They differ in kind:
 - **4 facets** (genre, premise, place, mood; `ideas_llm4_beta0.5.json`): reads like mad-libs, e.g. Hockey +
   relic quest + fantasy overworld. With one slot for form, all the novelty comes from putting an odd genre
   into a stock story frame, and Musou shows up 3 times. Not decoded.
+
+### At volume: 100 sampler ideas vs 95 from plain Opus
+
+- **Sampler:** 5 facets, β=0.5, 2,000 seeds. Output in `ideas_llm5_100.json` and `pitches_llm5_100.md`.
+- **Plain Opus:** one conversation, 20 pitches per turn, each turn told to differ from everything above. Run with
+  `baseline.py --mode batch --n 100 --per-call 20`; output in `pitches_baseline_batch100.md`. That turn gave
+  95 real pitches after headers were dropped.
+
+**Word-level diversity is a tie.** Vendi/n is 0.94 for the sampler and 0.96 for plain Opus, with 0%
+near-duplicates for both. Remembering its own earlier pitches is enough for Opus to avoid repeating words.
+
+**Concept coverage favours the sampler** (`coverage.py`, `coverage.json`). The same Haiku tagger and story
+vocabulary used for real games tags all 190 pitches. The table gives the effective number of atoms used per
+facet:
+
+| facet | sampler | plain Opus | steered by sampler? |
+|---|---|---|---|
+| premise | 40.7 | 28.8 | yes |
+| conflict | 38.1 | 27.7 | no |
+| theme | 41.7 | 39.0 | no |
+| protagonist | 40.2 | 36.1 | no |
+| place | 49.5 | 41.8 | no |
+| mood | 34.4 | 30.6 | yes |
+| ambience | 45.2 | 33.6 | yes |
+
+The sampler steers premise, mood and ambience, so those three favour it by construction. It also leads on all
+four facets it never controls, by a large margin on conflict and place.
+
+Plain Opus has a strong house style:
+- 40 of its 95 pitches have "working an everyday job" as a premise.
+- 34 have "minimal or no opposition" as a conflict.
+- Places lean toward coastal towns, farms and offices.
+- Titles include *Docent*, *Curator*, *Barrelman*, *Selvedge* and *Short Back and Sides*.
+
+The sampler has leanings too ("survivors rebuilding", "eerie soundscape"), but its most common atoms hold
+less of the total.
+
+**Caveats:**
+- The vocabulary comes from Steam games. Opus's "obscure profession" pitches may be novel in ways this
+  vocabulary can't see.
+- Tagger and writer are both Claude.
+- Coverage is not quality. The blind ratings still decide that.
 
 The blind ratings in `blind_review.md` are the comparison that matters. It now holds 60 pitches (7-facet,
 5-facet and both baselines) and is not rated yet.
