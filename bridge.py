@@ -20,6 +20,9 @@ Predictors:
   llm          (with --llm) a language model picks the visible atoms of the facet that a game built on the hidden
                atom would play like; their rows are averaged. Same idea as knn, but neighbours by play, not wording
   llm+knn      the average of the two
+  llm-form     (with --llm) the model picks the genres and mechanics a game built on the hidden atom would use;
+               the hidden atom gets the rows of the 5 visible siblings that go best with those picks
+  llm+llm-form the average of llm and llm-form
   full         the model that saw the atoms (upper bound)
 
 Embeddings and chat answers come from a local OpenAI-compatible server (LM Studio by default) and are cached.
@@ -101,6 +104,17 @@ Pick up to {n} existing {facet}s whose games would most resemble a game built on
 what the player does, its pacing, which genres and mechanics suit it, who it is for. Ignore ones that only share
 words, setting or surface mood. Best first. Answer with JSON only: {{"picks": [numbers]}}"""
 
+FORM_PROMPT = """You help a game designer. A new {facet} for a video game:
+
+  {target}
+
+Video game genres and mechanics, numbered:
+{options}
+
+Pick up to {n} genres or mechanics that a game built on the new {facet} would most naturally use: the ones that
+would turn it into play. Prefer specific ones that fit this {facet} over ones that would fit almost anything.
+Best first. Answer with JSON only: {{"picks": [numbers]}}"""
+
 _pick_lock = threading.Lock()
 
 
@@ -112,19 +126,22 @@ class Picker:
         self.cache = json.loads(PICK_CACHE.read_text(encoding="utf-8")) if PICK_CACHE.exists() else {}
         self.calls = 0
 
-    def pick(self, facet, target, options):
+    def pick(self, facet, target, options, template=PICK_PROMPT):
         """-> indices into options."""
-        prompt = PICK_PROMPT.format(facet=facet, target=target, n=self.n,
-                                    options="\n".join(f"{i}. {o}" for i, o in enumerate(options, 1)))
+        prompt = template.format(facet=facet, target=target, n=self.n,
+                                 options="\n".join(f"{i}. {o}" for i, o in enumerate(options, 1)))
         key = hashlib.sha1(f"{self.model}|{prompt}".encode()).hexdigest()
         if key not in self.cache:
-            r = requests.post(self.url, timeout=600, json={
-                "model": self.model, "temperature": 0, "max_tokens": 200, "reasoning_effort": "none",
-                "messages": [{"role": "user", "content": prompt}],
-                "response_format": {"type": "json_schema", "json_schema": {"name": "picks", "strict": True, "schema": {
-                    "type": "object", "required": ["picks"], "additionalProperties": False,
-                    "properties": {"picks": {"type": "array", "items": {"type": "integer"}, "maxItems": self.n}}}}},
-            })
+            for attempt in range(3):      # LM Studio occasionally answers 400 to a request it accepts on retry
+                r = requests.post(self.url, timeout=600, json={
+                    "model": self.model, "temperature": 0, "max_tokens": 200, "reasoning_effort": "none",
+                    "messages": [{"role": "user", "content": prompt}],
+                    "response_format": {"type": "json_schema", "json_schema": {"name": "picks", "strict": True, "schema": {
+                        "type": "object", "required": ["picks"], "additionalProperties": False,
+                        "properties": {"picks": {"type": "array", "items": {"type": "integer"}, "maxItems": self.n}}}}},
+                })
+                if r.status_code == 200:
+                    break
             if r.status_code != 200:
                 raise RuntimeError(f"{r.status_code} from {self.url}: {r.text[:500]}")
             text = r.json()["choices"][0]["message"].get("content") or ""
@@ -137,7 +154,7 @@ class Picker:
 
     def pick_many(self, jobs):
         with ThreadPoolExecutor(self.workers) as ex:
-            return list(ex.map(lambda j: self.pick(*j), jobs))
+            return list(ex.map(lambda j: self.pick(*j[:3], **({"template": j[3]} if len(j) > 3 else {})), jobs))
 
     def save(self):
         with _pick_lock:
@@ -211,7 +228,15 @@ def main():
     real = [faceted_set_of(a, corpus.facet_of, SET_FACETS) for a in test.atom_lists]
     real = np.array([r for r in real if r is not None])
     slot_of = {f: i for i, f in enumerate(SET_FACETS)}
-    models = ["facet mean", "knn", "ridge"] + (["llm", "llm+knn"] if picker else [])
+    models = ["facet mean", "knn", "ridge"] + (["llm", "llm+knn", "llm-form", "llm+llm-form"] if picker else [])
+    if picker:
+        # one call per story atom: which genres and mechanics would turn it into play. All of them are visible
+        form_ids = np.concatenate([corpus.atoms_in(f, for_ideas=True) for f in FORM])
+        form_opts = [desc[a] for a in form_ids]
+        fp = picker.pick_many([(str(corpus.facet_of[h]), desc[h], form_opts, FORM_PROMPT) for h in story])
+        picker.save()
+        form_picks = {int(h): form_ids[p] for h, p in zip(story, fp)}
+        print(f"genre/mechanic picks for {len(story)} story atoms, {picker.calls} new model calls", flush=True)
     pair_pred = {m: [] for m in models}
     pair_true, pair_kind = [], []
     per_atom = []          # (max similarity to a visible atom of its facet, knn Spearman on its story-form cells)
@@ -241,11 +266,25 @@ def main():
                 llm_pred = np.vstack([rows[keep[p]].mean(0) if p else rows[keep].mean(0)
                                       for keep, p in zip(keeps, picks)])
                 picker.save()
+                # llm-form: the siblings whose coherence with the picked genres and mechanics is highest
+                form_pred = []
+                for h, keep in zip(hid, keeps):
+                    fpk = form_picks[int(h)]
+                    if len(fpk):
+                        prof = rows[keep][:, pos[fpk]].mean(1)
+                        form_pred.append(rows[keep[np.argsort(-prof)[:5]]].mean(0))
+                    else:
+                        form_pred.append(rows[keep].mean(0))
+                form_pred = np.vstack(form_pred)
             for m in models:
                 if m == "llm":
                     pred = llm_pred
                 elif m == "llm+knn":
                     pred = 0.5 * (llm_pred + P["knn"][np.ix_(hid, visible)])
+                elif m == "llm-form":
+                    pred = form_pred
+                elif m == "llm+llm-form":
+                    pred = 0.5 * (llm_pred + form_pred)
                 else:
                     pred = np.vstack([predict_rows(m, E, [h], vis_same[keep], rows[keep], k=args.k, alpha=args.alpha)
                                       for h, keep in zip(hid, keeps)])
@@ -308,6 +347,19 @@ def main():
         report["sets"][m] = round(float(a), 3)
         print(f"{m:12s} {a:.3f}")
 
+    if picker:
+        # are the picked genres and mechanics ones the atom really goes with? percentile of each pick's pair score
+        # among all genre/mechanic atoms, in the model that saw every atom (0.5 = random picks)
+        pct = []
+        for h in story:
+            fpk = form_picks[int(h)]
+            if len(fpk):
+                row = full.P[h, form_ids]
+                pct.append(float(np.mean([(row < full.P[h, a]).mean() for a in fpk])))
+        report["form_pick_percentile"] = round(float(np.mean(pct)), 3)
+        print(f"\ngenre/mechanic picks: mean percentile of their true pair score {np.mean(pct):.2f} (random 0.50), "
+              f"{len(pct)} atoms with picks")
+
     # does the bridge get worse for atoms unlike anything visible? outside atoms will sit further out
     pa = pd.DataFrame(per_atom, columns=["max_sim", "rho"])
     pa["band"] = pd.qcut(pa.max_sim, 3, labels=["least similar third", "middle third", "most similar third"])
@@ -317,23 +369,39 @@ def main():
     print(bands.round(3).to_string())
     report["by_similarity"] = bands.round(3).reset_index().astype({"band": str}).to_dict("records")
 
-    # where would atoms from outside games land? premise-like subjects plain Opus liked
-    outside = ["change-ringing church bells", "keeping records with knotted cords (khipu)", "running a village barbershop",
-               "night shift at a sleep clinic", "delivering mail to nomadic herders"]
+    # where would atoms from outside games land? premise-like subjects plain Opus liked, written like the
+    # vocabulary's own entries (name: one-sentence definition)
+    outside = [
+        "change-ringing church bells: A band of ringers pulls ropes to sound a tower's bells in mathematically "
+        "ordered sequences, each ringer tracking their bell's changing place by ear and memory.",
+        "keeping records with knotted cords (khipu): Recording a community's census, tribute and history in knotted "
+        "cords, where knot type, position and colour encode numbers that must be tied and read accurately.",
+        "running a village barbershop: Cutting hair to each customer's taste, keeping regulars happy and hearing "
+        "the town's news from the chair.",
+        "night shift at a sleep clinic: Watching sleeping patients' monitors and brainwave traces through the night, "
+        "scoring sleep stages and responding to anything unusual.",
+        "delivering mail to nomadic herders: Carrying letters across open steppe to herding families who move with "
+        "the seasons, finding each camp from clues, landmarks and word of mouth.",
+    ]
     vis_premise = np.flatnonzero(corpus.facet_of == "premise")
-    Eo = embed([f"clustering: premise in video games: {t}" for t in outside], args.url, args.model)
+    Eo = embed([f"clustering: premise in video games: " + t.replace(": ", ". ", 1) for t in outside],
+               args.url, args.model)
     sims = (Eo @ E[vis_premise].T)
     report["outside_examples"] = []
     print("\noutside subjects as premises: similarity to the nearest game premise atom")
     for t, s_ in zip(outside, sims):
         j = int(np.argmax(s_))
+        name = t.split(": ", 1)[0]
         report["outside_examples"].append({"text": t, "max_sim": round(float(s_[j]), 3),
                                            "nearest": corpus.vocab[vis_premise[j]]})
-        print(f"  {s_[j]:.3f}  {t}  ->  {corpus.vocab[vis_premise[j]]}")
+        print(f"  {s_[j]:.3f}  {name}  ->  {corpus.vocab[vis_premise[j]]}")
         if picker:
             p = picker.pick("premise", t, [desc[v] for v in vis_premise])
             report["outside_examples"][-1]["llm_picks"] = [corpus.vocab[vis_premise[i]] for i in p]
-            print(f"         {args.llm}: " + "; ".join(report["outside_examples"][-1]["llm_picks"]))
+            print(f"         plays like: " + "; ".join(report["outside_examples"][-1]["llm_picks"]))
+            p = picker.pick("premise", t, form_opts, FORM_PROMPT)
+            report["outside_examples"][-1]["llm_form_picks"] = [corpus.vocab[form_ids[i]] for i in p]
+            print(f"         genres/mechanics: " + "; ".join(report["outside_examples"][-1]["llm_form_picks"]))
     if picker:
         picker.save()
     Path(args.out).write_text(json.dumps(report, indent=2))

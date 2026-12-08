@@ -50,6 +50,24 @@
         "story-form": 14447,
         "story-story": 40744
       }
+    },
+    "llm-form": {
+      "all": 0.391,
+      "story-form": 0.397,
+      "story-story": 0.385,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    },
+    "llm+llm-form": {
+      "all": 0.416,
+      "story-form": 0.393,
+      "story-story": 0.417,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
     }
   },
   "sets": {
@@ -58,8 +76,11 @@
     "ridge": 0.504,
     "llm": 0.566,
     "llm+knn": 0.557,
+    "llm-form": 0.586,
+    "llm+llm-form": 0.582,
     "full": 0.716
   },
+  "form_pick_percentile": 0.741,
   "by_similarity": [
     {
       "band": "least similar third",
@@ -85,32 +106,46 @@
   ],
   "outside_examples": [
     {
-      "text": "change-ringing church bells",
-      "max_sim": 0.865,
-      "nearest": "journey through the afterlife",
+      "text": "change-ringing church bells: A band of ringers pulls ropes to sound a tower's bells in mathematically ordered sequences, each ringer tracking their bell's changing place by ear and memory.",
+      "max_sim": 0.84,
+      "nearest": "ascending a deadly tower",
       "llm_picks": [
         "delving into treacherous dungeons",
         "hidden object scene search",
         "puzzles unlocking art rewards",
         "restoring an inherited property",
-        "working an everyday job"
+        "trapped and escaping confinement"
+      ],
+      "llm_form_picks": [
+        "Rhythm",
+        "Quick-Time Events",
+        "Inventory Management",
+        "Automation",
+        "Baseball"
       ]
     },
     {
-      "text": "keeping records with knotted cords (khipu)",
-      "max_sim": 0.845,
-      "nearest": "trapped and escaping confinement",
+      "text": "keeping records with knotted cords (khipu): Recording a community's census, tribute and history in knotted cords, where knot type, position and colour encode numbers that must be tied and read accurately.",
+      "max_sim": 0.817,
+      "nearest": "expedition to uncharted lands",
       "llm_picks": [
         "restoring an inherited property",
-        "working an everyday job",
         "puzzles unlocking art rewards",
+        "working an everyday job",
         "delving into treacherous dungeons",
         "guiding a nation to dominance"
+      ],
+      "llm_form_picks": [
+        "2D Fighter",
+        "Puzzle-Platformer",
+        "Inventory Management",
+        "Stealth",
+        "Tabletop"
       ]
     },
     {
-      "text": "running a village barbershop",
-      "max_sim": 0.859,
+      "text": "running a village barbershop: Cutting hair to each customer's taste, keeping regulars happy and hearing the town's news from the chair.",
+      "max_sim": 0.856,
       "nearest": "cozy small-town life",
       "llm_picks": [
         "building a business from nothing",
@@ -118,30 +153,51 @@
         "restoring an inherited property",
         "working an everyday job",
         "sports career and club management"
+      ],
+      "llm_form_picks": [
+        "Shop Keeper",
+        "Cooking",
+        "Time Management",
+        "Minigames",
+        "Visual Novel"
       ]
     },
     {
-      "text": "night shift at a sleep clinic",
-      "max_sim": 0.909,
+      "text": "night shift at a sleep clinic: Watching sleeping patients' monitors and brainwave traces through the night, scoring sleep stages and responding to anything unusual.",
+      "max_sim": 0.894,
       "nearest": "night shift horror job",
       "llm_picks": [
         "night shift horror job",
         "holding out against waves",
         "working an everyday job",
-        "detective solving murders",
-        "restoring an inherited property"
+        "cozy small-town life",
+        "haunted house investigation"
+      ],
+      "llm_form_picks": [
+        "Medical Sim",
+        "Time Management",
+        "Job Simulator",
+        "Point & Click",
+        "Walking Simulator"
       ]
     },
     {
-      "text": "delivering mail to nomadic herders",
-      "max_sim": 0.86,
+      "text": "delivering mail to nomadic herders: Carrying letters across open steppe to herding families who move with the seasons, finding each camp from clues, landmarks and word of mouth.",
+      "max_sim": 0.883,
       "nearest": "expedition to uncharted lands",
       "llm_picks": [
         "cozy small-town life",
+        "small creature's long journey",
         "working an everyday job",
-        "building a business from nothing",
-        "restoring an inherited property",
-        "holding out against waves"
+        "expedition to uncharted lands",
+        "building a business from nothing"
+      ],
+      "llm_form_picks": [
+        "BMX",
+        "Point & Click",
+        "Sandbox",
+        "Parkour",
+        "Time Management"
       ]
     }
   ]
