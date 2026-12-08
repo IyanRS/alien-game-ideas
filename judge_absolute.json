@@ -1,0 +1,83 @@
+{
+ "by_source": {
+  "pitches_baseline_batch.md": {
+   "opus": {
+    "originality": 4.2,
+    "coherence": 4.47,
+    "appeal": 2.87
+   },
+   "sonnet": {
+    "originality": 4.13,
+    "coherence": 4.27,
+    "appeal": 2.93
+   }
+  },
+  "pitches_baseline_independent.md": {
+   "opus": {
+    "originality": 5.0,
+    "coherence": 4.2,
+    "appeal": 2.8
+   },
+   "sonnet": {
+    "originality": 4.73,
+    "coherence": 4.0,
+    "appeal": 3.0
+   }
+  },
+  "pitches_llm5_beta0.5.md": {
+   "opus": {
+    "originality": 4.2,
+    "coherence": 4.2,
+    "appeal": 3.0
+   },
+   "sonnet": {
+    "originality": 3.93,
+    "coherence": 4.13,
+    "appeal": 3.07
+   }
+  },
+  "pitches_llm5_prompt2.md": {
+   "opus": {
+    "originality": 3.97,
+    "coherence": 4.07,
+    "appeal": 3.23
+   },
+   "sonnet": {
+    "originality": 3.9,
+    "coherence": 4.03,
+    "appeal": 3.3
+   }
+  },
+  "pitches_llm_beta0.5.md": {
+   "opus": {
+    "originality": 4.07,
+    "coherence": 4.07,
+    "appeal": 2.93
+   },
+   "sonnet": {
+    "originality": 4.0,
+    "coherence": 4.13,
+    "appeal": 3.0
+   }
+  }
+ },
+ "agreement_with_human": {
+  "opus": {
+   "n": 35,
+   "originality": 0.1,
+   "coherence": -0.08,
+   "appeal": 0.14
+  },
+  "sonnet": {
+   "n": 35,
+   "originality": -0.09,
+   "coherence": 0.1,
+   "appeal": 0.27
+  }
+ },
+ "judge_agreement": {
+  "originality": 0.71,
+  "coherence": 0.63,
+  "appeal": 0.79
+ }
+}

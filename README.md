@@ -241,6 +241,34 @@ python translate_review.py        # optional: Spanish copy, blind_review_es.md (
 `blind.py --score` reads either file. It now holds 60 pitches (7-facet,
 5-facet and both baselines) and is not rated yet.
 
+### LLM judges (`judge.py`)
+
+Opus 5.5 and Sonnet 5.5 judge each pitch blind to its source, using a 1–5 rubric for originality, coherence and
+appeal. Absolute scores cost about $1.50 for 90 pitches; head-to-head about $2 for 30 pairs.
+
+**Absolute scores** (`judge_absolute.json`, the 90 review pitches):
+- The two judges agree with each other: rank correlation 0.63–0.79.
+- They don't agree with the 35 human ratings: −0.09 to +0.27.
+- Every source scores about 4 on originality and coherence.
+- The separate-call baseline, 10 of whose 15 pitches are about bell-ringing, gets the *highest* originality
+  (Opus 5.00). A judge sees one pitch at a time, so it can't notice repetition. The human reviewer did.
+
+**Head-to-head** (`judge_pairwise.json`): 30 random pairs of sampler pitches (5 facets, new prompt) against plain
+Opus at volume (`pitches_baseline_batch100.md`). Each pair is judged in both orders, which cancels the judges'
+58–60% lean toward the pitch shown first. Win rate of the sampler, with 95% intervals:
+
+| judge | originality | coherence | appeal |
+|---|---|---|---|
+| Opus | 0.25 [0.12–0.38] | 0.48 [0.32–0.65] | **0.90** [0.77–1.00] |
+| Sonnet | 0.37 [0.22–0.52] | 0.62 [0.45–0.77] | **0.88** [0.78–0.97] |
+
+Both judges find plain Opus's niche, everyday-job pitches more original one pitch at a time. They find the
+sampler's genre-grounded pitches far more appealing, with coherence about even. At β=0.5 the sampler trades
+per-pitch strangeness for appeal and breadth.
+
+LLM judges are useful for cheap, consistent comparisons between versions of this tool. They don't stand in
+for a human reader: they disagree with the one we have and can't see repetition across a set.
+
 ## Known limitations
 
 - **Seven-atom sets are sparse on a 5k-game trial.** Story-atom ideas reach only z(C) of about +1 to +2.7, and

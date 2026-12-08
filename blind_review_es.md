@@ -23,7 +23,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** Esperar a que maduren los cultivos podría ralentizar el ritmo y hacer que la escalada resulte tediosa. Para probarlo de forma barata, haz un prototipo en papel de tres anillos con batallas de dados y un temporizador de cultivos, y mide si los jugadores discuten entre «alimentar el tallo» o «comer esta noche».
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 5/5 · coherencia 4/5 · ganas de hacerlo 2/5
 
 ---
 
@@ -46,7 +46,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** El intercambio de favores podría convertirse en un árido trabajo de hoja de cálculo que ahogue el tono oscuro de cuento. Para probarlo a bajo costo, haz un prototipo en papel con fichas de pagarés y una votación del concejo narrada, y observa si los jugadores hablan de los aldeanos o de los números.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 4/5 · coherencia 4/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -68,7 +68,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** Aprender idiomas inventados podría agotar a los jugadores. Para comprobarlo, hay que prototipar un vocabulario de 30 palabras con glosas y ver si los jugadores se sienten ingeniosos tras cinco conversaciones.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 4/5 · coherencia 4/5 · ganas de hacerlo 2/5
 
 ---
 
@@ -91,7 +91,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** Una única bestia que siempre persigue la pelota podría convertirse en un kiteo predecible en lugar de táctica. Para probarlo a bajo coste, haz un prototipo en papel de una sola terraza sobre una cuadrícula, con embestidas del dragón decididas por dados, y observa si los jugadores trazan planes reales o simplemente se pasan la perla en círculos.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 5/5 · coherencia 5/5 · ganas de hacerlo 3/5
 
 ---
 
@@ -113,7 +113,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** El tiempo podría parecer aleatorio en lugar de algo que se puede deducir. Para comprobarlo, redacta un conjunto oculto de reglas con unos pocos patrones causales, da a los jugadores una hoja de cálculo con señales y verifica si su acierto mejora a lo largo de diez rondas.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 5/5 · coherencia 5/5 · ganas de hacerlo 4/5
 
 ---
 
@@ -136,7 +136,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** Evaluar juegos de palabras abiertos podría resultar arbitrario y dejar a los jugadores sin saber por qué los lectores entendieron o no un mensaje. Para probarlo de forma barata, haz un prototipo en papel con fichas de letras, un amigo que haga de censor con una lista negra escrita y un tercer jugador que solo vea el resultado censurado y tenga que adivinar el dato oculto.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 5/5 · coherencia 5/5 · ganas de hacerlo 3/5
 
 ---
 
@@ -159,7 +159,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** Si la masacre resulta más divertida que el parlamento, los jugadores ignorarán la diplomacia. Para comprobarlo, hay que construir un campamento en grey-box en el que una compañía ganada para tu bando facilite visiblemente el siguiente combate, y luego medir si los playtesters eligen hablar.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 4/5 · coherencia 4/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -181,7 +181,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** La habilidad de puntería y la deducción política pueden sentirse como dos juegos distintos. Pruébalo de forma barata con un prototipo en papel: un jugador coloca disparos en un mapa de la ciudad y otro hace de inquisidor y deduce quién disparó a partir de los ángulos. Comprueba si la colocación de los disparos genera la tensión por sí sola.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 4/5 · coherencia 4/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -204,7 +204,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** La notación del toque de cambios es opaca, así que el juego podría reducirse a memorizar tablas de números en lugar de escuchar y guiar. Para probarlo de forma barata, haz un prototipo en papel: un jugador toca cuatro campanas de mano siguiendo tarjetas impresas mientras otro jugador, el «barco», con los ojos vendados, recorre una sala marcada con cinta guiándose solo por el sonido. Si el barco llega al puerto y ambos jugadores discuten con entusiasmo sobre las llamadas, el núcleo funciona.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 5/5 · coherencia 5/5 · ganas de hacerlo 3/5
 
 ---
 
@@ -229,7 +229,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Prueba económica:** Construir una arena en greybox con armas que tiran dados al recargar y una vista previa visible de la "siguiente tirada". Comprobar si los jugadores empiezan a sincronizar sus recargas a propósito.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 4/5 · coherencia 4/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -252,7 +252,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** Esperar la evaporación podría sentirse como tiempo muerto en lugar de tensión. Para probarlo de forma barata, construye un prototipo en papel con dados para el clima y un temporizador para las mareas, y comprueba si los jugadores sufren al decidir entre sellar un estanque antes de tiempo por dinero o aguantar para obtener un recuerdo nítido.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 4/5 · coherencia 3/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -274,7 +274,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** Las herramientas de construcción podrían ralentizar muchísimo el plataformeo. Para comprobarlo, crea un nivel en 2D con tres piezas de andamio y mide cuánto tiempo dedican los jugadores a construir frente a desplazarse.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 5/5 · coherencia 4/5 · ganas de hacerlo 2/5
 
 ---
 
@@ -297,7 +297,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** La deducción a partir del polen podría sentirse como una búsqueda de píxeles opaca, en la que los jugadores no sepan distinguir una pista del ruido. **Prueba barata:** Construir un prototipo en papel con cartas de polen impresas, un mapa de la aldea y tres flores marcadoras. Pedir a cinco jugadores que resuelvan un único misterio de «¿quién visitó la capilla?» en 20 minutos y anotar dónde se atascan.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 4/5 · coherencia 4/5 · ganas de hacerlo 2/5
 
 ---
 
@@ -320,7 +320,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** La regla del intercambio entre vecinas podría sentirse como deberes de matemáticas, y la respuesta únicamente sonora podría dejar a los jugadores perdidos en lugar de en tensión. Para probar ambas cosas a bajo coste, construye un prototipo de cuatro campanas en papel o en el móvil. Da a los probadores un temporizador de sesenta segundos para alcanzar una llamada objetivo, luego reproduce sonidos de resultado grabados y observa si se inclinan hacia delante o si echan mano de un lápiz.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 3/5 · coherencia 4/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -343,7 +343,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** Las permutaciones del repique por cambios pueden parecer matemáticas opacas en lugar de un lenguaje con el que los jugadores puedan pensar. Para probarlo de forma barata, haz un prototipo en papel con cuatro cartas numeradas y el metrónomo de un móvil. Da a los probadores un mensaje que codificar con la regla de intercambio entre vecinas y cronometra cuánto tardan en dejar de contar y empezar a «oír» el patrón.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 2/5 · coherencia 4/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -365,7 +365,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** La negociación podría sentirse como una gestión de menús desconectada del partido. Para ponerlo a prueba a bajo coste, haz un prototipo en papel con cartas de cláusula y un tablero de ajedrez como campo, y observa si los jugadores discuten por las cláusulas porque pueden imaginar cómo cambia cada una el juego.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 3/5 · coherencia 4/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -388,7 +388,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** Puede que una canción tranquila no genere suficiente urgencia, de modo que las partidas resulten planas. Para probarlo de forma barata, construye una escena en dos versiones, con temporizador de canción y con cuenta atrás visible, y compara el número de repeticiones y de intentos de medalla entre 20 jugadores.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 5/5 · coherencia 5/5 · ganas de hacerlo 4/5
 
 ---
 
@@ -411,7 +411,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** Los minijuegos podrían romper el flujo del combate y sentirse como tareas tediosas. Ponlo a prueba con un prototipo gris de un patio y un sigilo, y compara cuánto tiempo se mantienen enganchados los jugadores frente a una versión en la que el gran ataque se activa pulsando un solo botón.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 2/5 · coherencia 4/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -434,7 +434,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** Los jugadores que no conocen el mahjong quizá no vean por qué una mano está cerca de ganar, y la tensión nunca llega a cuajar. Para probarlo de forma barata, haz un prototipo en papel con un juego de fichas real y pegatinas de partes del cuerpo con diez jugadores que no jueguen al mahjong, y mide si son capaces de predecir su siguiente robo útil para la tercera inmersión.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 5/5 · coherencia 4/5 · ganas de hacerlo 4/5
 
 ---
 
@@ -457,7 +457,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** Las permutaciones podrían sentirse como matemáticas abstractas, y puede que los jugadores no logren entender cómo su toque provocó la decisión de un viajero, lo que haría que los fracasos parecieran arbitrarios. Para probarlo de forma barata, haz un prototipo en papel: un jugador "toca" seis copas afinadas siguiendo una carta de método mientras un compañero con los ojos vendados mueve una ficha por una cuadrícula según reglas de ruta; luego comprueba si ambos pueden rastrear cada error hasta su causa.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 2/5 · coherencia 4/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -480,7 +480,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** La pausa podría matar la adrenalina, dejando a los jugadores planificando eternamente sin llegar a sentir la velocidad. Para probarlo de forma barata, construir una sala *grey-box* con cinco cortesanos y tres objetos y comparar sesiones de juego con pausa ilimitada frente a "alientos" limitados y sincronizados con el compás, midiendo el tiempo que pasan en pausa y con qué frecuencia sonríen los jugadores.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 5/5 · coherencia 3/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -503,7 +503,7 @@ Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ p
 
 **Mayor riesgo:** Los herederos que regresan pueden sentirse como picos de dificultad arbitrarios en lugar de consecuencias que tú provocaste. Para comprobarlo de forma barata, haz un prototipo en papel con tres batallas, registrando el método de cada muerte e imprimiendo la carta de build del heredero correspondiente. Después, pregunta a los jugadores si saben decir qué muerte creó cada amenaza.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 3/5 · coherencia 4/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -532,7 +532,7 @@ La partida es la sesión de la corte, y el edicto que produce es el fallo.
 
 **Mayor riesgo:** Eliminar la letalidad podría hacer que los disparos se sientan insulsos, o que la gramática de las oraciones resulte engorrosa en lugar de fluida. Para ponerlo a prueba, construir una isla en gris con dos héroes y cinco nobles, y observar si los jugadores tienden de forma natural a componer oraciones completas y disfrutan de las réplicas trenzadas, o si simplemente spamean disparos sueltos.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 5/5 · coherencia 2/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -555,7 +555,7 @@ La partida es la sesión de la corte, y el edicto que produce es el fallo.
 
 **Mayor riesgo:** La prosa generada podría resultar repetitiva y romper el vínculo entre las cartas y la narración. Para probarlo de forma barata, escribir a mano 40 frases de movimiento, hacer pruebas de juego con una baraja de papel mientras se leen las frases en voz alta y pedir a los jugadores que vuelvan a contar su pelea después.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 4/5 · coherencia 4/5 · ganas de hacerlo 2/5
 
 ---
 
@@ -576,7 +576,7 @@ La partida es la sesión de la corte, y el edicto que produce es el fallo.
 
 **Mayor riesgo:** Un crecimiento tan lento puede dejar al jugador con muy pocas decisiones. Para comprobarlo, construir una variante del Juego de la Vida basada en cuadrícula con dos tipos de socios y medir las decisiones por minuto frente al interés del jugador.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 5/5 · coherencia 5/5 · ganas de hacerlo 4/5
 
 ---
 
@@ -599,7 +599,7 @@ La partida es la sesión de la corte, y el edicto que produce es el fallo.
 
 **Mayor riesgo:** La habilidad náutica podría eclipsar el conocimiento, de modo que los expertos pierdan frente a los buenos timoneles. También podría ocurrir lo contrario, y entonces los botes se sentirían inútiles. Para probarlo de forma barata, haz un prototipo en papel sobre una cuadrícula hexagonal con un metrónomo: los jugadores mueven fichas un hexágono por pulso y avanzar a barlovento cuesta el doble. Ajusta las distancias de las puertas hasta que aproximadamente la mitad de las rondas las gane la segunda respuesta correcta más rápida.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 4/5 · coherencia 4/5 · ganas de hacerlo 3/5
 
 ---
 
@@ -622,7 +622,7 @@ La partida es la sesión de la corte, y el edicto que produce es el fallo.
 
 **Mayor riesgo:** Ver cómo se ejecutan tus reglas podría resultar pasivo en lugar de tenso. Para probarlo de forma barata, haz un prototipo en papel: un jugador escribe cinco reglas en fichas, otro lee en voz alta páginas ramificadas, y compruebas si los bloqueos por falta de reglas hacen que los jugadores se metan de lleno.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 3/5 · coherencia 3/5 · ganas de hacerlo 2/5
 
 ---
 
@@ -645,7 +645,7 @@ La partida es la sesión de la corte, y el edicto que produce es el fallo.
 
 **Mayor riesgo:** Las palabras se leen más despacio que los colores, así que emparejar podría resultar lento en lugar de tenso. Para comprobarlo de forma barata, juega un prototipo en papel con palabras en fichas de cartulina frente a la misma cuadrícula con cartas de colores, y cronometra con qué rapidez detectan los jugadores las combinaciones en cada caso.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 4/5 · coherencia 4/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -667,7 +667,7 @@ La partida es la sesión de la corte, y el edicto que produce es el fallo.
 
 **Mayor riesgo:** La amenaza de la marea podría sentirse como un temporizador arbitrario en lugar de algo que se puede leer y burlar. Para comprobarlo, hay que construir un prototipo en papel sobre un mapa hexagonal en el que unas cartas de marea inunden casillas siguiendo patrones ocultos pero deducibles, y ver si los jugadores logran aprender esos patrones.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 5/5 · coherencia 5/5 · ganas de hacerlo 3/5
 
 ---
 
@@ -690,7 +690,7 @@ La partida es la sesión de la corte, y el edicto que produce es el fallo.
 
 **Mayor riesgo:** Las Ráfagas de Trueque podrían hacer que la búsqueda minuciosa resulte injusta en lugar de divertida. Para probarlo de forma barata, haz un prototipo con hojas impresas en el que un facilitador cambie de sitio a mano criaturas adhesivas cada 40 segundos, y observa si los jugadores se ríen o refunfuñan.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 4/5 · coherencia 4/5 · ganas de hacerlo 2/5
 
 ---
 
@@ -713,7 +713,7 @@ La partida es la sesión de la corte, y el edicto que produce es el fallo.
 
 **Mayor riesgo:** Leer y reaccionar al mismo tiempo podría saturar a los jugadores y convertir la prosa épica en una búsqueda superficial de palabras clave. **Prueba económica:** construir un prototipo para navegador con un solo párrafo en desplazamiento y cuatro teclas, y luego medir si los jugadores pueden recordar después los sucesos de la batalla sin dejar de acertar el 80 % de las indicaciones.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 3/5 · coherencia 4/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -735,7 +735,7 @@ La partida es la sesión de la corte, y el edicto que produce es el fallo.
 
 **Mayor riesgo:** La propagación del fuego podría reducirse a simples cálculos de predicción. Para comprobarlo, crea un juego de mesa con dados para el viento y comprueba si las cartas de comportamiento ciudadano generan dilemas reales.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 4/5 · coherencia 5/5 · ganas de hacerlo 2/5
 
 ---
 
@@ -758,7 +758,7 @@ La partida es la sesión de la corte, y el edicto que produce es el fallo.
 
 **Mayor riesgo:** Dejar el castillo bloqueado sin salida después de 20 campanadas podría sentirse cruel en lugar de justo. Para probarlo de forma barata, haz un prototipo en papel cuadriculado en el que los testers borren muros con bolígrafo. Registra con qué frecuencia condenan la partida y si se culpan a sí mismos o al juego.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 3/5 · coherencia 4/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -780,7 +780,7 @@ La partida es la sesión de la corte, y el edicto que produce es el fallo.
 
 **Mayor riesgo:** Una negociación que decida de antemano los resultados podría hacer que los partidos parezcan inútiles. Para probarlo de forma barata, haz un prototipo en papel en el que cada acuerdo añada una regla asimétrica (por ejemplo, «tu portero no puede salir del área») y comprueba si los jugadores siguen luchando por el resultado.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 4/5 · coherencia 2/5 · ganas de hacerlo 1/5
 
 ---
 
@@ -802,7 +802,7 @@ La partida es la sesión de la corte, y el edicto que produce es el fallo.
 
 **Mayor riesgo:** Pausar con demasiada frecuencia podría matar el ritmo del shooter y convertirlo en táctica lenta. Para probarlo de forma barata, prototipa en gris una emboscada y compara dos versiones: pausa ilimitada frente a tres pausas por combate que se recargan con bajas.
 
-**Valoración:** originalidad _/5 · coherencia _/5 · ganas de hacerlo _/5
+**Valoración:** originalidad 4/5 · coherencia 4/5 · ganas de hacerlo 2/5
 
 ---
 
