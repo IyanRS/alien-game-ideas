@@ -17,18 +17,25 @@ Predictors:
   facet mean   every hidden atom gets the average row of the visible atoms in its facet (no text used)
   knn          similarity-weighted average of the rows of the k most similar visible atoms in the facet
   ridge        linear map from embedding to row, fit on the visible atoms of the facet
+  llm          (with --llm) a language model picks the visible atoms of the facet that a game built on the hidden
+               atom would play like; their rows are averaged. Same idea as knn, but neighbours by play, not wording
+  llm+knn      the average of the two
   full         the model that saw the atoms (upper bound)
 
-Embeddings come from a local OpenAI-compatible server (LM Studio by default) and are cached.
+Embeddings and chat answers come from a local OpenAI-compatible server (LM Studio by default) and are cached.
 
     python bridge.py
     python bridge.py --text name        # embed atom names only, without their definitions
     python bridge.py --drop-near 5      # also hide each atom's 5 closest siblings (closer to an outside atom)
+    python bridge.py --llm qwen3.5-9b   # add the language-model bridge (one call per hidden atom, cached)
 """
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
+import re
+import threading
 from pathlib import Path
 
 import numpy as np
@@ -42,20 +49,27 @@ STORY = ["premise", "conflict", "theme", "protagonist", "place", "mood", "ambien
 FORM = ["genre", "mechanic"]
 SET_FACETS = ["genre", "mechanic", "premise", "mood", "ambience"]
 EMB_CACHE = LLM_DIR / "atom_embeddings.json"
+PICK_CACHE = LLM_DIR / "bridge_picks.json"
 
 
 # --------------------------------------------------------------------------- embeddings
 
-def atom_texts(corpus, mode):
-    """'clustering: <facet> in video games: <name>[. <definition>]' per atom."""
+def atom_descriptions(corpus, mode="definition"):
+    """'<name>[: <definition>]' per atom (Steam tags have no definition)."""
     vocab = json.loads((LLM_DIR / "vocab.json").read_text(encoding="utf-8"))
     defs = {(f, a["name"]): a.get("definition", "") for f, atoms in vocab.items() for a in atoms}
-    texts = []
+    out = []
     for name, facet in zip(corpus.vocab, corpus.facet_of):
         base = name.rsplit(" (", 1)[0] if name.endswith(f"({facet})") else name
         d = defs.get((facet, base), "") if mode == "definition" else ""
-        texts.append(f"clustering: {facet} in video games: {base}" + (f". {d}" if d else ""))
-    return texts
+        out.append(base + (f": {d}" if d else ""))
+    return out
+
+
+def atom_texts(corpus, mode):
+    """'clustering: <facet> in video games: <name>[. <definition>]' per atom."""
+    return [f"clustering: {f} in video games: " + d.replace(": ", ". ", 1)
+            for f, d in zip(corpus.facet_of, atom_descriptions(corpus, mode))]
 
 
 def embed(texts, url, model, batch=64):
@@ -72,6 +86,62 @@ def embed(texts, url, model, batch=64):
         EMB_CACHE.write_text(json.dumps(cache))
     E = np.array([cache[key(t)] for t in texts], dtype=np.float32)
     return E / np.linalg.norm(E, axis=1, keepdims=True)
+
+
+# --------------------------------------------------------------------------- language-model neighbours
+
+PICK_PROMPT = """You help a game designer. A new {facet} for a video game:
+
+  {target}
+
+Existing {facet}s, numbered:
+{options}
+
+Pick up to {n} existing {facet}s whose games would most resemble a game built on the new one in how they PLAY:
+what the player does, its pacing, which genres and mechanics suit it, who it is for. Ignore ones that only share
+words, setting or surface mood. Best first. Answer with JSON only: {{"picks": [numbers]}}"""
+
+_pick_lock = threading.Lock()
+
+
+class Picker:
+    """Asks a local chat model which visible atoms a new atom would play like. Answers are cached on disk."""
+
+    def __init__(self, url, model, n=5, workers=4):
+        self.url, self.model, self.n, self.workers = url, model, n, workers
+        self.cache = json.loads(PICK_CACHE.read_text(encoding="utf-8")) if PICK_CACHE.exists() else {}
+        self.calls = 0
+
+    def pick(self, facet, target, options):
+        """-> indices into options."""
+        prompt = PICK_PROMPT.format(facet=facet, target=target, n=self.n,
+                                    options="\n".join(f"{i}. {o}" for i, o in enumerate(options, 1)))
+        key = hashlib.sha1(f"{self.model}|{prompt}".encode()).hexdigest()
+        if key not in self.cache:
+            r = requests.post(self.url, timeout=600, json={
+                "model": self.model, "temperature": 0, "max_tokens": 200, "reasoning_effort": "none",
+                "messages": [{"role": "user", "content": prompt}],
+                "response_format": {"type": "json_schema", "json_schema": {"name": "picks", "strict": True, "schema": {
+                    "type": "object", "required": ["picks"], "additionalProperties": False,
+                    "properties": {"picks": {"type": "array", "items": {"type": "integer"}, "maxItems": self.n}}}}},
+            })
+            if r.status_code != 200:
+                raise RuntimeError(f"{r.status_code} from {self.url}: {r.text[:500]}")
+            text = r.json()["choices"][0]["message"].get("content") or ""
+            with _pick_lock:
+                self.cache[key] = text
+                self.calls += 1
+        nums = [int(x) for x in re.findall(r"\d+", self.cache[key])]
+        picks = list(dict.fromkeys(i - 1 for i in nums if 1 <= i <= len(options)))[:self.n]
+        return picks
+
+    def pick_many(self, jobs):
+        with ThreadPoolExecutor(self.workers) as ex:
+            return list(ex.map(lambda j: self.pick(*j), jobs))
+
+    def save(self):
+        with _pick_lock:
+            PICK_CACHE.write_text(json.dumps(self.cache, indent=0, ensure_ascii=False), encoding="utf-8")
 
 
 # --------------------------------------------------------------------------- predictors
@@ -112,13 +182,17 @@ def main():
     ap.add_argument("--alpha", type=float, default=1.0)
     ap.add_argument("--drop-near", type=int, default=0,
                     help="hide each hidden atom's n most similar visible atoms from the predictor too")
+    ap.add_argument("--llm", default=None, help="chat model for the language-model bridge, e.g. qwen3.5-9b")
+    ap.add_argument("--chat-url", default="http://localhost:1234/v1/chat/completions")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--out", default="bridge.json")
     args = ap.parse_args()
+    picker = Picker(args.chat_url, args.llm) if args.llm else None
 
     corpus = get_corpus("llm")
     V = len(corpus.vocab)
     E = embed(atom_texts(corpus, args.text), args.url, args.model)
+    desc = atom_descriptions(corpus)
     cut = pd.Timestamp(args.cutoff)
     train = corpus.subset((corpus.dates < cut).to_numpy())
     test = corpus.subset((corpus.dates >= cut).to_numpy())
@@ -137,7 +211,7 @@ def main():
     real = [faceted_set_of(a, corpus.facet_of, SET_FACETS) for a in test.atom_lists]
     real = np.array([r for r in real if r is not None])
     slot_of = {f: i for i, f in enumerate(SET_FACETS)}
-    models = ["facet mean", "knn", "ridge"]
+    models = ["facet mean", "knn", "ridge"] + (["llm", "llm+knn"] if picker else [])
     pair_pred = {m: [] for m in models}
     pair_true, pair_kind = [], []
     per_atom = []          # (max similarity to a visible atom of its facet, knn Spearman on its story-form cells)
@@ -160,15 +234,21 @@ def main():
             if len(hid) == 0:
                 continue
             rows = coh.P[pos[vis_same]]
+            # harder setting: each hidden atom loses its closest visible siblings, as an outside atom would have none
+            keeps = [np.sort(np.argsort(-(E[vis_same] @ E[h]))[args.drop_near:]) for h in hid]
+            if picker:
+                picks = picker.pick_many([(f, desc[h], [desc[v] for v in vis_same[keep]]) for h, keep in zip(hid, keeps)])
+                llm_pred = np.vstack([rows[keep[p]].mean(0) if p else rows[keep].mean(0)
+                                      for keep, p in zip(keeps, picks)])
+                picker.save()
             for m in models:
-                if args.drop_near:
-                    # harder: each hidden atom loses its closest visible siblings, as an outside atom would have none
-                    pred = np.vstack([
-                        predict_rows(m, E, [h], vis_same[keep], rows[keep], k=args.k, alpha=args.alpha)
-                        for h in hid
-                        for keep in [np.argsort(-(E[vis_same] @ E[h]))[args.drop_near:]]])
+                if m == "llm":
+                    pred = llm_pred
+                elif m == "llm+knn":
+                    pred = 0.5 * (llm_pred + P["knn"][np.ix_(hid, visible)])
                 else:
-                    pred = predict_rows(m, E, hid, vis_same, rows, k=args.k, alpha=args.alpha)
+                    pred = np.vstack([predict_rows(m, E, [h], vis_same[keep], rows[keep], k=args.k, alpha=args.alpha)
+                                      for h, keep in zip(hid, keeps)])
                 P[m][np.ix_(hid, visible)] = pred
                 P[m][np.ix_(visible, hid)] = pred.T
         # hidden-to-hidden pairs stay 0: the set test below only uses sets with one hidden atom
@@ -203,7 +283,8 @@ def main():
             sc = lambda S: PM[S[:, i], S[:, j]].mean(1) + full.w_min * PM[S[:, i], S[:, j]].min(1)
             set_scores[m][0].append(sc(one))
             set_scores[m][1].append(sc(swapped))
-        print(f"fold {fold}: {len(hidden)} hidden atoms, {len(one)} test sets with one of them")
+        print(f"fold {fold}: {len(hidden)} hidden atoms, {len(one)} test sets with one of them"
+              + (f", {picker.calls} new model calls so far" if picker else ""), flush=True)
 
     true = np.concatenate(pair_true)
     kinds = np.concatenate(pair_kind)
@@ -249,6 +330,12 @@ def main():
         report["outside_examples"].append({"text": t, "max_sim": round(float(s_[j]), 3),
                                            "nearest": corpus.vocab[vis_premise[j]]})
         print(f"  {s_[j]:.3f}  {t}  ->  {corpus.vocab[vis_premise[j]]}")
+        if picker:
+            p = picker.pick("premise", t, [desc[v] for v in vis_premise])
+            report["outside_examples"][-1]["llm_picks"] = [corpus.vocab[vis_premise[i]] for i in p]
+            print(f"         {args.llm}: " + "; ".join(report["outside_examples"][-1]["llm_picks"]))
+    if picker:
+        picker.save()
     Path(args.out).write_text(json.dumps(report, indent=2))
 
 

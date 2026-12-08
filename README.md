@@ -387,10 +387,41 @@ surface mood, not how the subject would play, so the coherence it borrows is mos
 exception is the subject games already have ("night shift at a sleep clinic" → "night shift horror job",
 0.945), which isn't alien.
 
-So embedding similarity alone can't carry coherence to genuinely new subjects. Other bridges can be tested in
-this same setup, since the hold-out gives ground truth: an LLM rating how well a subject would play with each
-genre and mechanic, or an LLM mapping each outside subject to the game atoms it would *play* like (bell-ringing
-→ rhythm, pattern memory) rather than the ones it sounds like.
+So embedding similarity alone can't carry coherence to genuinely new subjects.
+
+### Neighbours by play, picked by a language model (`--llm`)
+
+Instead of the most similar wording, a local model (qwen3.5-9b in LM Studio, thinking off) reads the hidden
+atom and its definition and picks up to 5 visible atoms of its facet "whose games would most resemble a game
+built on the new one in how they play". Their rows are averaged. `llm+knn` averages that with kNN. One call
+per hidden atom, about 11 minutes for the 417 atoms, cached in `data/llm/bridge_picks.json`. Results are in
+`bridge.json` (no siblings hidden), `bridge_drop3.json` and `bridge_drop8.json`.
+
+Set-level AUC (chance 0.50, the model that saw the atoms 0.72), with story-form Spearman in brackets:
+
+| hidden closest siblings | knn | llm | llm+knn |
+|---|---|---|---|
+| 0 | 0.608 (0.58) | **0.625** (0.55) | 0.620 (**0.62**) |
+| 3 | 0.571 (0.43) | **0.595** (0.40) | 0.585 (**0.47**) |
+| 8 | 0.537 (0.25) | **0.566** (0.27) | 0.557 (**0.31**) |
+
+- The language model is better at the set level in every setting, and it degrades more slowly. With 8
+  siblings hidden it recovers 31% of the reachable gap, against 17% for kNN.
+- Pair by pair, averaging the two is best: the model and the embedding get different pairs right.
+- Caveat: the siblings are hidden by *embedding* similarity, so the play-alike atoms the model prefers can
+  survive. For atoms from outside games that is arguably the realistic case, but it flatters the model a
+  little compared with kNN.
+- Its picks are spread out on game atoms: the 3 most-picked atoms of a facet take 14–19% of all picks.
+- On the five outside subjects it is plausible where games are close (barbershop → building a business,
+  cozy small-town life) and generic where they aren't. "Restoring an inherited property" and "working an
+  everyday job" appear for all five, and bell-ringing gets dungeons and hidden-object search. It gets only
+  the subject's name there, while hidden game atoms come with a definition.
+
+**Where this leaves outside atoms.** Neither bridge is good enough for subjects far from everything in the
+game vocabulary: in the regime where they land, the best one recovers about a third of the signal. A 9B model
+is the cheapest possible picker. Next would be a stronger model (Claude) on the same harness, outside subjects
+given a short definition like the game atoms, and a pick of "play-alike" atoms from the form facets (genre,
+mechanic) instead of the same facet.
 
 The embedding cache (`data/llm/atom_embeddings.json`, ~20 MB) is not committed; LM Studio rebuilds it in
 under a minute.

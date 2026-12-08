@@ -1,0 +1,148 @@
+{
+  "text": "definition",
+  "model": "text-embedding-nomic-embed-text-v1.5",
+  "k": 10,
+  "alpha": 1.0,
+  "drop_near": 8,
+  "hidden_atoms": 417,
+  "pairs": {
+    "facet mean": {
+      "all": -0.018,
+      "story-form": -0.133,
+      "story-story": -0.021,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    },
+    "knn": {
+      "all": 0.303,
+      "story-form": 0.253,
+      "story-story": 0.303,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    },
+    "ridge": {
+      "all": 0.187,
+      "story-form": 0.117,
+      "story-story": 0.186,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    },
+    "llm": {
+      "all": 0.328,
+      "story-form": 0.274,
+      "story-story": 0.334,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    },
+    "llm+knn": {
+      "all": 0.363,
+      "story-form": 0.31,
+      "story-story": 0.367,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    }
+  },
+  "sets": {
+    "facet mean": 0.464,
+    "knn": 0.537,
+    "ridge": 0.504,
+    "llm": 0.566,
+    "llm+knn": 0.557,
+    "full": 0.716
+  },
+  "by_similarity": [
+    {
+      "band": "least similar third",
+      "sim_from": 0.843,
+      "sim_to": 0.905,
+      "median_rho": 0.324,
+      "atoms": 114
+    },
+    {
+      "band": "middle third",
+      "sim_from": 0.905,
+      "sim_to": 0.924,
+      "median_rho": 0.323,
+      "atoms": 113
+    },
+    {
+      "band": "most similar third",
+      "sim_from": 0.925,
+      "sim_to": 0.962,
+      "median_rho": 0.315,
+      "atoms": 113
+    }
+  ],
+  "outside_examples": [
+    {
+      "text": "change-ringing church bells",
+      "max_sim": 0.865,
+      "nearest": "journey through the afterlife",
+      "llm_picks": [
+        "delving into treacherous dungeons",
+        "hidden object scene search",
+        "puzzles unlocking art rewards",
+        "restoring an inherited property",
+        "working an everyday job"
+      ]
+    },
+    {
+      "text": "keeping records with knotted cords (khipu)",
+      "max_sim": 0.845,
+      "nearest": "trapped and escaping confinement",
+      "llm_picks": [
+        "restoring an inherited property",
+        "working an everyday job",
+        "puzzles unlocking art rewards",
+        "delving into treacherous dungeons",
+        "guiding a nation to dominance"
+      ]
+    },
+    {
+      "text": "running a village barbershop",
+      "max_sim": 0.859,
+      "nearest": "cozy small-town life",
+      "llm_picks": [
+        "building a business from nothing",
+        "cozy small-town life",
+        "restoring an inherited property",
+        "working an everyday job",
+        "sports career and club management"
+      ]
+    },
+    {
+      "text": "night shift at a sleep clinic",
+      "max_sim": 0.909,
+      "nearest": "night shift horror job",
+      "llm_picks": [
+        "night shift horror job",
+        "holding out against waves",
+        "working an everyday job",
+        "detective solving murders",
+        "restoring an inherited property"
+      ]
+    },
+    {
+      "text": "delivering mail to nomadic herders",
+      "max_sim": 0.86,
+      "nearest": "expedition to uncharted lands",
+      "llm_picks": [
+        "cozy small-town life",
+        "working an everyday job",
+        "building a business from nothing",
+        "restoring an inherited property",
+        "holding out against waves"
+      ]
+    }
+  ]
+}

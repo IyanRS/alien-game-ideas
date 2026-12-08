@@ -32,12 +32,32 @@
         "story-form": 14447,
         "story-story": 40744
       }
+    },
+    "llm": {
+      "all": 0.575,
+      "story-form": 0.548,
+      "story-story": 0.579,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    },
+    "llm+knn": {
+      "all": 0.645,
+      "story-form": 0.624,
+      "story-story": 0.649,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
     }
   },
   "sets": {
     "facet mean": 0.5,
     "knn": 0.608,
     "ridge": 0.564,
+    "llm": 0.625,
+    "llm+knn": 0.62,
     "full": 0.716
   },
   "by_similarity": [
@@ -67,27 +87,62 @@
     {
       "text": "change-ringing church bells",
       "max_sim": 0.865,
-      "nearest": "journey through the afterlife"
+      "nearest": "journey through the afterlife",
+      "llm_picks": [
+        "delving into treacherous dungeons",
+        "hidden object scene search",
+        "puzzles unlocking art rewards",
+        "restoring an inherited property",
+        "working an everyday job"
+      ]
     },
     {
       "text": "keeping records with knotted cords (khipu)",
       "max_sim": 0.845,
-      "nearest": "trapped and escaping confinement"
+      "nearest": "trapped and escaping confinement",
+      "llm_picks": [
+        "restoring an inherited property",
+        "working an everyday job",
+        "puzzles unlocking art rewards",
+        "delving into treacherous dungeons",
+        "guiding a nation to dominance"
+      ]
     },
     {
       "text": "running a village barbershop",
       "max_sim": 0.859,
-      "nearest": "cozy small-town life"
+      "nearest": "cozy small-town life",
+      "llm_picks": [
+        "building a business from nothing",
+        "cozy small-town life",
+        "restoring an inherited property",
+        "working an everyday job",
+        "sports career and club management"
+      ]
     },
     {
       "text": "night shift at a sleep clinic",
       "max_sim": 0.909,
-      "nearest": "night shift horror job"
+      "nearest": "night shift horror job",
+      "llm_picks": [
+        "night shift horror job",
+        "holding out against waves",
+        "working an everyday job",
+        "detective solving murders",
+        "restoring an inherited property"
+      ]
     },
     {
       "text": "delivering mail to nomadic herders",
       "max_sim": 0.86,
-      "nearest": "expedition to uncharted lands"
+      "nearest": "expedition to uncharted lands",
+      "llm_picks": [
+        "cozy small-town life",
+        "working an everyday job",
+        "building a business from nothing",
+        "restoring an inherited property",
+        "holding out against waves"
+      ]
     }
   ]
 }
