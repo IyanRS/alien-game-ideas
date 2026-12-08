@@ -1,6 +1,7 @@
 """Blind comparison of pitch sets, plus a diversity measure.
 
     python blind.py pitches_llm_beta0.5.md pitches_baseline_independent.md --n 15
+    python blind.py a.md b.md:30 --n 15      # file:n overrides --n for that file
         -> blind_review.md   pitches shuffled, sources hidden, a rating line under each
         -> blind_key.json    which pitch came from which file
         -> prints diversity per source (no API calls)
@@ -20,6 +21,8 @@ import numpy as np
 KEY = Path("blind_key.json")
 REVIEW = Path("blind_review.md")
 RATING_LINE = "**Rating:** originality _/5 · coherence _/5 · want to make it _/5"
+RATING_RE = (r"(?:originality|originalidad) (\d)\s*/5 · (?:coherence|coherencia) (\d)\s*/5 · "
+             r"(?:want to make it|ganas de hacerlo) (\d)\s*/5")   # also matches translate_review.py's Spanish line
 
 
 def pitches(path):
@@ -74,10 +77,11 @@ def build(files, n, seed):
     rng = random.Random(seed)
     items = []
     print(f"{'source':45s} {'n':>3s} {'Vendi':>6s} {'near-dup':>9s} {'mean cos':>9s}")
-    for f in files:
+    for spec in files:
+        f, _, k = spec.rpartition(":") if re.search(r":\d+$", spec) else (spec, "", "")
         ps = pitches(f)
         rng.shuffle(ps)
-        ps = ps[:n]
+        ps = ps[:int(k) if k else n]
         v, near, mc = diversity(ps)
         print(f"{f:45s} {len(ps):3d} {v:6.1f} {near:9.0%} {mc:9.3f}")
         items += [(f, p) for p in ps]
@@ -98,7 +102,7 @@ def score(path):
     text = Path(path).read_text(encoding="utf-8")
     rows = {}
     for pid, block in re.findall(r"^## (P\d+)\n(.*?)(?=^## P\d+|\Z)", text, flags=re.M | re.S):
-        m = re.search(r"originality (\d)/5 · coherence (\d)/5 · want to make it (\d)/5", block)
+        m = re.search(RATING_RE, block)
         if m:
             rows.setdefault(key[pid], []).append([int(x) for x in m.groups()])
     if not rows:

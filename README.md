@@ -223,7 +223,22 @@ The 0.1 penalty is better than the hard cap on both score and breadth. `sample.p
 runners-up as `reserve` in the ideas JSON, so a strong idea left out of the selection is still there to read.
 Reserve ideas are never near-duplicates of a chosen one.
 
-The blind ratings in `blind_review.md` are the comparison that matters. It now holds 60 pitches (7-facet,
+The blind ratings in `blind_review.md` are the comparison that matters.
+
+The current review holds 90 pitches:
+- 15 from the 7-facet sampler
+- 15 from the 5-facet sampler with the old prompt
+- 30 from the 5-facet sampler with the new prompt
+- 15 each from both baselines
+
+Rebuild it with:
+
+```
+python blind.py pitches_llm_beta0.5.md pitches_llm5_beta0.5.md pitches_llm5_prompt2.md:30     pitches_baseline_independent.md pitches_baseline_batch.md --n 15
+python translate_review.py        # optional: Spanish copy, blind_review_es.md (~$1.50-2 with Opus)
+```
+
+`blind.py --score` reads either file. It now holds 60 pitches (7-facet,
 5-facet and both baselines) and is not rated yet.
 
 ## Known limitations
