@@ -1,0 +1,29 @@
+{
+ "a": "pitches_llm5_control_beta0.5.md",
+ "b": "pitches_baseline_batch100.md",
+ "pairs": 20,
+ "judges": {
+  "opus": {
+   "win_rate": {
+    "originality": 0.225,
+    "coherence": 0.475,
+    "appeal": 0.875
+   },
+   "ci95": {
+    "originality": [
+     0.08,
+     0.4
+    ],
+    "coherence": [
+     0.28,
+     0.68
+    ],
+    "appeal": [
+     0.72,
+     1.0
+    ]
+   },
+   "first_shown_wins_originality": 0.53
+  }
+ }
+}

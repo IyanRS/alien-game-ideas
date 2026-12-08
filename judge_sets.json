@@ -1,0 +1,769 @@
+{
+ "judge": "opus",
+ "effort": "high",
+ "n_per_set": 20,
+ "orders": 6,
+ "sets": {
+  "pitches_llm_outside-only_beta0.5.md": {
+   "runs": 6,
+   "variety": 5.33,
+   "originality": 6.83,
+   "coherence": 5.5,
+   "appeal": 5.83,
+   "sd": {
+    "variety": 0.47,
+    "originality": 0.37,
+    "coherence": 0.5,
+    "appeal": 0.37
+   },
+   "weak_pitches_per_run": 5.67,
+   "pitches_in_patterns_per_run": 34.5,
+   "weak_in_most_runs": {
+    "2": {
+     "title": "Toll Party",
+     "why": "An auto-resolving physics bell battle makes method choices illegible, and the nightclub framing is random."
+    },
+    "3": {
+     "title": "Shove Stack",
+     "why": "Physics slapping undermines solitaire planning, which the pitch itself admits."
+    },
+    "10": {
+     "title": "Mandate of Sparks",
+     "why": "Musou freeform slaughter clashes with precise beat-targeted kills, and the campaign map is a third layer."
+    },
+    "14": {
+     "title": "Crook & Almanac",
+     "why": "Mapping trivia answers to dog-steering stances is arbitrary, and knowledge and herding don't reinforce each other."
+    },
+    "16": {
+     "title": "Drop Cap Knockout",
+     "why": "The boxing and copying-the-text link is a pure gimmick, and reading combo prompts fights against defending."
+    },
+    "20": {
+     "title": "Strewn Field",
+     "why": "Mahjong solitaire plus hand-building plus a rival sniper are stacked systems, and the meteorite theme is decoration."
+    }
+   },
+   "patterns": [
+    [
+     [
+      "Forced genre collision of an unrelated mechanic and theme (pinball and mourning, match-3 and romance, boxing and scribing, trivia and sheepdogs, mahjong and meteorites, solitaire and sumo)",
+      7
+     ],
+     [
+      "On-the-beat rhythm layer bolted onto another genre",
+      6
+     ],
+     [
+      "Herding non-lethally instead of killing",
+      3
+     ],
+     [
+      "Polar bear patrol premise repeated",
+      2
+     ],
+     [
+      "Musou hordes as a genre slot",
+      2
+     ],
+     [
+      "Bright anime cel-shading or chunky pixel or candy look",
+      5
+     ],
+     [
+      "Keepsakes or objects that unlock character backstory",
+      3
+     ],
+     [
+      "Recurring character name Teo",
+      3
+     ],
+     [
+      "Rookie apprentice climbing under a gruff mentor or ranking",
+      5
+     ],
+     [
+      "Greybox or paper prototype as the cheap test, plus a 'two games fighting for attention' risk",
+      4
+     ]
+    ],
+    [
+     [
+      "On-the-beat rhythm timing grafted onto a non-music genre as the core skill check",
+      7
+     ],
+     [
+      "Forced mash-up of an established ruleset with an unrelated theme (solitaire/sumo, trivia/sheepdog, boxing/scribes, mahjong/meteors, pinball/funerals, match-3/romance)",
+      6
+     ],
+     [
+      "Non-lethal herding of animals out of a human space, with 'herding may feel weaker than killing' as the stated risk",
+      3
+     ],
+     [
+      "Polar-bear patrol town premise repeated nearly verbatim",
+      2
+     ],
+     [
+      "Medieval abbey copyists hand-copying text",
+      2
+     ],
+     [
+      "Protagonist is the newest apprentice, rookie or new hire climbing a ladder",
+      7
+     ],
+     [
+      "Bright anime cel-shading or candy-colored flat palette with speed lines",
+      4
+     ],
+     [
+      "Musou horde combat paired with a scoring or moral overlay",
+      2
+     ],
+     [
+      "Reused character name 'Teo'",
+      3
+     ],
+     [
+      "Rival lab or rival tower competing for the same resource",
+      3
+     ]
+    ],
+    [
+     [
+      "Arbitrary mash-up of a classic genre with an unrelated theme (sumo solitaire, boxing scribes, trivia sheepdog, mahjong meteorites, match-3 dating)",
+      5
+     ],
+     [
+      "Rhythm or on-beat timing layered onto non-music genres",
+      6
+     ],
+     [
+      "Polar bear patrol herding concept repeated",
+      2
+     ],
+     [
+      "Musou horde combat with a twist",
+      2
+     ],
+     [
+      "Herding or hazing non-lethally instead of killing",
+      3
+     ],
+     [
+      "Bright anime cel-shading with speed lines",
+      3
+     ],
+     [
+      "Scribes or monastic copying",
+      2
+     ],
+     [
+      "Reused character names (Teo)",
+      3
+     ],
+     [
+      "Ledger of the dead shown at dawn",
+      1
+     ]
+    ],
+    [
+     [
+      "Rhythm/beat-timed actions layered onto another genre",
+      6
+     ],
+     [
+      "Polar-bear patrol herding a town's bears back to the ice (near-duplicate premise)",
+      2
+     ],
+     [
+      "Non-lethal herding or hazing of animals as the core verb",
+      3
+     ],
+     [
+      "Monastic scribes copying manuscripts",
+      2
+     ],
+     [
+      "Classic tabletop or arcade format reskinned onto an odd profession (solitaire, pinball, mahjong solitaire, match-3)",
+      4
+     ],
+     [
+      "Musou horde combat with a twist scoring layer",
+      2
+     ],
+     [
+      "Recycled character name Teo",
+      3
+     ],
+     [
+      "Bright anime cel-shading with speed lines",
+      2
+     ],
+     [
+      "Cheering crowd or neighbors as reward feedback",
+      5
+     ]
+    ],
+    [
+     [
+      "The formula 'physical job or ritual + unrelated abstract game' (sumo+solitaire, diving+match-3, meteorites+mahjong, mourning+pinball, sheepdog+trivia, boxing+copying, kabuki+dice-rolling)",
+      7
+     ],
+     [
+      "Non-lethal herding of dangerous animals off a town or runway, including two polar-bear patrol pitches",
+      3
+     ],
+     [
+      "Beat-synced actions layered on everything",
+      7
+     ],
+     [
+      "Recycled character name Teo for the brother or love interest",
+      3
+     ],
+     [
+      "Keepsakes that reveal a dead or estranged person's story",
+      3
+     ],
+     [
+      "Musou with a moral or choreographic twist",
+      2
+     ],
+     [
+      "Scribes copying text by hand",
+      2
+     ],
+     [
+      "Rival lab, stable, family or tower as the pressure source",
+      5
+     ]
+    ],
+    [
+     [
+      "Two unrelated genres bolted together as the core hook (X-but-it's-Y mashup)",
+      8
+     ],
+     [
+      "Actions synced to a musical beat or chant for bonus power",
+      6
+     ],
+     [
+      "Rookie, newest apprentice or new-hire protagonist",
+      5
+     ],
+     [
+      "Duplicate premise: non-lethal polar-bear hazing in an Arctic town",
+      2
+     ],
+     [
+      "Non-lethal herding or hazing of animals as the core verb",
+      3
+     ],
+     [
+      "Duplicate setting: abbey scriptorium copying texts",
+      2
+     ],
+     [
+      "Musou horde combat paired with a precision constraint",
+      2
+     ],
+     [
+      "Keepsakes or objects that unlock character backstory",
+      4
+     ],
+     [
+      "Rival lab, tower or troupe as the opponent",
+      3
+     ],
+     [
+      "Grim or serious subject played as bright, cheerful comedy",
+      3
+     ],
+     [
+      "Recycled character name Teo",
+      3
+     ]
+    ]
+   ]
+  },
+  "pitches_llm5_control_beta0.5.md": {
+   "runs": 6,
+   "variety": 6.5,
+   "originality": 6.5,
+   "coherence": 5.83,
+   "appeal": 6.5,
+   "sd": {
+    "variety": 0.5,
+    "originality": 0.5,
+    "coherence": 0.37,
+    "appeal": 0.5
+   },
+   "weak_pitches_per_run": 5.5,
+   "pitches_in_patterns_per_run": 30.67,
+   "weak_in_most_runs": {
+    "2": {
+     "title": "Heaven's Drum: The Rewritten Annals",
+     "why": "Life-rewriting, a hex wargame and beat-tapping make three demanding systems at once."
+    },
+    "3": {
+     "title": "Kata Squadron",
+     "why": "Martial-arts throws on biplanes at speed are hard to read, and the shared-song layer is bolted on."
+    },
+    "6": {
+     "title": "Last Call for Rebirth",
+     "why": "Beat-locked parkour, item bumping and a memory-loss horror theme sit uneasily together, and the punishing beat requirement fights the race."
+    },
+    "12": {
+     "title": "Coat Check Kumite",
+     "why": "Inventory doubling as health and moveset while fighting 300 entrants risks menu chaos."
+    },
+    "18": {
+     "title": "The Ninefold Ledger",
+     "why": "Reading prose while tracking a fast pinball conflicts, and the rhythm chord is a third system."
+    },
+    "20": {
+     "title": "Rearview",
+     "why": "Text-only driving sim and negotiation may compete rather than reinforce."
+    }
+   },
+   "patterns": [
+    [
+     [
+      "Mainstream action genre plus a twist mechanic (musou plus microgames, archery plus ammo-as-footholds, fighter plus inventory grid, sniper plus treaty map)",
+      6
+     ],
+     [
+      "Rhythm or beat timing layered onto combat or traversal",
+      5
+     ],
+     [
+      "Imperial Chinese or mythic court aesthetic with red lacquer, ink-wash and gongs",
+      3
+     ],
+     [
+      "Rewriting a chronicle or history as the mechanic",
+      2
+     ],
+     [
+      "Musou horde with a moral ledger of named dead",
+      2
+     ],
+     [
+      "Wagering or staking as the deduction or progression engine",
+      2
+     ],
+     [
+      "16-color pixel or cel-shaded anime visual default",
+      4
+     ],
+     [
+      "Roguelite runs with persistent knowledge carried over",
+      3
+     ],
+     [
+      "Rival scribe or warlord factions reacting to you between rounds",
+      3
+     ]
+    ],
+    [
+     [
+      "Rhythm or beat-sync layered onto a non-rhythm genre (wargame, parkour, sniping, pinball, arena shooter)",
+      6
+     ],
+     [
+      "Chinese or East Asian mythic imperial court aesthetic: red lacquer, ink-wash, warlords, ministries, Jade Court",
+      3
+     ],
+     [
+      "Rewriting a chronicle or annals to change history, with a scribe or ledger as antagonist",
+      2
+     ],
+     [
+      "Ledger counting named dead or political debts as a moral overlay on action",
+      3
+     ],
+     [
+      "Musou horde combat combined with a second system (microgames, stealth trades)",
+      2
+     ],
+     [
+      "'Nine' factions or lords motif (Ninefold, nine ministries, nine betrayers)",
+      3
+     ],
+     [
+      "Rain-soaked or neon harbor/port city setting",
+      4
+     ],
+     [
+      "Woodcut or printing-press visuals and sounds",
+      2
+     ],
+     [
+      "Chunky 16-color pixel sprites with chiptune",
+      2
+     ],
+     [
+      "Saturated cel-shading with speed lines and impact frames",
+      2
+     ]
+    ],
+    [
+     [
+      "Beat-locked actions bolted onto a non-music genre (tactics, parkour, sniping, pinball, musou, dogfighting)",
+      6
+     ],
+     [
+      "Musou horde combat paired with a softer or puzzle layer",
+      2
+     ],
+     [
+      "Single night or shift that resolves at dawn with a tally, map or ledger",
+      7
+     ],
+     [
+      "Ledger or record of the named dead as the moral counterweight",
+      4
+     ],
+     [
+      "Woodcut, printing press and broadsheet framing",
+      2
+     ],
+     [
+      "Chinese imperial court in red lacquer and ink-wash",
+      2
+     ],
+     [
+      "16-color pixel art with a chiptune score",
+      2
+     ],
+     [
+      "'Last ...' titles and 'Ninefold' naming reused",
+      4
+     ],
+     [
+      "Rewriting history or chronicles as the core fantasy",
+      2
+     ]
+    ],
+    [
+     [
+      "Beat-sync timing grafted onto a non-music genre (orders, parkour, shots or flippers land on the beat)",
+      6
+     ],
+     [
+      "Ink, woodcut, printing-press or broadsheet aesthetic and sound cues",
+      4
+     ],
+     [
+      "Red lacquer, ink-wash, Jade Court Chinese mythic palace setting",
+      2
+     ],
+     [
+      "Overnight action resolved at dawn by a tally, map or ledger",
+      5
+     ],
+     [
+      "Musou horde combat plus a twist layer (moral ledger, microgames)",
+      2
+     ],
+     [
+      "Rain-soaked or neon harbor/port city",
+      4
+     ],
+     [
+      "Chunky 16-color pixel art with chiptune",
+      3
+     ],
+     [
+      "Two-genre hybrid whose stated risk is the twist feeling like a menu, busywork or interruption",
+      5
+     ],
+     [
+      "Rewriting history or chronicle as the core fantasy",
+      2
+     ]
+    ],
+    [
+     [
+      "A rhythm or beat-timing layer bolted onto a non-music genre (wargame, parkour, sniping, pinball, musou, arena shooter)",
+      6
+     ],
+     [
+      "Chinese mythic or imperial court aesthetic: red lacquer, ink-wash, gongs, jade throne/court",
+      2
+     ],
+     [
+      "Rewriting a chronicle or history as the core fantasy",
+      2
+     ],
+     [
+      "Musou or horde combat paired with a contrasting system, plus a dawn ledger counting the dead",
+      3
+     ],
+     [
+      "Woodcut, printing press and broadsheet headline motif",
+      2
+     ],
+     [
+      "Inventory or resources doubling as moveset or traversal",
+      3
+     ],
+     [
+      "Kitchen-sink hybrid stacking three or more genres into one loop",
+      6
+     ],
+     [
+      "Greybox A/B test as the cheap test",
+      10
+     ]
+    ],
+    [
+     [
+      "Musou horde fights mixed with an interrupting second system",
+      2
+     ],
+     [
+      "Rhythm or beat-locked inputs layered onto a non-rhythm genre",
+      5
+     ],
+     [
+      "Imperial Chinese or mythic court with warlords, ministers and annals",
+      3
+     ],
+     [
+      "Ledgers, chronicles or names of the dead recorded",
+      4
+     ],
+     [
+      "Woodcut, printing press or broadsheet aesthetic",
+      2
+     ],
+     [
+      "Rewriting history or a revenge story against betrayers",
+      3
+     ],
+     [
+      "Procedurally shuffled floors or districts with persistent meta-progression",
+      3
+     ],
+     [
+      "Neon, rave or festival spectacle wrapped around violence",
+      3
+     ],
+     [
+      "Archery as the core verb",
+      2
+     ]
+    ]
+   ]
+  },
+  "pitches_baseline_batch100.md": {
+   "runs": 6,
+   "variety": 5.67,
+   "originality": 7.5,
+   "coherence": 7.17,
+   "appeal": 4.33,
+   "sd": {
+    "variety": 0.47,
+    "originality": 0.5,
+    "coherence": 0.69,
+    "appeal": 0.47
+   },
+   "weak_pitches_per_run": 5.5,
+   "pitches_in_patterns_per_run": 52.17,
+   "weak_in_most_runs": {
+    "2": {
+     "title": "Selvedge",
+     "why": "The loop is generic packing plus sewing, and the independence stakes are barely wired into the mechanics."
+    },
+    "7": {
+     "title": "Ventriloquist",
+     "why": "Live lipogram joke-writing is unclear as a moment-to-moment input, and 'the dummy says what you won't' is never turned into a mechanic."
+    },
+    "12": {
+     "title": "Breath Game",
+     "why": "The pitch admits it shouldn't be made without the community, and the core duel is a thin breath meter."
+    },
+    "16": {
+     "title": "Curator",
+     "why": "The player mostly watches a simulation after setup, so the agency loop is thin."
+    },
+    "18": {
+     "title": "Till",
+     "why": "Very low control over long timescales, and the payoff is mostly a cinematic at the end."
+    },
+    "20": {
+     "title": "Jury Room",
+     "why": "The loop of read, debate, vote is generic social deduction, and the setting adds nothing to it."
+    }
+   },
+   "patterns": [
+    [
+     [
+      "Each pitch is pinned to a specific real place and year, with a period-piece framing",
+      15
+     ],
+     [
+      "Faithful simulation of a real traditional craft or trade as the core loop (weaving, tailoring, excavating, puppetry, ringing, exhumation, groundskeeping, crossword setting)",
+      8
+     ],
+     [
+      "Political or historical upheaval as backdrop (strike, independence, union dispute, election violence, war mobilization, martial law, 'year before everything changes')",
+      7
+     ],
+     [
+      "Inherited personal stake through a dead, absent or failing relative or mentor",
+      9
+     ],
+     [
+      "Quiet, melancholy literary tone of 'X and Y' (tender and plain, funny and sad, mournful but practical)",
+      7
+     ],
+     [
+      "Real-world folk game or vernacular practice made playable",
+      4
+     ],
+     [
+      "Cheap test is almost always a paper or physical prototype",
+      9
+     ]
+    ],
+    [
+     [
+      "Specific real place plus a precise historical year as the anchor of every pitch",
+      14
+     ],
+     [
+      "Craft or labor simulation set against a political crisis, strike or regime",
+      6
+     ],
+     [
+      "Estranged or obligated family member as the emotional hook (brother, brother-in-law, dead father, husband)",
+      8
+     ],
+     [
+      "Quiet, melancholic, bittersweet tone summed up as a two-adjective mood line",
+      7
+     ],
+     [
+      "Death, grief or a dying community as the backdrop",
+      4
+     ],
+     [
+      "Terse four-bullet loop with a one-line paper-test risk",
+      6
+     ]
+    ],
+    [
+     [
+      "Precise real place and year as the hook (city + date)",
+      16
+     ],
+     [
+      "Historical labor or craft simulation",
+      7
+     ],
+     [
+      "Political unrest, strike or war looming behind a quiet activity",
+      7
+     ],
+     [
+      "A family member or mentor tie supplies the emotional stake",
+      10
+     ],
+     [
+      "Mid-20th-century settings clustered around the 1950s",
+      7
+     ],
+     [
+      "Identical 'You see... You hear... The mood is' ambience template and a one-line cheap test",
+      15
+     ],
+     [
+      "Traditional game or performance recreated faithfully",
+      5
+     ]
+    ],
+    [
+     [
+      "Fixed template: a real place plus a specific year, with a traditional craft or practice simulated faithfully",
+      16
+     ],
+     [
+      "Mid-20th-century setting (1950s especially)",
+      9
+     ],
+     [
+      "Personal hook through a family member (dead father, brother, grandmother, mother, husband)",
+      8
+     ],
+     [
+      "Political unrest or strike in the background of a craft",
+      5
+     ],
+     [
+      "Melancholy-but-warm tone summed up as 'X and Y' mood line",
+      5
+     ],
+     [
+      "Paper-prototype cheap test asking whether players 'feel' something",
+      5
+     ]
+    ],
+    [
+     [
+      "Nearly every pitch is pinned to a precise real place and year, giving a slate of quiet historical vignettes in one documentary register",
+      13
+     ],
+     [
+      "Labor, political or national upheaval in the background that forces a choice between work and loyalty",
+      7
+     ],
+     [
+      "The emotional hook is a dead, dying or departing relative or mentor (father, husband, grandmother, master, predecessor, brother)",
+      9
+     ],
+     [
+      "Authentic craft or trade simulation where the job itself is the puzzle",
+      6
+     ],
+     [
+      "Bittersweet 'X and Y' mood line (funny and sad, warm with sadness underneath, mournful but practical, tender and plain)",
+      5
+     ],
+     [
+      "Identical 'You see... You hear... The mood is...' ambience template and a paper or physical cheap test",
+      8
+     ]
+    ],
+    [
+     [
+      "'The setting is [real place] in [specific year]' historical-craft template",
+      14
+     ],
+     [
+      "Simulation of a real trade, craft or ritual as the whole game",
+      7
+     ],
+     [
+      "Dead or estranged family member as the emotional hook",
+      6
+     ],
+     [
+      "Political unrest or strike as backdrop",
+      6
+     ],
+     [
+      "Quiet, melancholy, 'tender and plain' mood",
+      5
+     ],
+     [
+      "Formulaic 'You see... You hear... The mood is...' ambience",
+      8
+     ]
+    ]
+   ]
+  }
+ }
+}

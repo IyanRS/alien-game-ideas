@@ -518,6 +518,52 @@ python translate_review.py blind_review_outside.md       # optional Spanish copy
 python blind.py --score blind_review_outside.md          # after rating (or the _es file)
 ```
 
+### Opus as the judge, set by set (`judge.py sets`)
+
+Rating one pitch at a time felt random to the human reader, and per-pitch judges can't see a generator
+repeating itself. `judge.py sets` gives Opus (effort high) all three sources at once, with 20 pitches each and
+the sources hidden behind set numbers. It runs once for each of the 6 orders of the sets, so position can't
+decide. For each set, Opus lists the patterns that recur across its pitches and the pitches whose parts don't
+fit together, and scores variety, originality, coherence and appeal from 1 to 10. Head-to-head pairs
+(`judge.py pairwise --judges opus`, 20 pairs each, both orders) back it up.
+
+```
+python judge.py sets pitches_llm_outside-only_beta0.5.md pitches_llm5_control_beta0.5.md pitches_baseline_batch100.md
+python judge.py pairwise pitches_llm_outside-only_beta0.5.md pitches_llm5_control_beta0.5.md --pairs 20 --judges opus --out judge_pairwise_outside_vs_control.json
+```
+
+| set judge, mean of 6 orders (sd ≤ 0.7) | variety | originality | coherence | appeal | pitches caught in a recurring pattern, per run |
+|---|---|---|---|---|---|
+| outside premises | 5.3 | 6.8 | 5.5 | 5.8 | 34.5 |
+| sampler control | **6.5** | 6.5 | 5.8 | **6.5** | **30.7** |
+| plain Opus | 5.7 | **7.5** | **7.2** | 4.3 | 52.2 |
+
+| pairwise win rate (95% CI), Opus | originality | coherence | appeal |
+|---|---|---|---|
+| outside over control | **0.85** [0.70–0.98] | 0.46 [0.26–0.66] | 0.28 [0.10–0.48] |
+| outside over plain Opus | 0.42 [0.25–0.60] | 0.40 [0.22–0.55] | 0.69 [0.50–0.86] |
+| control over plain Opus | 0.23 [0.08–0.40] | 0.47 [0.28–0.68] | **0.88** [0.72–1.00] |
+
+The first-shown pitch won originality 52–57% of the time, a small position bias that the two orders cancel.
+
+- **Outside premises trade appeal for originality.** Against the control they win originality clearly (0.85)
+  and lose appeal (0.28). In the set read they get the lowest variety and coherence. The top pattern Opus
+  names is a "forced collision of an unrelated ruleset and theme" (solitaire and sumo, trivia and sheepdogs,
+  boxing and scribes), and 6 of its 20 pitches are flagged as weak in most runs for exactly that.
+- **Plain Opus is the most original and coherent, but the least appealing and the most repetitive.** In every
+  run, 14–15 of its 20 pitches are pinned to a real place and year, with a craft simulation, a political
+  upheaval, a dead or absent relative and a quiet bittersweet tone. Per pitch that reads as original; as a
+  slate it is one idea. It is also half as long as the sampler pitches (about 300 tokens vs 560), so length
+  can't explain its originality and coherence wins, but it may weigh on appeal.
+- **The control wins on variety and appeal.** Its repetition is a rhythm layer grafted onto a non-music genre (5–6 of
+  20), plus an East Asian imperial court look.
+- **Some repetition comes from the decoder, not the atoms**, and is cheap to fix in `decode.py`'s prompt.
+  Examples: a rookie or apprentice protagonist (5–7 of 20 outside pitches), the name "Teo" three times,
+  bright cel-shading or 16-colour pixels as the default look, and a paper prototype as the cheap test in most
+  pitches. One is the sampler's: the polar-bear patrol subject came up twice.
+
+Sets cost 251k input and 22k output tokens (about $1.40); the three pairwise runs were about $3–4 more.
+
 ## Known limitations
 
 - **Seven-atom sets are sparse on a 5k-game trial.** Story-atom ideas reach only z(C) of about +1 to +2.7, and
