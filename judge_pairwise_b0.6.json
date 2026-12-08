@@ -1,0 +1,51 @@
+{
+ "a": "pitches_llm5_b0.6.md",
+ "b": "pitches_baseline_batch100.md",
+ "pairs": 20,
+ "judges": {
+  "opus": {
+   "win_rate": {
+    "originality": 0.2,
+    "coherence": 0.325,
+    "appeal": 0.875
+   },
+   "ci95": {
+    "originality": [
+     0.05,
+     0.38
+    ],
+    "coherence": [
+     0.2,
+     0.48
+    ],
+    "appeal": [
+     0.72,
+     1.0
+    ]
+   },
+   "first_shown_wins_originality": 0.55
+  },
+  "sonnet": {
+   "win_rate": {
+    "originality": 0.325,
+    "coherence": 0.713,
+    "appeal": 0.825
+   },
+   "ci95": {
+    "originality": [
+     0.15,
+     0.5
+    ],
+    "coherence": [
+     0.56,
+     0.85
+    ],
+    "appeal": [
+     0.68,
+     0.95
+    ]
+   },
+   "first_shown_wins_originality": 0.62
+  }
+ }
+}

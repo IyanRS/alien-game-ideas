@@ -1798,5 +1798,965 @@
   "originality": "B",
   "coherence": "B",
   "appeal": "A"
+ },
+ "50734b5092ba969a33d7": {
+  "notes": "Pitch A sets a metroidvania inside a decaying whale carcass, with ecological succession as the story and a new creature with new movement in each era. That is very unusual. The map changing as the carcass decays is a distinctive idea, and the inheritance mechanic adds to it. Pitch B is a battle royale with alien-invasion framing. Its civilian heat dilemma, treaty flares and ledger of the abandoned are fresh layers, but the base is still a known formula: drop, loot, shrinking zone. A is more original. On coherence, A's parts reinforce each other tightly: the carcass is the map, succession is the progression, and the creatures are the abilities. Its 'rival scavengers' point is a little vague. B is also strongly coherent: the frost wall is the shrinking zone, and heat is both survival and exposure. But a 40-player battle royale built on morally weighty civilian care and pacts risks the tension being drowned out by the usual battle royale behaviour, which B itself acknowledges in its stated risk. B has more moving parts that could pull against each other, so A edges it. On appeal, B's competitive multiplayer with emergent diplomacy has broader pull than a slow, wordless deep-sea ecological metroidvania, which is a niche art game.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "63b96af17cfacbb34384": {
+  "notes": "Pitch A is a very unusual premise: decoding khipu cords as an auditing game, where the bookkeeping itself reveals smallpox spreading through the empire. The closest relatives are investigative paperwork games, but the medium, setting and tragic structure are close to unprecedented. Mechanics, setting and mood all serve one idea, so the loop is tight and clearly playable. Its appeal is narrower, since arithmetic-heavy decoding in an unfamiliar culture will draw a thoughtful niche. Pitch B is an inventive hybrid of WWII espionage, a sports tactics game and a faction-promise ledger. Its parts mostly come from known genres, so it is fresh but less singular than A. The scoreboard-as-promise and possessions-as-signals ideas do bind the halves together. Still, as its own risk section admits, a tactical basketball sim plus a negotiation layer may split focus, so it is less cohesive than A. Its setting, its sports action and the visible stakes of named players give it broader hooks.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "a5d446773f76cecf88a3": {
+  "notes": "A stacks several fresh ideas that interlock. Dungeon denizens fill the mahjong seats, and reading their waits becomes trap-detection. Melds become body-socketed gear, and per-planet house rules vary the hand. That is further from existing games than B's marble-flicking, which is a known toy mechanic made distinctive mainly by its setting. B is tighter, though. The 1987 Old Dhaka alley, the child's quest to win back his father's marble, the bets on marbles with histories, and the alley hazards that shape each shot all reinforce one small, clear loop. A's alien-planet survey framing and whimsical tone sit more loosely on the mahjong core, and its rules overhead muddies the loop for newcomers. On appeal, A rides the strong roguelite/deckbuilder-style demand and a colorful, playful presentation. B's quiet, nostalgic, culturally specific physics game is charming but likely a smaller niche, and its depth risk is real.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "629932e2f900747928ef": {
+  "notes": "Pitch A is a marble-flicking physics game in a vividly specific Old Dhaka setting. The alley-as-terrain idea and the culturally grounded story are fresh, though at heart it is a flick-physics sports game. Its parts fit together tightly: the child's stakes, the setting, the environmental hazards and betting marbles that carry personal history. It is a quiet, niche, mobile-friendly concept with a limited hook.\n\nPitch B is a mahjong roguelite. Dungeon denizens sit at the table and punish discards that complete their hidden waits, and melds become body-slot equipment, with house rules varying by planet. This is a more unusual synthesis overall. The core loop is clearly playable and mechanically well integrated: denizens read as opponents, waits as threats, and melds as gear. The alien-planet theme is a slightly looser fit than A's setting, but the per-world rule variants tie it back to play.\n\nOn coherence it is close. A is simpler and very unified; B is richer and also unified, and its mechanics reinforce each other strongly. I give B the edge for the depth of its interlocking systems, though A's emotional unity is notable.\n\nOn appeal, B wins: roguelite deckbuilder-adjacent players form a large audience, Balatro has shown that traditional-game roguelites can draw broad interest, and the cute tone helps. A is more niche.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "7b4400bbca894c0fe1b8": {
+  "notes": "Pitch A wraps the battle-royale formula in an alien-invasion winter. The shrinking zone is the terraforming frost wall, fires trade warmth against thermal detection, and pacts, red betrayal flares and the post-match ledger add moral stakes. It is a strong twist, but the skeleton is still a familiar battle royale. Its own stated risk, that players dump civilians as dead weight, shows the moral layer could fight competitive incentives in a 40-player last-team-standing match. Pitch B is a metroidvania set inside a whale carcass across decades, with ecological succession as the narrative. Each era's creature brings movement suited to that stage of decay, and the map itself transforms as the body breaks down. Theme, structure and progression are unusually unified, though the rival scavengers feel slightly tacked on. B is the more novel concept overall and its parts mesh more tightly. A's battle-royale foundation, alien-invasion stakes and social negotiation give it far broader immediate pull than B's slow, dialogue-free deep-sea ecology piece, which is a beautiful niche.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "5568a8cb1e6184ccf759": {
+  "notes": "Pitch A combines a WWII occupation espionage drama with tactical basketball, using the scoreboard itself as the currency of secret deals. No existing game quite pairs these, and the idea of possessions doubling as covert signals is fresh. Its integration is ambitious and mostly well argued, with promises tied to margins, substitutions and passing patterns. Still, the pitch itself admits the two halves could feel stitched together, and the loop asks a lot of one system. Pitch B is a deduction and audit game in the vein of Papers, Please and Return of the Obra Dinn, set in an almost untouched Inca setting, with tactile khipu decoding. The setting is novel, but the loop of spotting discrepancies and investigating them is more familiar. B is extremely tight: bookkeeping, falling numbers and the advancing smallpox all serve one slow-tragedy theme, and every element reinforces the others. On appeal, A offers more dramatic hooks and stakes to a broader narrative-strategy audience, though the sports and war-drama crowds are an odd mix. B's math-centric premise and slow pace suit a smaller niche of deduction-puzzle fans.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "08c3b6dcfced330f52a5": {
+  "notes": "Pitch A blends a trivia game show with a roguelike monster hunt in a warm 1984 broadcast wrapper. The mashup is clever, and carrying lore knowledge between runs is a smart hook. Still, it is mostly a recombination of familiar parts: trivia movement on a board plus permadeath. Coherence is decent, since crowd noise hides your position and knowledge persists between runs. But trivia steering on a grid feels somewhat bolted onto the hunt, and a beast that changes its habits each season may undercut the lore you have built up. Appeal is broad: trivia is approachable, and the goofy retro tone has wide pull. Pitch B's buzkashi sim with a willful horse and village politics has almost no precedent as a whole. Every element reinforces the rest: care between matches builds trust, trust governs your nerve in the scrum, and the political stakes raise the pressure. The brutal, proud tone fits the mechanics. Its audience is narrower, though, given the harsh subject matter and an unfamiliar sport.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "f33dc71e19cd71415eee": {
+  "notes": "Pitch A (Chapandaz) is the more original concept. A buzkashi game built on months of horse-trust, scrum play and village patronage politics in 2004 Afghanistan has essentially no precedent. Its parts reinforce one another tightly: horse care feeds trust, trust governs whether the horse pushes into the scrum, sponsors fund the care, and the rival patrons raise the stakes. The mood fits throughout, and the core loop is clear. Its audience, however, is narrow given the subject and the brutal tone. Pitch B (Beast Buzzer '84) is an inventive mash-up of trivia, a monster hunt and roguelite knowledge carryover. Still, its ingredients are more recognisable: game-show trivia, plus lore learned across runs much like Outer Wilds. Some mechanics feel loosely joined, since answering trivia to move squares and using crowd noise to hide you strain the hunt fiction. Its warm, goofy retro presentation and accessible trivia give it much broader pull with casual and party players.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "c5f427fceed66eac2fb9": {
+  "notes": "Pitch A fuses musou brawling, crop planting and visual-novel scenes around one sharp tradeoff: every grain spent on strength is grain withheld from the ransom. The fusion is inventive, but its parts all come from known genres. Pitch B's 1978 Kingston sound-system clash has almost no precedent in games. Its core act of choosing, cueing and toasting over records while reading a politically split crowd is a fresh concept as a whole, so B wins originality. On coherence, A is stronger. Crops double as moveset, kills speed growth, harvests trigger specials, and the ransom tally keeps the dilemma visible. Story, deteriorating sprites and score all reinforce desperation. B's parts fit together, but its loop is thinly specified and leans on a card-pick structure it admits may feel like a menu. On appeal, A has the broader pull: crowd-clearing action plus a strong emotional hook and a farming layer with wide reach. B is a compelling but narrower niche built on a specific music culture and an unproven mechanic.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "2ccb3e7460a3f0b82eb1": {
+  "notes": "A is a piano-tuning sim built on listening for acoustic beats. Its 1934 Buenos Aires client rounds and the mystery inside the Belgrano piano grow straight out of the tuning mechanic, which makes it highly original. Everything reinforces listening: the dark screen, rooms sketched by their acoustics, and clients' playing used as narrative feedback. Its audience is narrow, though, and the pitch admits untrained ears may not hear the beats at all. B is a kart racer with a Faustian trade system and saccharine-horror framing. That is a fresh twist on a known formula, less novel overall than A. Its parts mostly cohere: trades change handling, and the sweet look clashes deliberately with dark lyrics. But rhythm boost pads, mid-race barter and a season meta pile on systems that feel partly bolted on. Kart racing plus the cute-dark aesthetic gives B much broader immediate pull.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "d0a29a206e59fe35feef": {
+  "notes": "Pitch A is a kart racer that bolts on rhythm boost pads, mid-race bartering, and Faustian trades of the self. The sweet-but-sinister tone is a known flavor. The trade costs are inventive, but the base is recognizable. Pitch B, a by-ear piano-tuning sim in 1934 Buenos Aires with a mostly dark, sound-sketched screen, has almost no precedent. On coherence, B is tighter: the tuning mechanic, the audio-first presentation, the improving ear and the client performances that reveal each household all feed one loop. A's tone contrast works, but its racing, rhythm and barter layers compete for attention, and some costs (skipped Tuesdays) are awkward to play. On appeal, A's kart-racing base and cute-horror hook reach a much wider audience than B's demanding, ear-training niche, so A wins there.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "b3fbd36bb45d8bf2844d": {
+  "notes": "A: A sound-system clash game in 1978 Kingston has almost no precedent. Curating, saving and deploying exclusive dubplates against a specific rival is a distinctive deck-timing loop. The setting, the election-year politics, the crowd-reading and the mic talk all serve the one fantasy of winning the dance, so it is very tight, with the brother selector adding personal stakes. Its audience is narrower: music-culture and card-strategy players. B: Musou plus farming plus visual novel is a bold hybrid, but each part is an established genre. The ransom-versus-strength grain economy binds them well, and crops-as-moves is clever. Still, three modes of play plus the risk of planting downtime leave it less unified than A. It likely has broader pull, though: one-against-thousands action, a farming-sim hook and an emotional story are each proven draws.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "8d0950fdb1e07bba233b": {
+  "notes": "Pitch A puts a rhythm, flow and ghost-racing layer on top of hidden-object play. The ribbon-sweep parting mechanic is fresh, but the whole package is still recognizably a hidden-object game crossed with a speedrun. Pitch B is a barber shop set in 1995 Belfast during the ceasefire, where you cut hair while holding a talk shaped by the politics of the room and slowly uncover who is passing messages. Little else combines these things, so B is more original. On coherence, A is very tightly built. Flow rewards accuracy over flailing, the sweeps play harp notes in the festival's key, there is no failure state, and the calm mood all point the same way, and the loop is very clear. B's parts fit thematically: the mirror for watching who comes in, regulars who expect you to remember, and the neutral-ground premise. But the pitch itself admits the haircut and the conversation may compete for attention, and it says less about how the mystery plays out in the loop. A is more coherent. On appeal, A's cozy, colourful hidden-object play with optional speedrunning reaches a wide casual audience and the large hidden-object market. B is a narrative indie with a strong hook but a more niche, serious tone. A has broader pull.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "d885be0279094346c6a8": {
+  "notes": "A takes an unusual premise: a confined, two-person survival drama in 1996 Ponte City, with the power imbalance between an evicting agent and the tenant built into the scenario. Little in existing games resembles it. B blends familiar elements (Spiritfarer-style afterlife ferrying, cozy flight, layered music collection as in Rez or Sayonara Wild Hearts). It is a fresh combination but closer to known formulas. On coherence, both pitches tie theme to mechanics well. B's loop of pickup, fly, collect stems, the song builds, then dock is concretely playable, and every element feeds the musical payoff. A's thematic unity is strong, but its moment-to-moment loop is thinner, and it admits one room may not sustain three days. On appeal, B's cozy, no-fail, music-driven fantasy has broad pull. A is a compelling but niche, heavy narrative experience.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "9b503e9d98489cf9d516": {
+  "notes": "Pitch A is a barber sim in 1995 Belfast, combining hands-on haircutting with fraught conversation and a slow-burn mystery. Pitch B is a hidden-object game reworked as a rhythmic speed-run, with ribbon sweeps, Flow and a Great Sweep. Originality: A, because nothing quite like A's setting and loop exists, whereas B is a clever twist on a well-known casual genre. Coherence: A, narrowly. Its parts reinforce each other tightly: the haircut keeps you physically occupied while you talk, the mirror lets you watch who comes in, regulars test your memory, and the neutral-ground shop ties into the message-passing mystery. Its stated risk is divided attention, but that tension is arguably the point. B's mechanics are well articulated and the sweeps play notes, but its 'calm, rhythmic absorption' sits a little uneasily with a dusk-bell clock, split times and ghost runs. Appeal: B. Hidden-object games have a large casual audience, and B adds lush fantasy visuals and replayability. A's specific political setting and conversation-heavy play make it a strong but smaller narrative-indie niche.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "72755d85385285cfe72c": {
+  "notes": "A is a cozy, no-fail flight game. You ferry souls, gather song stems, and the soundtrack builds as you play. It echoes Spiritfarer's ferrying and the music-collecting of Rez and Sayonara Wild Hearts, so it is a fresh twist rather than something unprecedented. Its parts lock together tightly: the passenger's waveform gaps drive exploration, collecting changes the audio at once, docking pays it off, and the gentle mood matches the mechanics. B is a two-person survival chamber drama set in a real place and period, Ponte City in 1996. It builds social and economic tension from an evictor trapped with an evictee, which is much further from existing games. Its loop, though, is sketched rather than defined: escape risk, rationing and dialogue are listed, but how they turn into decisions and progress over three days stays vague, and the pitch itself admits the single room may not sustain the game. On appeal, A's bright, relaxing music fantasy reaches a broad cozy and music-game audience. B suits a narrower narrative-indie crowd that wants heavy, claustrophobic stories.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "0b558468bf74cd62cab5": {
+  "notes": "Topple is a narrow physics demolition sim with a quiet, elegiac frame. The premise is unusual, but the loop amounts to a destruction puzzle. Skin Sutra combines real-time squad tactics, a body-as-loadout system, location-based damage, triangle seals and demon-limb grafting. Darkest Dungeon and Into the Breach share some DNA, but the whole system has no close precedent, so it is more original. On coherence, Topple is tight and simple: mood, story and the falling mechanic all serve the wistfulness. Its loop is thin, though, and the stated risk is that outcomes feel random. Skin Sutra's parts all feed the central idea that the body is the record: ink placement determines what is lost, scars limit what can be written, harvested demon parts become inks and grafts, and the ritual-butchery tone and audio match the mechanics. It is denser but well integrated, so B edges it on coherence. On appeal, Skin Sutra's dark folklore tactics with gore and permadeath-like stakes draw a sizeable tactics and roguelite audience. Topple is a small contemplative niche.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "f75c70cce7d4d22c903d": {
+  "notes": "Pitch A builds on familiar parts: Paper Mario-style action commands, WarioWare-style minigames and a tower climb. Its party-festival framing and stadium-scale minigame bosses are a lively twist, but the whole remains recognisable. Its parts fit well: the party theme justifies the minigames, the BPM rises with altitude, and Encores reward execution. The scale, however, invites sprawl and fatigue, which the pitch admits. Pitch B is strikingly original. A lipogram-writing mechanic tied to the real limits of ventriloquism has no clear precedent. Its coherence is very tight. The letter constraint is the fiction, the widow's grief sits inside the dummy that 'says what you won't', and the Catskills setting fits a comedy act. The loop is thinly described, but its pieces reinforce one another. On appeal, A's bright spectacle and accessible minigame RPG reach far more players. B is a word-puzzle narrative niche whose difficulty may deter many.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "f46bef92d86eee237744": {
+  "notes": "Pitch A puts a betting layer on top of hidden-object search. Odds, let-it-ride and side bets are a fresh twist, and the lost-things kingdom gives it charm, but underneath it is still a familiar casual genre. Pitch B's premise is that you play the rodeo clown, protecting the rider rather than riding. That has almost no precedent, and the aging-veteran story with named bulls makes it feel distinct as a whole. On coherence, A's systems are clearly laid out and fit the theme, but gambling sits in some tension with the calm mood, as the pitch itself admits. B's parts all point the same way: reading tells, drawing the charge, bulls that remember you, aging knees, and a tone that is funny on the surface and frightening up close. Its loop is thin, but everything in it fits together. On appeal, A targets the large cozy and casual hidden-object audience with an easy hook. B's 1991 rodeo setting and weary melancholy suit a smaller niche of fans of narrative action games.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "8cf8edfcb8130f22a763": {
+  "notes": "Pitch A (Barrelman) is the more original idea. Games about rodeo clowns essentially don't exist. Its protective, attention-drawing role reverses the usual combat fantasy. Bulls that remember you add a distinctive layer. Pitch B is a clever twist on the established hidden-object genre: wagering on taps instead of racing a clock is fresh, but the base formula is familiar.\n\nOn coherence, A is tighter. Reading tells, drawing the charge, aging-veteran stakes, the nemesis bull and the 'funny on the surface, frightening up close' tone all serve one idea. B's parts mostly fit: the lost-things kingdom justifies the searching, and finds chime into a melody. But there are a lot of systems layered on (odds, stakes, let-it-ride, hunches, side bets on rivals). The gambling-loss tension against the calm mood is an acknowledged friction, which makes some parts feel bolted on.\n\nOn appeal, B wins. Hidden-object and cozy casual games have a large, proven audience. Pastel whimsy and light betting broaden that pull. A's 1991 rodeo setting and its demanding single-mechanic dodging point to a more niche, if passionate, audience.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "225042c477782f96f5ce": {
+  "notes": "Pitch A turns the body-as-loadout idea into a whole system. Sutra placement sets where powers can be lost, limb loss is permanent, claw grafts trade power for corruption, and scars change what can be inked. Stacked on binding threads and the triangle seal, this goes well past a reskinned squad-tactics game. Pitch B's subject is unusual and evocative: a Fred Dibnah-style steeplejack felling his grandfather's chimneys. Underneath, though, the play is a fairly familiar physics demolition puzzle with very little mechanical invention. On coherence, A's ink, bleed, seal and harvest steps feed each other directly, and the ink-wash and lacquer-red look and the taiko audio reinforce 'ritual as butchery.' B is consistent and its mood fits, but the loop is so thin (climb, inspect, cut, burn) that it is unclear what sustains play beyond a few falls. On appeal, A targets the large audience for dark-fantasy tactics with gore and Japanese folklore. B's quiet, wistful demolition sim is a small niche, though it could charm some players.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "5c28ff88ad556bfaf220": {
+  "notes": "A turns a real ventriloquism constraint (avoiding letters that move the lips) into the core mechanic. That is unusual, a lipogram performance game, with little precedent. Constraint, setting, the widow's grief and the dummy saying what you won't all feed one another tightly. Its audience is narrow, though: word-puzzle and narrative players, and live lipogram writing may frustrate many. B is a lavish JRPG built on minigame commands, a known formula from Mario RPG timed hits and WarioWare-style variety; the party-tower framing is fresh, but the structure is familiar. Its party theme supports the minigames reasonably well, but some pieces are fuzzy: what losing a floor means for progression, and how four-person 'Perfect' chains work under a single player's input. Its spectacle, humor and accessible minigame combat give it much broader pull.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "a2e0c7d4caa116181959": {
+  "notes": "Pitch A has you play as a cuckoo through egg-laying, the chick stage and migration. Its systems come from real cuckoo behaviour (egg mimicry, the hawk-like chest, ejecting host eggs, begging that mimics a brood), and the ringer's notebook gives it a quiet frame story. I can't think of a game like it. Each mechanic grows out of the biology and the amoral mood, so it is tightly coherent. The audience is narrower: nature-sim and arthouse players, and the chick act may put some off. Pitch B turns ground-slams in a beat 'em up into ploughing and growing soldiers, wrapped in a lane-pushing campaign set in the Chu–Han war. That is a fresh twist, but it mixes known genres, so it ranks below A on originality. It holds together reasonably well because combat and farming share the furrows, but harvest gods, campaign maps, granary raids and season turns pile up, and the pitch itself admits crops may distract from punching. Versus brawlers draw wider, more immediate interest than a cuckoo life sim, though the historical setting and the hybrid design limit that a little.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "d2dbd97c8cc11c85f914": {
+  "notes": "Pitch A mashes a side-scrolling beat 'em up with crop-growing and a seasonal campaign map, set in the Chu–Han war. It is a fresh hybrid, but its parts come from familiar genres, and the farming layer risks feeling bolted onto the brawling, a risk the pitch itself admits. Pitch B makes you a cuckoo: scouting nests, timed egg-laying, egg-colour matching and the hawk-like chest bluff, then a chick act and a solo migration. Every mechanic comes straight from real brood-parasite behaviour, the bird ringer's notebook frames it neatly, and the amoral, absorbing mood fits the subject, so it is more original and more coherent. On appeal, B is an arthouse nature game whose chick act may repel players. A's versus brawler with rivals and grudge-match energy has wider immediate pull, though its history-and-farming theme keeps it somewhat niche.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "9e831698993605ff9a2f": {
+  "notes": "Pitch A wraps an extraction shooter in a sugoroku dice-demon theme. Dice drive everything: gun magazines, routing, loot, the Wake meter and extraction. Its theme, mechanics and audiovisual escalation all reinforce one another. Pitch B's mascot-suit premise is the stranger idea: restricted mesh view, handler taps, a comedy shot as horror. It is further from existing games, though it brushes against haunted-park horror like FNAF. Its loop is thin, though. The day shift and the after-hours walk are sketched rather than designed, and it never says how stamina, character-breaking and the horror connect. A's anime extraction shooter has broader pull than B's niche, deliberately uncomfortable experience.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "aeb08ccce026e9bd3830": {
+  "notes": "Pitch A turns the real role of the pansori gosu (drummer) into a rhythm game where you support a singer rather than hit notes, which is unusual. Shouting chuimsae, managing her stamina and leading the audience are all drawn directly from the art form. The 1972 state recording and the teacher losing her voice frame endurance as both the mechanic and the theme, so every element points the same way. The weakness is reach: a five-hour traditional Korean performance is niche, and following an unpredictable lead risks frustration. Pitch B is a dice-builder boxing game with a mystery layer. Revealing opponents' hidden faces and collecting dice is a fresh twist, but roguelike dice combat with a pixel-art travelogue is a familiar shape. It is very coherent: the father carved the dice, his mark on 'Tell' faces delivers clues, and claimed dice let your style grow from the people you meet. It has more moving parts, and the upbeat chiptune tone sits slightly oddly against the missing-father story. Its appeal is clearly broader: dice-builders, boxing and pixel art draw an existing audience.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "0a1f697293ef810e476f": {
+  "notes": "A layers dice-building, boxing and a father-mystery into a pixel-art package. Its hook is that hidden dice faces are revealed by landing hits, and some of them are story clues. That is a fresh twist on the dice-builder formula, but it sits close to existing roguelite dice games. B casts the player as the supporting drummer in a pansori performance, making accompaniment, encouragement and the singer's stamina the core verbs. That role and setting have almost no precedent. Both pitches are coherent. B is tightly focused, with drum, shouts, stamina and an endurance theme all pointing one way. A's integration is more explicit and more fully specified: probing faces yields Tell clues that open towns, and claimed dice turn the people Rosa met into her fighting style, so the mechanics literally deliver the narrative and the loop is easy to picture. A's appeal is broader, given its dice-builder and pixel-art audience, boxing and an accessible mystery. B is a compelling but narrow cultural rhythm niche.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "7693101f22665266fe8b": {
+  "notes": "Pitch A turns crowded mascot-horror inside out: you are the person in the suit, playing a Workplace sim that slides into dread. The mesh-only view, the handler's arm taps, heat management and the stay-in-character rule are uncommon systems, and the comedy-shot-as-horror tone is distinctive. Pitch B is an extraction shooter with a richly themed dice layer (reload-rolls, cheating that raises the Wake meter, sugoroku routing). It is a fresh twist, but it sits on a well-known formula, and dice-building roguelikes are familiar. A is more original. On coherence, both are tight. A's restricted senses, the suffocating suit, the rule that costumes cannot leave and the unnamed character all reinforce one claustrophobic, uncanny mood with a simple loop. B also binds theme and mechanics impressively, but it stacks many systems (board die, gun dice, Wake meter, doubles shortcuts, exact-roll extraction) that could crowd each other. A edges it. On appeal, B's colorful co-op shooter with a strong anime festival aesthetic and extraction loop pulls a much larger audience. A's deliberately frustrating vision limits it to a niche indie-horror crowd.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "b5c41c18b858222d319a": {
+  "notes": "Pitch A fuses stylish character action with court politics on a fleet, and turns the style meter into a moral cost. Every layer reinforces this theme: the Toll screen, the oar chant faltering as rowers die, and verdicts that reshape tomorrow's court. The petition phase and the action may feel like two games, but they are tied together well. Its spectacle combat and red-figure look give it broader pull. Pitch B's core idea is the more novel one. Mapping cross-examination directly onto fighting-game inputs (questions as attacks, objections as blocks, exhibits as supers) is unlike anything that exists, and the Nanavati-inspired setting is fresh. However, the real-time loop is less clearly playable, and the pitch itself admits speed may hollow out the testimony. A competitive courtroom fighter is also a narrower niche.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "b9becdae066d721e198e": {
+  "notes": "Pitch A is a straightforward triage management sim. Games such as Theme Hospital, This War of Mine and Two Point Hospital already cover similar ground, and the Napoleonic setting plus officers demanding rank is a modest twist. It is coherent and clearly playable: theme, mechanics and mood all line up around triage ethics. It is thin, though, and its appeal is a niche management and history audience that a grim tone narrows further. Pitch B combines a real-time text-only hero shooter, personal rival debts, private parley deals between enemies and sealed-envelope reveals of those deals. Nothing quite like it exists. Its parts reinforce each other well: the shared heist backstory justifies the Debts, betrayal feeds the parleys, and the screenplay-style pacing suits a text format. There is real tension, however, between reading speed and 2-second shooter beats, and between negotiating and the pressure of real-time combat. The pitch admits this, but the core loop is still less certain to work than A's. On appeal, a text-only shooter is a hard sell to shooter fans, though the social-deception hook could catch on with streaming and Discord groups. Both pitches sit in a niche, and B's hook is more distinctive and shareable, so it edges ahead on appeal.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "b35a14e6a64dc64dee61": {
+  "notes": "Pitch A is a text-only, real-time 3v3 shooter built around rival Debts, private parleys and sealed deal envelopes the whole lobby watches. Nothing quite like it exists. Pitch B is a Napoleonic triage and hospital management game. It sits close to existing triage and management sims, with the rank-versus-need dilemma as its main twist. On coherence, A's heist-betrayal backstory, Debts, parley double-crosses and screenplay presentation strongly reinforce each other. Reading text inside a 2-second-beat shooter is a real tension, but the pitch names it and plans to test it. B is clear and consistent but thin, and its parts fit rather than amplify each other. On appeal, A demands six live players and comfort with reading under time pressure, which makes it a narrow niche. B's solo management premise with a moral dilemma reaches a broader, if still niche, sim audience.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "81105d8460721e4c5e5c": {
+  "notes": "Pitch A maps courtroom cross-examination onto fighting-game grammar. Leading questions are fast jabs, open questions set up combos, exhibits are supers, the jury meter is a health bar and the judge's patience is a stage hazard. Ace Attorney covers courtroom games, but a real-time PvP fighting structure for testimony is genuinely unusual. The setting, modeled on the case that ended jury trials in India, is fresh too. Pitch B combines familiar pieces: stylish character action in the vein of DMC with boarding combat, plus a court and faction layer. Its standout idea is the style meter whose spectacle drowns rowers, shown on the rank screen, which is a sharp twist rather than a new form. A is the more original whole. On coherence, A is very tight: every mechanic is a courtroom act, the gavel is the round bell, and witness prep feeds counters. The one tension is the speed-versus-memory risk the pitch itself names. B's theme of style versus human cost is strong, and verdicts that reshape future battles tie the loop together. But the petition questioning and its effect on ship allegiance are vague and feel partly bolted onto the action core, and the number of systems is high. A edges it. On appeal, B offers spectacle action, mythic Bronze Age naval combat and a distinctive red-figure art style, which gives it broader pull. A's PvP courtroom fighter is a compelling but narrower niche that demands two engaged players and some interest in legal drama.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "cd628374a8c8074848b4": {
+  "notes": "Pitch A wraps trivia, logic-grid deduction and typesetting in a well-realised newspaper frame. Deduction games, newspaper-desk games and detective puzzlers are all familiar, so the novelty sits mostly in making trivia the evidence. There is a coherence tension: the pitch calls the checks 'general knowledge', yet many depend on facts about a fictional 1887 city, such as which bridges an omnibus can cross. Gating deductions behind trivia also risks the lockout the pitch itself flags. Its audience is a real but narrow puzzle and trivia niche. Pitch B, a bowerbird courtship sim, has very little precedent. Every mechanic comes straight from real bowerbird behaviour: weaving and painting the avenue, size-ordering blue objects to fake a larger display, raiding rivals, and a dance where going too fast drives the female away. The suburban-rainforest setting and the courtship-comedy tone reinforce these mechanics. Its mix of cozy decorating, comedic sabotage and quirky nature has broader, more immediate pull, in the vein of Untitled Goose Game.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "0afa18be0892801a7b49": {
+  "notes": "Pitch A builds the whole game around real bowerbird courtship: construction, collecting blue objects, forced-perspective arrangement, raiding rivals, and a paced dance. Nothing quite like it exists, and the suburban-rainforest comedy setting is fresh. Pitch B mixes trivia with logic-grid deduction in a letterpress frame. That is a clever twist, but it sits close to Golden Idol, Obra Dinn and paper logic puzzles. On coherence, A's mechanics all serve one goal, impressing the female, and the setting (the peg bag, the old blue male next door) feeds straight into play. B's theme is lovely, but trivia gating risks blocking deductions players could otherwise make, as the pitch itself admits. Letter-by-letter typesetting also feels like a bolted-on step, though the erratum-and-reader-letters loop is a nice touch. On appeal, A's charming animal courtship comedy has the cozy, shareable pull of Untitled Goose Game-style titles. B's mix of trivia and Victorian logic puzzles reaches a narrower audience.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "6c2ae8c6b530ad6d062f": {
+  "notes": "A casts the player as a mutating rumor in 1780s Paris. That is a rare premise, and its mechanics all serve one idea: hopping between hosts, exaggerating to stay alive, and dying of staleness or absurdity. The necklace-affair setting and the etching look reinforce it. B blends solitaire with court intrigue, which is a clever mash-up, but it adds many subsystems: seed rigging, rumors, forgery, notes under the door, patron demands. Its pure-text tableau also fights the card play it depends on, a risk the pitch itself admits. A is tighter, more novel at its core, and more approachable. B's text-only solitaire limits it to a narrow niche.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "11626e52c40e88d7abab": {
+  "notes": "A: a nomadic mail-delivery game built on deduction, with letters that go stale and a strong emotional throughline. Very little like it exists. Mechanics, setting and mood all reinforce the theme of moving people and time-sensitive news. Its audience is niche (contemplative, narrative-deduction players), and the travel risk is real. B: hidden-object crossed with a clicker and martial-arts unlocks. It's a fresh mashup, but the parts are familiar genres. It hangs together reasonably well (finds unlock moves that reveal new hiding spots), though the idle dojo students feel bolted on, and spamming strikes works against the act of looking, as the pitch itself admits. Its casual, mobile-friendly, cheerful no-fail design gives it broader pull.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "7f75a448602767e835c3": {
+  "notes": "A inverts the stealth genre: you break in to return looted objects rather than steal them. Setting it in postwar Vienna and making you a former housekeeper who knows the homes gives it an unusual premise and purpose. B combines familiar parts: a 3D brawler, a tactical pause similar to VATS, and faction loyalty. The musical-rest framing and the favor web are a fresh twist, but not a new kind of game. On coherence, A is very tight. The housekeeper's memory justifies the casing and placement mechanics, the 'wrong person finds it' failure ties directly to the theme, and the mood suits careful stealth. B is also well integrated: the band dropping out on each pause, and witnesses determining faction loyalty, both fit the setting. However, it stacks many systems, and real-time fighting combined with queued favors and witness management risks feeling layered rather than unified. On appeal, B wins more easily. Stylish action brawling with a jazz-noir revenge story draws a wider audience than A's somber, quiet stealth about postwar loss, which is a meaningful but niche experience.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "532b9bf8f33fed9d2847": {
+  "notes": "Pitch A combines hidden-object, a light brawler and a clicker. Its 'strike to search' hook is a fun twist, but the overall shape is familiar, and the idle-student economy feels bolted onto a no-fail hidden-object game. The pitch itself admits that strike-spam undercuts the core activity of looking. Its sunny, no-pressure tone, though, gives it broad casual pull. Pitch B's core idea has few close precedents: mail addressed to moving nomads, found by deducing their location from seasons, smoke and gossip. Letters that go stale and change meaning on arrival tie mechanics directly to story. The solitary setting, the moral dilemma of the death letter, and the 'news from town' visits all reinforce the same loop, giving it tight coherence. Its slow, melancholic deduction-and-travel style suits a narrower contemplative-indie audience.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "29f1e6ec301dca6cf2e9": {
+  "notes": "A blends a 3D brawler with a tactical pause and a social-debt web, all set in a jazz-noir revenge story. It is a fresh mix of familiar pieces (Sifu-style combat, active-pause planning, faction reputation), and the musical rest gives the pause a strong thematic reason to exist. B inverts the burglary/stealth formula into returning looted objects in postwar Vienna. Its premise and emotional core are quite unlike existing games, so B wins originality. On coherence, both are tight. B's housekeeper knowledge maps neatly onto casing and placement. A goes further on a clearly playable loop: the favors feed the knockout witnesses, which feed the next act, and score, pause and story all reinforce one another. B's loop is thinner and admits a possible lack of tension, so A edges it. On appeal, A's stylish action brawler with tactics has much broader pull than B's sombre, contemplative stealth niche.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "cfd86daf04262f50ef09": {
+  "notes": "Pitch A is more original as a whole. It combines a succession tournament decided by solitaire, both rivals playing the same seeded deck asynchronously, deck-rigging intrigue between rounds, and patrons who demand you lose by exact margins. Pitch B's premise of playing as a rumor is charming, but its spread-and-mutate loop reads closely to Plague Inc with a social skin. A is also more coherent: the scheming directly shapes the card play, interruptions cost moves, and the final rewards everything rigged along the way, so the loop is concrete. Its pure-text tableau does strain the card play, and the pitch admits this. B is clean, and its stale-versus-absurd tension fits the setting well, but the loop is thinly specified. On appeal, B's wicked tone, visual Paris setting and easy hook should draw a wider audience than A's text-only solitaire-and-intrigue game, which suits a narrow niche of interactive-fiction and card-puzzle fans.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "2ae27dce4aa516e2b068": {
+  "notes": "A: Whale-fall metroidvania with generational creature swaps and a changing carcass map is very unusual as a whole; no close analog. Coherence is strong: map change, creature movement, and succession theme reinforce each other, though inheritance/rival mechanics are a bit thin and the loop less specified. Appeal is a niche (atmospheric metroidvania fans). B: Battle royale with extraction/survival and diplomacy plus moral-weight civilians; mixes known formulas (BR shrinking zone, DayZ-style diplomacy, This War of Mine) into a fresh combination, but is less far from existing games. Coherence is very strong: cold, heat, stealth, civilians, pacts, and ledger all interlock, with a clear loop. Appeal is broader (multiplayer BR audience, social drama), though 40-player with diplomacy is demanding. So originality A, coherence B, appeal B.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "8ca36cf84909d134fa57": {
+  "notes": "Originality: Pitch A blends battle royale with survival, diplomacy and a moral ledger. That is a fresh combination, though the base formula is battle royale. Pitch B's whale-fall succession metroidvania with a changing map and inheritance across eras is further from existing games, even though Hollow Knight-style structure and some ecology-themed games exist. B wins. Coherence: A's loop of warmth vs. stealth, the shrinking frost zone, and treaties and civilians that tie into the story is tightly linked, and the betrayal flare reinforces the theme. It has some tension, since 40 players with negotiation is hard to run and a battle royale's only-one-wins rule undercuts the pacts. B's themes fit well, but the metroidvania ability gating is oddly in tension with swapping creatures, the rival scavengers are vague, and the loop is less defined. A wins. Appeal: A has the broad pull of battle royale, a strong hook and social drama that makes for good streaming. B is a niche, atmospheric, contemplative game. A wins.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "cdf8caaa481e78c7a665": {
+  "notes": "Originality: B fuses mahjong, roguelite and paper-doll equipment with alien dungeon opponents, which is a much rarer combination. A is a marble-flicking game with a fresh cultural setting, but marble and flick games exist and the mechanics are familiar. Coherence: A is tightly unified, since setting, mechanics and mood all reinforce each other and the loop is clear. B has many moving parts, and the mahjong-meets-body-customization link is a little bolted on, though the denizen waits and house rules tie in well. A wins. Appeal: B has roguelite appeal and a charming tone, but mahjong's complexity narrows the audience. A has a strong emotional hook and an accessible phone-friendly flick, but the premise is quieter and more niche. B probably draws more players given the roguelite audience, though it's close.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "705b2ee218fc2c5755c6": {
+  "notes": "Pitch A fuses mahjong, roguelite, and paper-doll body customization with reading opponents' hidden waits; nothing quite like it exists, and the hybrid is far from existing games (though mahjong roguelites are emerging). Pitch B is a marble-flicking game in a specific setting; the setting is fresh, but marble and flick games are a known formula, so the mechanics are a fresh-ish twist at best. Coherence: B is simple and tightly unified (flick physics, alley hazards, stakes, childhood mood, bet-your-marbles history), with a clear loop. A is well integrated (melds become gear, denizens as opponents, cute tone softening tension), but the layering of many systems and mahjong complexity leaves some parts heavier, so B edges it on clarity and mutual reinforcement. Appeal: A targets a niche of mahjong/roguelite fans with a steep learning curve; B is intuitive, nostalgic, and broadly accessible on mobile, with emotional pull, though the physics depth is uncertain. B likely has broader pull, but A's roguelite hook and charm have strong niche draw; I lean B for breadth.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "9e8e77b018561e291a53": {
+  "notes": "Pitch A fuses basketball tactics with espionage brokering; the pairing is novel, and the loop is concrete, with the score as both outcome and signal channel, though the two halves may feel stitched, as it admits. Pitch B is more singular: decoding khipu as a puzzle/detective mechanic in Inca 1527 with smallpox as hidden cause has almost no precedent. It is less specified, but the loop (decode, reconcile, find discrepancy, investigate) is clear and the theme and mechanics align tightly. For appeal, A offers sports plus WWII drama and moral dilemmas, with a broader hook; B is a narrow niche of deduction/puzzle fans. Coherence: B's parts all reinforce each other, while A has a seam risk between negotiation and basketball.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "0e32d664e2a59282bc75": {
+  "notes": "Pitch A: Decoding khipu as a mechanic is very unusual, and an audit-as-mystery in Inca setting with smallpox is fresh. Loop is a bit vague (how decoding works, how discovery proceeds), and the audience is a narrow niche. Pitch B: Fusing sports tactics with espionage deal-making is a novel combo, but it draws on known formulas (negotiation/moral-ledger games, sports management, Papers Please-style tension). Its loop is far more clearly defined and each part feeds the others: scoreboard as currency of promises, signals in plays, consequences after buzzer. Appeal: B has a stronger hook, WWII drama, and sports tactics, so broader pull than A's homework-like arithmetic, though B's basketball sim is a production risk. A wins originality, B wins coherence and appeal.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "e66c74e489132a7ea75f": {
+  "notes": "Originality: A fuses trivia game show with a hunt, crowd-noise stealth, and permadeath with knowledge carry-over; nothing quite like it. B is a buzkashi sim, which is a fresh subject but resembles horse and sports sims in structure. Coherence: A's pieces mostly reinforce each other (crowd noise, beast lore, trivia), though the grid-movement-through-trivia link is a bit abstract. B is clear and consistent, with horse trust, scrum, and political stakes aligning well, though the sponsor and politics side is thin. Appeal: A has a broad, accessible, warm hook with party-friendly trivia and a nostalgic tone. B is a niche audience with a brutal subject and likely control difficulty.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "c0c6ced15bfe6789aa36": {
+  "notes": "Pitch A: buzkashi sim with horse-trust relationship is a rare subject and setting; no real game like it, though the loop (ride, grab, score) is physical action with a care sim layered on. Coherence is good but the political story is only loosely tied to the loop, and the scrum readability risk is real. Appeal is niche. Pitch B: trivia plus grid hunting plus roguelike permadeath and lore knowledge carry-over is a distinctive hybrid; the crowd noise as both mood and mechanic ties things together tightly. Trivia hunting a beast is a fresh mix. Appeal is broader: trivia, party feel, nostalgic game show, funny. Risk of obscure-question unfairness is acknowledged. B is more coherent with every part reinforcing the others; originality is arguably close, but A's subject is unique while B's mechanical combination is more novel as a game. I give originality to B slightly for the whole-game fusion, though A is a strong contender.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "aaef5f07e28b532c86b0": {
+  "notes": "Pitch A mashes Dynasty Warriors-style musou with farming sim, resource tradeoff, and VN scenes. Each piece has precedent, but the combination is fresh and the ransom-vs-strength economy ties it together. Pitch B is a sound-system clash game in 1978 Kingston, with a subject and mode of competition that almost no game touches, so its originality is higher as a whole. Coherence: A is the stronger design, with a clear loop in which crops feed combat, harvest feeds ransom or power, and the VN scenes raise stakes, though the planting/fighting pacing is a real risk. B is thematically unified, but the actual play (pick records, read crowd, talk on mic) is vaguer and risks being a menu pick. Appeal: A taps into the broad musou/farming/action audience with an immediate hook. B is a niche audience of music-culture and narrative fans, so A has wider pull.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "00ae9075d0065d3cbe17": {
+  "notes": "Pitch A is a sound-system clash game in 1978 Kingston. Its setting and the crowd-reading, dubplate-as-weapon idea are unusual, and few games resemble it. It is coherent, since the political split, the brother-as-selector hook and the 'never-played records' rule all support the loop. But the loop is a card-like pick-and-cue game, and the pitch itself flags the risk of menu-picking. Its audience is a niche of music and culture fans. Pitch B mashes up musou, farming sim and visual novel with a resource tension (grain for strength vs ransom). The pieces are individually familiar, but the combination is novel. It also has a clear daily loop with a built-in dilemma, and its crop-themed combat and tally mechanics reinforce the theme. It has broader pull through action combat and a strong emotional hook. Its coherence risk is the downtime between sowing and fighting, plus a VN layer that feels slightly separate. A is more original as a whole, while B is clearer and more broadly appealing. Coherence is close, but B's loop ties every phase to the central tradeoff, whereas A's core selection is a bit thin.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "be4c76be19bb865eab3b": {
+  "notes": "Originality: A fuses kart racing, rhythm boosts, and a Faustian trade system where body/identity parts alter driving. That is a fresh twist on a known formula with striking ideas, but it is still a kart racer. B is a piano-tuning-by-ear sim with a mystery frame; nothing quite like it exists as a whole game. B wins. Coherence: A's tone contrast is deliberate and the trades tie into mechanics, but mid-race bartering, rhythm boosts, and the skipped-Tuesday rule feel somewhat bolted together and may conflict with fast kart play. B is tightly unified: audio-driven mechanic, dark visuals, sound-based rooms, learning ear feeding the story. B wins. Appeal: A has a clear hook, bright visuals, and kart-racing familiarity, giving much broader pull. B is a narrow niche that depends on hearing subtle beats. A wins.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "abbb196b3911b0343360": {
+  "notes": "A is a two-hander survival chamber piece set in a specific, real place (Ponte City, 1996) with moral and social tension; it is quite unusual as a game, though it echoes bottle-episode and survival-narrative games. B blends relaxed space flight with music assembly; it echoes Everyone's Gone to the Rapture-style afterlife ferrying, Spiritfarer, Rez, and Wild Rift-like space flight, so it is a fresh mix but closer to known formulas. A is more original. Coherence: A's setting, constraints, and themes (eviction, class, confession) reinforce each other, but it admits that one room may not sustain three days and the loop is a bit vague. B has a clear, playable loop where every element feeds the music, mood, and no-fail design, so B is more coherent. Appeal: B is bright, accessible, and broad, with a strong immediate hook; A is a niche narrative-survival audience. B wins appeal.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "95d3bafe2621824c4840": {
+  "notes": "Pitch A blends barbershop simulation, conversation and a Troubles-era political mystery. That combination is rare, and the setting is specific and fresh. The loop is clear but dual-attention may clash, though the pitch acknowledges this. Pitch B is a hidden-object game with a ribbon-parting mechanic and speedrun flow. It is a fresh twist on a known formula, and it is very coherent: calm mood, no failure, music from sweeps, and ghost runs all reinforce each other. Appeal: B has broad, casual, immediate pull from hidden-object fans and speedrunners with a pretty presentation. A is a strong niche, narrative-driven, with a heavy theme that is compelling but narrower.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "5bdaf7d5e09c8cfe2eb2": {
+  "notes": "Originality: A fuses space-flight exploration with live-built pop music and a gentle afterlife ferry premise; the whole is unusual, though it echoes Flower, Everspace-lite exploration and music games like Rez/Sayonara Wild Hearts. B is a bottle-episode survival/social drama in a specific real place (Ponte City, 1996); confined-space two-hander games are rare, but the survival-sim plus dialogue pattern is more familiar (This War of Mine, Papers Please-like moral dramas). Slight edge A for the combined whole, though B's setting is distinctive. Coherence: A's loop is clear and every element reinforces the others (stems grow the soundtrack, no fail state, pastel mood, joyful story). B's loop is somewhat vague (inventory, hatch, talking), and its own risk admits one room may not sustain three days; mechanics feel less defined. A wins. Appeal: A is a broad, cozy, colorful, low-stress game with immediate pull for casual and music fans; B is a niche for narrative/indie fans. A wins.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "a6cfb3a5f5ca062a2fc2": {
+  "notes": "Pitch A is a hidden-object game with a sweep mechanic, Flow, and speedrun ghosts. It is a fresh twist on a known formula, with a coherent, calm loop, but its audience is a casual niche. Pitch B is a barbershop sim combined with social tension in 1995 Belfast, a distinctive setting and premise with little precedent. Its loop is less defined, since the haircut and conversation may compete and the message-passing plot is only loosely tied to the loop, but it has strong thematic pull. For originality, B is further from existing games. For coherence, A is clearer and every part reinforces calm absorption, while B is promising but has an unresolved core-loop risk. For appeal, hidden-object and calm games have a broad casual audience and A's pitch is immediately graspable, though B's narrative hook could draw acclaim. I lean A for broader pull.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "f6758499158b5d7e5bff": {
+  "notes": "Pitch A is a piano-tuning sim in 1934 Buenos Aires built on hearing acoustic beats. I can't think of a game that does this, and the setting and core skill are unusual. Its pieces reinforce each other: the dark screen, sound-based rooms, a blind uncle's inheritance, and clients' playing that reveals their lives. The loop is clear and playable, though the hidden-object mystery is a bit loosely attached. Its audience is a narrow niche, and the risk of untrained ears is real.\n\nPitch B is a kart racer with a Faustian trading twist, candy-colored horror, and rhythm boosts. The idea is fresh in its combination, but it leans on known pieces: kart racing, Undertale-style dark-sweet tone, and trade mechanics. Coherence is decent, and the stat-changing costs tie into the story. Some pieces feel bolted on (rhythm boosts, mid-race barter, skipped Tuesdays), and the loop is busier and less clear. Appeal is broader, since racing is accessible and the hook is easy to grasp, with a stylish pitch.\n\nOverall: A wins on originality and coherence. B wins on appeal.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "a6e73757e9194a7c7743": {
+  "notes": "Pitch A combines a body-as-loadout system, real-time tactics, binding threads, triangle sealing and graft corruption into a distinctive whole, though it borrows from tactics RPGs and monster hunters. Pitch B's chimney demolition by steeplejack is a rare, fresh premise with almost no direct competitors, but it is thin and the loop is sketched minimally. On originality B's premise is arguably more unprecedented, but A's mechanical combination is richer and the pitch as a whole is distinctive; B's unusual subject still leans toward B on 'nothing quite like it exists', though its simulation loop resembles demolition sims. I give originality to B narrowly. Coherence: A's systems reinforce each other (placement, loss, harvest, scars, ritual theme) with a clear loop. B is coherent but underspecified, and the fall-prediction loop is clear yet shallow. A wins. Appeal: A has broad pull for tactics and dark-fantasy fans with a striking hook; B is a niche curiosity. A wins.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "6a6664194c2d8c63b872": {
+  "notes": "Originality: Topple's chimney demolition by steeplejack is a very unusual premise, with no real game like it, but the mechanics are a physics sandbox. Skin Sutra combines body-map loadouts, real-time tactics, binding threads, and a seal triangle, but it sits on a known formula (squad real-time-with-pause tactics, loot/limb loss like Darkest Dungeon/Blood Bowl). Topple's whole-concept distance is greater, so A. Coherence: B is richly interlocking: body placement, targeted damage, sutra loss, harvest, corruption, and the mood all reinforce one another. A's loop is clear but thin, and the fall's predictability is its stated risk, and 'the chimney falls where you planned, or it does not' is vague. B wins. Appeal: B has a broad action-tactics audience, strong hook and visual style; A is a niche, wistful sim. B wins.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "17970f482d5b172b7aab": {
+  "notes": "Pitch A (rodeo clown) is a rarely explored perspective: protecting the fallen rider by distracting the bull, a reading-and-dodging loop with named bulls that remember you, and a melancholy aging-clown story. Nothing quite like it exists, though the core is a single dodge mechanic. Pitch B is a hidden-object game with betting layered on. The wagering and rearranging scenes are a fresh twist on a known formula, but hidden-object is well trodden. Coherence: B's pieces fit (betting on precision, the lost-things kingdom, calm mood, chimes in key), and its loop is fully specified, with the acknowledged tension of losses souring the mood. A's tone, setting, mechanics and story all reinforce each other (reading tells, the old bulls' memory, the funny-then-frightening mood), but the loop's depth is thinner and rests on one mechanic. B is more fully developed as a loop, yet A's parts are tightly unified; I give a slight edge to A for the way each part strengthens the others, though B is close. Appeal: B is cozy, accessible and mobile-friendly, with a broad casual audience. A is a niche with an intriguing hook, but a general audience is smaller and the single mechanic may limit it. B wins on appeal.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "46f764ce6a59fbc484fa": {
+  "notes": "A is a detailed fusion: extraction shooter with dice-magazine reloads and a cheat-meter tied to a board-game demon. The mechanics, setting, and escalation all reinforce each other, and the loop is clear. B's mascot-suit horror idea (restricted view, stay in character) is evocative and has some fresh flavor, but it resembles existing mascot horror games like Five Nights at Freddy's and Fazbear-style titles, and its loop is vague, with the daytime and nighttime halves feeling disconnected and the tone a bit muddled. A is more original as a whole, much more coherent, and has broader appeal for the shooter/extraction audience, though B has an easy, memetic hook for the horror streaming crowd. A still edges ahead on appeal because of its stylish, clear pitch and depth.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "f589c601cc2c68adb8a8": {
+  "notes": "Pitch A is a cuckoo brood-parasitism sim with stealth-observation, egg-matching, a chick act and a migration act. Nothing quite like it exists, and it draws on real biology as the mechanics. Pitch B is a beat 'em up with RTS/farming layers, a fresh twist on a known formula, with a clearer and more mainstream hook. For coherence, B's loop is clear and ties together (slams plough, crops grow, trampling, granary raids, season scoring), though the farming may feel bolted onto brawling, as its own risk admits. A's acts are thematically unified, but three very different acts (stealth, chick shoving and begging, migration) are loosely defined, and the migration act is vague. B has a tighter, clearly playable loop; A's laying loop is clear but the later acts are murkier. Appeal: B offers local versus brawling with an accessible genre and a strong rivalry hook; A is a niche, atmospheric, uncomfortable experience with a curiosity pull. B has broader appeal.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "8dd4407e2118ce255460": {
+  "notes": "Pitch A is a distinctive mascot-suit horror concept with a restricted-view hook and a strong mood. Mascot horror exists (Five Nights at Freddy's, Fazbear-adjacent games), and the loop of greetings plus heat management plus after-hours wandering is somewhat thin on mechanics, but the whole is a fairly unusual combination. Pitch B fuses extraction shooter, dice-based reload mechanics and a board-game-as-dungeon setting. It is more systemically original as a whole, though it draws on known pieces (Tarkov-style extraction, roguelite dice, Hades-like loot). Originality leans B for the novel mechanical blend, though A's premise is fresh too. Coherence: B's systems reinforce each other (dice reload, cheating raises Wake, Wake changes the board, extraction needs a specific roll, setting is the board), with a clear loop. A is coherent in mood, but the loop is less clear: the comedy vs. horror balance and the relation between daytime shifts and night walks feels somewhat bolted on, and the stay-in-character rule is only loosely integrated. Coherence goes to B. Appeal: B targets the broad, proven audience of co-op shooters and extraction games, with bright style. A targets a narrower horror/indie niche, though it is streamer-friendly. B has broader pull.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "e22f641480b47f621982": {
+  "notes": "Pitch A is a JRPG with minigame commands (Mario & Luigi, Paper Mario action commands, Rhythm Heaven flavor), with a striking party-tower setting; formula is familiar but the whole is a lively twist. Coherence is good, though minigame variety and the story are somewhat loose. Pitch B is a much more unusual concept: live lipogram joke writing as a ventriloquist, with the dummy saying what you won't. Closer to nothing existing, though the loop is thin and underspecified (how are fragments and mood combined, how scored). Its mood fits the mechanic (funny and sad, widow, husband's dummy). Coherence: A has a clear loop and spectacle, but pieces like chess prodigy feel random; B's theme and mechanic reinforce each other well, but the loop is less clearly playable. I lean A for clarity of loop, B slightly for fit but unclear; A wins coherence narrowly. Appeal: A has broad, immediate pull with colorful spectacle and familiar genre; B is a niche word-game audience.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "63051f76c648df719079": {
+  "notes": "A is a distinctive concept: a lipogram constraint tied to ventriloquism, with emotional depth from the widow and the dummy that says what you won't. Few games resemble it, though the core loop is fuzzy and may be hard to play live. B is an inventive blend of a JRPG and WarioWare-style minigames with a spectacle theme, but it is closer to known formulas (Paper Mario timed hits, Mario & Luigi, Persona-like style). A is more original. On coherence, A's constraint, setting and mood reinforce each other, but the loop is risky and underspecified. B's parts fit together well and the loop is clear, so B is more coherent. On appeal, B has broad, immediate pull from a colorful JRPG with varied minigames, while A is a niche word-puzzle audience. B wins.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "118d9515a60a457834ff": {
+  "notes": "Pitch A fuses hidden-object search with betting and risk/reward (let it ride, odds, side bets). That is a fresh combination, and the tap-budget-as-precision-currency idea is distinctive. Pitch B's rodeo clown premise is a very unusual fantasy and a fresh setting, but the loop is a bull-dodging, pattern-reading action game, a known formula with a new role. A is more original as a whole system, though B's theme is rarer. Coherence: A's cozy mood, pastel look, chiming melody and betting loop reinforce each other well, with a clear loop, though the quest framing and rival bets feel slightly bolted on. B is tightly aligned: tells, dodges, aging protagonist and named bulls with memory all feed one tone, but the core loop risks thinness, as it admits. A is a bit clearer and richer as a playable loop; B is thematically tighter but thinner mechanically. I lean A on coherence by a slight margin. Appeal: A hits the broad casual mobile/cozy audience, with accessible tapping and a gambling-lite hook. B has a strong niche in narrative action fans and a compelling hook, but a narrower reach. A has broader pull.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "2e3b9d0c02b3b3d7b6b6": {
+  "notes": "A is a beat 'em up with territory and crop-planting layers. It is a fresh mash-up, though it stays close to Streets of Rage, Dynasty Warriors and tug-of-war formulas. The planting loop has a risk of feeling bolted on, as the pitch admits, but it ties in with the harvest theme. B puts the player in the role of a brood parasite, a premise almost no game uses. Stealth, observation, a lineage egg-color matching puzzle, a chick survival act and a migration act are all distinct. The acts could feel disjointed, but the thread of parasitic survival and the notebook frame connect them well, and every mechanic comes from cuckoo biology. Appeal: A has local versus brawler appeal with a niche theme. B is a niche but strong hook for nature and indie fans, with press-friendly novelty, though the repellent chick act may limit it. B edges ahead on broad curiosity. A's multiplayer beat 'em up has an easy-to-grasp pull, but it competes with many familiar options. I give B the edge overall.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "774ae3faa0c91c533989": {
+  "notes": "Pitch A is a drummer (gosu) accompanying a pansori singer in a five-hour performance, with rhythm following plus timed shouts. Nothing quite like it exists as a whole, and the theme is culturally specific. Its loop is coherent (follow tempo, shout, watch stamina), though the following-versus-failing tension is a real risk. Appeal is a niche. Pitch B is a dice-based boxing deckbuilder with a mystery thread. It is a fresh twist on known formulas (dice-building, Slay the Spire-like, Punch-Out), and the pieces reinforce each other: reading dice, collecting dice, and the father's carved dice as clues. It is clearer and has broader appeal, but it is less original. Originality: A. Coherence: B, since the loop is clearer and the story is tied to the mechanics, while A's loop is more uncertain. Appeal: B, since it has a more familiar hook, a pixel-art look, and a mystery.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "92fcb7936bf649d178ef": {
+  "notes": "Originality: B is a striking premise (courtroom as a 1v1 fighting game, based on the Nanavati case), but it echoes Ace Attorney and fighting-game structure with a skin swap. A blends court politics, boarding action, and a style meter that literally drowns the rowers, which is a fresher whole and pushes against the genre's usual reward. Coherence: A's Toll directly critiques the style meter, and the verdicts feed back into the next court, so every part reinforces the others. B is tidy and clear (questions as attacks, objections as blocks, judge's patience as hazard), but it's unclear how verbal content maps to frame-based play, which the pitch itself admits. Appeal: B has a simple hook and a PvP format, though a niche fighting/legal crowd limits it. A has a stylish, action-forward hook (Greek pottery art, Bayonetta/God of War-like combat) with a politics layer, giving it broader pull.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "2032a1017d66952a314d": {
+  "notes": "Pitch A fuses courtroom drama with fighting-game mechanics, a mapping with few precedents, though it is partly a conceit. Pitch B is a stylish action game (hack-and-slash with a style meter) combined with court judgment and a moral cost system. Its parts are individually familiar, such as Bayonetta-style combat, Papers Please-like moral tolls and Reigns-like judgments. A is more original as a whole. For coherence, A's mapping of questions to attacks, objections to blocks, jury to health and judge to hazard is tight and clear, though the risk of speed muddling testimony is real. B has many parts (court, boarding combat, ship tactics, style meter, rower toll, verdicts) that are thematically linked by the style-versus-human-cost tension, but it is sprawling and a bit bolted together. A wins coherence. For appeal, B's stylish action with a visual hook and a broad genre pull draws a larger audience. A's niche is narrower: legal fighting hybrids with a learning curve for both fighting and law fans, though the PvP angle helps. B wins appeal.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "4a39d2d0442ef7c997ad": {
+  "notes": "Pitch A is a text-only real-time 3v3 hero shooter built on per-hero Debts, sealed-envelope deals and double-crosses. Nothing quite like it exists, though the loop's playability is a question. Its parts mostly reinforce each other (betrayal story, parley, text-only drama), but real-time text shooting at 2-second beats is tenuous. Pitch B is a familiar triage/hospital management game (Quarantine, Plague Inc.-adjacent, Two Point Hospital, Frostpunk-style triage) in a Napoleonic setting. It is coherent and clearly playable, but generic and thinly specified. On appeal, A has a hook but a narrow audience (text-only shooter fans). B has a clear, accessible premise but is grim and a niche management audience. I'd give A the edge on originality. Coherence goes to B for its clear, simple loop, though A's design is more tightly integrated thematically; B's clarity wins on playability. Appeal is close, but A's multiplayer betrayal drama has more social pull, so A.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "8c16fe60e548939990af": {
+  "notes": "Pitch A fuses trivia, logic-grid deduction, and typesetting into a Victorian newspaper-editor premise, with an erratum mechanic that turns failure into new hints. That whole is unlike existing games, though it borrows from Return of the Obra Dinn and trivia-puzzle hybrids. Its parts reinforce each other: fact-checking suits the newspaper conceit, and the letterpress look and warm tone match. The trivia gating is a real risk, but the loop is clear. Pitch B is a fresh and charming animal-sim premise (bowerbird courtship, perspective-forced display, raiding rivals). Its loop is playable, but female judgment is vague and the build/collect/raid/dance pieces feel a bit separate. Broad appeal is plausible for B, with its cute comedy and nature theme, but A's niche of trivia and puzzle fans is solid and has a strong hook. B probably has the wider immediate pull, because it is intuitive and charming and needs no trivia knowledge. A wins on originality and coherence; appeal goes to B.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "30fd76e1ad4cb8053118": {
+  "notes": "Pitch A is a triage/hospital management sim with a fresh setting (Napoleonic field hospital) and moral-priority theme; it resembles Project Hospital, Plague Inc.-style triage games, and Papers Please-like dilemmas, so it's a fresh twist on a known formula. Pitch B is a text-only real-time 3v3 hero shooter with Debt rivalries and sealed-envelope parleys; nothing quite like it exists, though risky. Coherence: A's loop is clear and the mood fits, but it's thin and wagon retrieval feels bolted on. B's parts reinforce each other (debts, parleys, narrator, text pacing), though a text-only shooter at 2-second beats is a tension. B is more tightly integrated by design, while A is more clearly playable. I give B a slight edge for how the pieces interlock, though playability risk is real. Appeal: A has a clear niche with sim/strategy fans and a proven audience for management games, though grim. B is a hard sell: text-only shooter, needs six players simultaneously, but the social double-cross drama has pull for a niche. A is likely broader and more reliably understood.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "240e4652b94cf9eb6bc1": {
+  "notes": "Pitch A blends dice-building, deckbuilding-like collection, and boxing with a mystery; it's a fresh combination but each piece is familiar (Slice & Dice, Dicey Dungeons, Punch-Out aesthetics, Papers-style clue hunting). Pitch B is a rhythm game where you are the accompanist to a pansori singer, a role-reversed, culturally specific premise with the 'follow rather than lead' dynamic and audience call-and-response; nothing quite like it exists. Coherence: A's loop is clear and ties reveal mechanics to story (tells, claimed dice, travel), very reinforcing. B is tightly themed, but the loop is thinner and the stamina/push/hold-back and audience-leading mechanics are less defined, with the risk that it feels like a rhythm game failure state. Appeal: A has broad hooks (dice, collection, pixel art, mystery, emotional story) and fits a known audience of roguelike/deckbuilder fans. B is a narrow niche, though distinctive and critically interesting.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "8e7cbf7fd876ea86f076": {
+  "notes": "A is a bowerbird courtship sim with stealing, decorating and rhythm-like dancing. It is a very rare premise and an unusual whole-game concept, though it blends familiar building, collecting and stealth-raiding mechanics. B mixes trivia, logic grid deduction and typesetting in a detective frame. That is a fresh twist on known formulas (Return of the Obra Dinn, Golden Idol, trivia games), but the parts are each familiar. A is more original. On coherence, B's loop is very clear and every part reinforces the others: fact-checking maps to newsprint, erratum to consequence, and the setting justifies the trivia. A has some bolted-on elements (raiding, dancing, and arrangement-by-size are diverse) and a risk of arbitrary judgment, so B is more coherent. On appeal, A has charm and a broad, quirky hook with animal-sim and cozy-comedy appeal, while B's trivia gating narrows the audience, though puzzle fans and mystery fans would be drawn in. A likely has broader pull.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "6b8d2b072579896cfcf2": {
+  "notes": "Pitch A: playing as a rumor mutating through hosts is a very unusual premise; nothing quite like it, though mechanically it resembles node-map strategy. Loop is somewhat vague (how mutation choices produce play), but fits the setting and theme well. Appeal is niche-to-moderate; abstract. Pitch B: solitaire-as-duel with intrigue meta layer is a fresh twist on known forms (card games plus political sims), text-only. Coherence is strong in concept but text-only solitaire tableau seems to fight playability, and several systems (bribes, knocks, patrons) pile on; the author admits the readability risk. Appeal is narrow: text-only, no audio, solitaire. A wins originality for the player-as-rumor identity; A wins coherence because the loop and theme align tightly without the tableau readability problem; appeal A for a more intuitive, stylish hook.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "92fe929a36087781f2b1": {
+  "notes": "Originality: A fuses solitaire tournaments with intrigue, shared decks, and rigging by bribes and rumors, in a text-only format. That combination has no obvious precedent. B's rumor-as-protagonist is a fresh premise, but the loop (hopping nodes, mutating) resembles Plague Inc. and other spread-and-evolve games, and it is thinly specified. A wins. Coherence: A's pieces reinforce each other: the shared deck makes scheming matter, and the notes cost moves. Its text-only presentation is a risk, but the pitch names it. B's loop is sketchy, with vague win conditions and unclear mutation mechanics, though the theme fits. A wins. Appeal: B has a catchy hook, a pretty setting, and an easy-to-grasp premise, but its mechanics are vague. A is a niche of solitaire fans, text game fans, and intrigue fans, and it asks players to read tableaus with no visuals or audio. B probably has broader pull given its visuals and approachable concept, so B edges it.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "9ea266c7b5ecacbb7521": {
+  "notes": "Pitch A blends real-time 3D brawler with a freeze-frame planning pause, a social web of debts, and witness-based faction consequences. The pause-and-favors mechanic is a fresh hybrid, though it echoes Superhot, tactical-pause RPGs, and Mad World-style brawlers; the whole is still quite distinctive. It is very coherent: jazz rests drive the pause, ledger of favors ties into story, noir mood, and a clear loop. Appeal is a decent niche-to-broad draw (stylish action with tactics), though the pause could alienate some. Pitch B inverts stealth by returning stolen goods, a genuinely unusual premise with strong emotional hook, and the 1947 Vienna setting is rare. Originality is high, arguably higher than A since the core verb (restitution rather than theft) is rarely seen, though mechanically it is still stealth plus placement. Coherence is good thematically but the loop is thinner and its own risk notes the lack of tension; the placement/recognition mechanic is underspecified. Appeal is a narrower niche (quiet, somber stealth). A wins on coherence and appeal; B edges on originality.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "0f5ad652185e90ce22b0": {
+  "notes": "A is a mail-delivery deduction game on a moving steppe with stale letters and a morally weighty story; there is nothing quite like it, though the riding loop is risky. B is hidden-object plus clicker plus martial-arts flavor, a known formula with a fresh twist, and the pieces fit and are easy to play. On coherence, B's loop is clear and every piece reinforces the cozy mood, while A's loop is richer but the travel may be empty and the deduction depends on systems that are hard to build. B is slightly more coherent in terms of clear playability, but A's theme, mechanics and mood align strongly too. I lean toward A for coherence because the stale-letter mechanic ties directly to the story, though B is cleaner. On appeal, B has broad, immediate, casual pull; A is a solid niche for literary or slow-game fans.",
+  "originality": "A",
+  "coherence": "tie",
+  "appeal": "B"
+ },
+ "930049cd443a16dc70d9": {
+  "notes": "A is a hidden-object game fused with a clicker/idle economy and kung-fu strikes. The fusion is a fresh twist, but the pieces are familiar. B is a deduction-based mail delivery game on a nomadic steppe, with letters that change meaning as they go stale and a moral choice about a death notice. Nothing quite like it exists, so B is more original. On coherence, A is tight and playable, though strike-spam undermines the searching and the idle students are somewhat bolted on. B's clues, travel, gossip and stale letters reinforce the mood, but the loop of riding and inferring locations is less clearly specified and risks empty travel. A is clearer and every piece supports the cozy mood, so A is slightly more coherent. On appeal, A is accessible, mobile-friendly and cheerful, with broad pull in the casual market. B is a niche, literary, slow game. A has the broader audience.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "cd9239e2f36498fc2112": {
+  "notes": "Pitch A inverts the heist/stealth premise into a restitution fantasy, which is a fresh emotional angle, though mechanically it is close to stealth-immersive-sim play with placement as the twist. Pitch B blends real-time 3D brawler with a pause-and-queue tactics layer and a social favor web; it echoes Superhot, Mark of the Ninja-style pauses, and Mount & Blade/Yakuza brawling, but the combination is distinctive. A is more original as a whole in theme and reward structure; B's combination of mechanics is novel but built from known parts. Coherence: B's loop is detailed, with mood, music, pause-as-silence and the favor system reinforcing each other; the risk of pause breaking rhythm is acknowledged. A is coherent but the placement-consequence mechanic is vaguely defined (how recognition works, what vanishing means) and the stealth-without-reward risk is real. Appeal: B has broad action appeal with stylish noir jazz and clear fantasy; A is a solid niche for stealth and narrative fans with a heavy tone.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "a4e9de26916fce9e1b2e": {
+  "notes": "Pitch A combines an extraction shooter with dice-roll ammo and a tumbling cube dungeon whose top face picks the exit. That is a clever stack on familiar parts: extraction shooters, roguelite builds, and the Cube concept. Pitch B is a buzkashi game with horse trust, set in 2004 Afghanistan amid real local politics. Almost nothing in games resembles it, so B is more original. On coherence, A's parts reinforce each other tightly. The dice theme runs through reload, Tumble, extraction count and carving, and the broadcast-festival setting justifies the spectacle; it also names its luck risk and offers a test. B fits well tonally: horse care feeds scrum performance, and the patron politics raise the stakes. However, its loop is thinner and the political story is only sketched, so A is more coherent. On appeal, A targets the large extraction-shooter and roguelite audience with a flashy anime style. B is a niche, brutal sim, so A wins appeal.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "9308f5c7e4057e240e19": {
+  "notes": "A is a quiet historical bookkeeping mystery about decoding khipu cords in the Inca empire as smallpox spreads ahead of the Spanish. Almost nothing like it exists, though Papers Please and Return of the Obra Dinn are loose cousins. B mixes a squad shooter with tactical pause (Mass Effect, Transistor) and moral-cost lethality (Dishonored). Its resort setting and ledger cards are fresh, but the formula is familiar, so A is more original. On coherence, A's parts all serve one idea: the anomalies in the records reveal the tragedy, and the patient, frightening mood suits that slow revelation. B is also tightly integrated, with ledger cards, permanent hardening, sharper replacement guards and the bright daylight all serving its moral theme. Its pause could fight the shooter's momentum, though the pitch names that risk itself. A edges it. On appeal, B's action shooter with squad tactics and a revenge story reaches a much broader audience than A's niche, arithmetic-heavy puzzle game.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "42f058c5bbf53d26e955": {
+  "notes": "Pitch A is a tight, grounded marble-flicking game. The Old Dhaka 1987 setting is fresh, but marble and flick-physics games already exist. Every element serves the loop: uneven bricks, drains and rickshaws are physical obstacles, and the father's marble gives the child-scale stakes. Pitch B fuses live-scrolling prose with a click-to-shoot shooter, which is far more novel as a whole. However, it stacks typed decrees, verb-tap movement, secret-word hunting and between-session favour management on top of the core. Some of these feel bolted on, and the reading-versus-shooting tension threatens the loop itself. On appeal, A's simple flick mechanic and nostalgic coming-of-age story suit a broad mobile and indie audience. B's demanding reading-speed shooter is a smaller niche, despite its swashbuckling tone.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "857045c28e39bf093952": {
+  "notes": "A is a genuinely unusual hybrid: live prose as a shooting gallery, with zoomable phrases, one-word decrees and verb-based movement, all wrapped in a swashbuckling court. Little else resembles it. B is a marble-flicking physics game. That formula is familiar, and the 1987 Old Dhaka setting and personal marble histories are a fresh twist rather than a new form. On coherence, B is tight: flick physics, alley hazards, betting treasured marbles and a child's quest to win back his father's marble all reinforce each other. A's text-only presentation fits its reading-as-aiming core, but it stacks shooting, typed decrees, margin-verb parkour, secret-word hunting and seating politics. Some of these feel bolted on, and the pitch itself flags that reading and shooting speeds may fight each other. On appeal, A's fast reading under pressure is demanding and niche. B's drag-flick mobile play is instantly graspable and nostalgic, though its setting is specific. Both are niche, but B has the slightly broader reach.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "b467cbe129e2a3ff8399": {
+  "notes": "Pitch A is a metroidvania set inside a decaying whale carcass, with playable creatures passed down through ecological succession. Almost nothing like it exists: setting, protagonist structure and a map that changes over time are all unusual together. Pitch B fuses a beat-'em-up with investigation and a typesetting puzzle under a letterpress look. That is fresh, but it builds on the known brawler formula, so A wins originality. On coherence, A is tightly unified. Succession drives the map changes, the creature swaps, the inheritance mechanic and the mood, though the rival scavengers are a bit vague. B ties every system to printing with real cleverness, but it stacks five systems, and its own stated risk (type-setting breaking the brawl rhythm) shows parts that could pull against each other. A edges it. On appeal, B's co-op brawling, striking art style and clear revenge-and-justice story reach a broader audience. A's slow, wordless deep-sea mood is lovely but niche.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "91b0c095353c1cebb720": {
+  "notes": "Pitch A puts a sport almost no game has touched, buzkashi, into a specific and politically charged setting. The horse-trust mechanic is grounded, and the stakes come from the rivalry between patrons, so it feels like nothing that exists. Pitch B is an inventive twist on extraction shooters: a tumbling cube dungeon with dice-themed reloads. It is still recognisably a squad PvPvE extraction game with roguelite upgrades. A is the more original.\n\nOn coherence, both are tight. In A, horse care feeds the will of the horse in the scrum, and the commander-versus-governor season gives every match its weight. Brutal mood, setting and loop all point the same way. B carries its dice theme through every system, but it stacks several random layers: the ammo die, the exit face and the gate count. That pulls against skill-based shooting, a risk the pitch itself admits. A edges it.\n\nOn appeal, B's bright, fast, multiplayer extraction-shooter format reaches a much broader audience. A's harsh, unfamiliar subject points to a smaller niche.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "47b547bfb0af402d21bf": {
+  "notes": "Pitch A blends real-time-with-pause squad tactics and third-person shooting with a revenge story. Its moral ledger, where pausing reveals each victim's identity and killing permanently hardens a hero, is a fresh twist, but the base formula is familiar. Pitch B, auditing an Inca empire through khipu cords while smallpox quietly drains the numbers, has almost no precedent beyond loose kinship with deduction games like Obra Dinn or Papers, Please. B wins originality clearly. On coherence, both are tightly themed. A ties nearly every system to its moral question: the bleached pause shows ledger cards, sparing costs time, kills make tougher replacements, and harsh daylight means nothing is hidden. Its acknowledged tension between pausing and shooter momentum is a real but testable risk. B's mechanic is its story, which is elegant, but the loop past decoding is thin and the 'travel to ask why' step is vague. A edges it. On appeal, A's shooter-tactics hybrid with a strong revenge hook reaches far more players than B's contemplative, arithmetic-heavy niche.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "a9131e1f006fa395358e": {
+  "notes": "Pitch A combines a co-op brawler with typesetting deduction, room restoration, and broadsheets that change who fights for or against you. The whole thing is wrapped in a letterpress art style, an unusual hybrid. Every system is tied to the printing theme: the tools are weapons, clues arrive as loose type, and printing is how you win. This gives it a clear, well-integrated loop, though switching between fighting and puzzling could break the rhythm, as the pitch admits. Pitch B is a wordless, generational metroidvania set on a whale carcass, where the map itself decays over the eras. That is a premise with almost no precedent, and its ecological succession theme is elegant. Its loop is thinner, though. The rival scavengers and resource marking are underdefined, so it feels more like a strong concept than a fully specified game. On appeal, A's co-op brawling and accessible deduction should draw a broader audience than B's slow, alien art-game mood, which will mainly reach a dedicated indie niche.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "5ac16bcb9ed57942b04b": {
+  "notes": "A builds a whole game around aural piano tuning: listening for beats, counting interval rates against a metronome, muting strings with felt wedges. Its mostly dark, sound-sketched presentation and slow-burn mystery follow directly from the listening mechanic. Very little like it exists, and every layer serves the core act of listening. Its audience is narrow, though, and it depends on players being able to hear beats, which the pitch itself flags as the biggest risk. B is a plate-spinning multitask manager with rhythm-timed taps, wrapped in absurd sci-fi comedy. The setting is fresh, but the structure resembles Diner Dash-style juggling games. Its parts mostly cohere: the club setting justifies the beat-synced shots and the wandering kids. However, the precise rhythm timing may clash with frantic five-court triage, and some gags feel like texture rather than systems. B's loud, funny, accessible premise has much broader pull.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "29218a34f1e5782360a4": {
+  "notes": "Pitch A is a loud comedic multitasking game, plate-spinning across five basketball courts with rhythm-timed taps, set on a space nightclub. The mashup is fun, but its parts (Overcooked-style juggling, rhythm taps, sports) are each familiar, and the rhythm layer sits a little awkwardly on top of the court management. Pitch B builds the whole game around a real, rarely-gamified skill: hearing beat frequencies and tuning pianos by ear. Its audio-first, mostly dark presentation and its 1930s Buenos Aires client rounds, with a slow-burn mystery revealed through sound, all reinforce one another. This makes B both more original and more coherent. However, B's demand for careful listening, which the pitch itself flags as its biggest risk, limits it to a niche. A's broad slapstick humor and readable chaos have much wider immediate pull.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "4aca2570a76064763751": {
+  "notes": "Pitch A is a political mystery. Its class-standing meters, daily assembly votes that shift suspects' motives, and an origin choice that sets which conversation approaches you have all lock together. The sunlit pastoral setting also stands out against noir conventions. Still, it sits in the company of Pentiment, Disco Elysium and faction-reputation RPGs. Pitch B is far less familiar: three days in one stalled lift with the tenant you came to evict, in 1996 Ponte City. Its fit of theme, space and conflict is striking, but the loop is thinly specified. Survival meters, dialogue and escape attempts are listed without much detail on how they interact, and one room may not sustain the game, as the pitch itself admits. A's loop is more fully and visibly interlocking. On appeal, A's detective and political-intrigue framing reaches a wider audience. B's tight, claustrophobic two-hander is a compelling but narrower niche.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "6ee04e7635983e7dad19": {
+  "notes": "Pitch A rests on a setting and contest that almost no game has touched: a 1978 Kingston sound clash. Exclusive dubplates, insult records and reading a crowd split along election lines make the whole concept feel new, not just one gimmick. Pitch B mixes known ideas in a fun way: Baba Is You-style property editing, rhythm-locked platforming and a fae time-dilation story. It is fresh, but its parts have clear precedents. For coherence, A is tight. Commissioning records, saving unplayed tunes as weapons, the political crowd and the selector brother all feed one decision: which record, when. B layers platforming, beat-timed editing, a suspicion meter, a dance-or-be-noticed rule and an outside clock. The rave theme ties these together, and the fae-glamour-as-code conceit fits well. Still, the systems may pull against each other, such as planning edits while never standing still, as the pitch's own sluggishness risk admits. For appeal, B's neon look, humor, readable puzzle-platforming and relatable sysadmin hook reach a wider audience. A's card-like selection game in a specific musical and political culture is a strong niche.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "43493b08f713268a1a72": {
+  "notes": "Pitch A blends a rhythm platformer, Baba Is You-style property editing and stealth suspicion. Its fae-rave-as-code conceit is clever, but each piece has a clear precedent. Pitch B's 1978 Kingston sound-system clash, with commissioned insult dubplates and a politically split crowd, is nearly untouched ground in games, so it is more original as a whole even though it plays like a card battler. For coherence, A wins. Glamours read like badly commented code, edits commit on the bass drop, standing still draws the court's attention, and the manager's texts land the fae time-slip. Every part reinforces the theme, though stacking platforming, puzzles and stealth is a lot to balance. B hangs together, but its loop is thin, and the election-year politics and the brother-selector are not tied to any mechanic. For appeal, A's neon rave look, platforming-puzzle hook and humor reach a broad audience. B's subject is rich but niche.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "fc3fcce5b16571900676": {
+  "notes": "Pitch A is a two-hander survival drama: one elevator car in 1996 Ponte City, with an eviction agent trapped alongside the tenant they came to evict. The specific setting, the tiny inventory and the built-in social tension feel unlike any existing game, though single-room narrative games do exist. Every element (claustrophobic box, rationing, confession, bodily decline, the building heard through the shaft) feeds the same intimate loop. Its appeal is a narrow but real arthouse niche, and the three-day pacing risk is acknowledged. Pitch B is a pastoral political detective game. Its class-reputation meters, approach hands, daily assembly votes and a final accusation that rewrites land law are well integrated with its enclosure theme. The bright-daylight framing is a nice inversion. Even so, it sits closer to known references like Pentiment, Disco Elysium and faction-standing RPGs. Its systems are cohesive but more numerous, and they carry the spreadsheet risk it names itself. B's mystery, branching politics and origin choice give it broader pull than A's austere elevator drama.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "8fb7e1e35605e6cc77a4": {
+  "notes": "Pitch A is a barbershop conversation game set in 1995 Belfast during the ceasefire. Pairing a tactile haircut with tense, remembered conversations in politically charged neutral ground is unusual. Conversation-and-craft games exist (Coffee Talk, VA-11 Hall-A), but this setting and the message-passing mystery are distinctive. Every part points the same way: the haircut, the mirror, regulars who remember, the radio news and the 'warm and wary' mood all serve the theme of listening carefully in a divided city. The one tension, haircut versus talk, is named honestly as the risk. Its appeal is a narrative-indie niche; the setting is compelling but sensitive, and the scope is intimate.\n\nPitch B is a competitive pandemic-and-sacrifice strategy game with cute spirit clans. Pandemic-style board and digital games are well known, so the novelty is in the self-destruction economy and the cute-sinister tone. Its parts mostly cohere: destroying to contain and to brew ties neatly to the legitimacy score. However, it stacks many systems (spread, terraforming, reagents, espionage, diplomacy), and the loop is busier and less unified. It is also unclear whether it is a board game or a video game; the paper prototype suggests the core is tabletop-like. Its appeal is broader thanks to the strategy audience, the cute art and the multiplayer rivalry hook.\n\nOn originality, A is more distinct as a whole, while B is a fresh twist on a known formula. A is more coherent. B has wider appeal.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "a9da2a0aff45d6d67477": {
+  "notes": "Pitch A is a Pandemic-style containment race in which every cure and quarantine costs permanent destruction of your own realm. The spirit-clan setting and the cute-but-sinister tone sell it well, but the underlying formula of a strategy race against an outbreak is familiar. Pitch B joins a haircut minigame, memory-based dialogue and a quiet whodunit in a very specific, rarely touched setting: a Belfast barber shop during the 1995 ceasefire. Nothing quite like it exists, though it does recall Coffee Talk and Papers, Please. B is the tighter whole. Customers talking to the back of your head, the mirror as surveillance, regulars testing your memory and the shop as neutral ground all reinforce one tense, intimate loop. A is coherent too, with destruction serving both containment and brewing and the Jade Court scoring what survives, but sabotage, trade and multiplayer racing stack several systems that feel slightly more bolted on. On appeal, A's cute ink-wash art and accessible strategy hook draw a broader crowd. B is a strong narrative-indie niche, and its subject is heavier and more regional.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "9e292dda3bb00cb1ba18": {
+  "notes": "Pitch A turns the demolition of mill chimneys into a quiet, physics-based craft game. It has a clear, poignant context: grandfather's chimneys, mills closing, crowds watching. There is little like it. The loop is tight and everything serves the wistful mood. Its appeal is niche: contemplative players, fans of the period and fans of physics sandboxes. Pitch B mashes together street racing, martial arts, escape rooms and co-op. Using kata as puzzle verbs is a fresh combination, though escape rooms and co-op puzzles are familiar. The parts mostly connect: garages, timed escapes, reputation, music that responds to strikes. Still, the martial-arts-as-tools premise strains, and the racing is barely present. It does have broad co-op, party-game pull with a friendly tone. On originality, A's unusual subject and quiet craft feel less like anything that exists, while B is a clever mash-up of known pieces. A is more coherent. B has the broader appeal.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "4630cf9ab01ccd4d1e6c": {
+  "notes": "Pitch A blends street racing, martial arts and co-op escape-room puzzles. The mix is lively, but the martial-arts verbs on puzzle objects and the racing framing feel stitched together; the racing is mostly flavour. Its co-op escape loop and crew progression should draw a fairly broad audience. Pitch B, a steeplejack felling mill chimneys in 1970s Lancashire, has almost no precedent. Its setting, the grandfather's legacy, the wistful mood and the plan-cut-fall loop all serve one idea. The core loop is clear but thin, and the subject is quiet and niche.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "33df198fa76228da3bb6": {
+  "notes": "Pitch A, Barrelman, gives an unusual role to the player: a rodeo clown whose job is to draw the bull's charge so the fallen cowboy can get clear. Pairing that with bulls that have names and memories, and a specific 1991 small-town circuit, makes it feel unlike anything on the market. Pitch B, Whiteout Accord, puts diplomacy, civilian escorts and a cooperative railgun ending onto a battle royale. Those are real twists, but the base formula is very familiar. For coherence, A's tight protective dodge loop, aging-veteran story, and 'funny on the surface, frightening up close' tone all reinforce each other. B holds together reasonably well, but it is a complex stack of systems, and its own stated risk is that players will ignore the diplomacy and treat it as a standard shooter. That suggests the parts could fight each other. For appeal, B taps the large battle royale audience with a social-betrayal hook, while A is a niche, character-driven action game.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "007953029c1a130d486d": {
+  "notes": "A is a lively mashup of jazz, noir and afterlife themes over momentum space-flight with rhythm collection. The pieces largely harmonize through musical piloting and bandmates acting as upgrades. Still, the noir tailing missions and the space-bus framing feel stacked rather than inevitable, and many of the parts are familiar (Grim Fandango-esque afterlife, rhythm-boost flight). B's core mechanic is genuinely novel: live lipogram writing, where avoiding lip-moving letters is the ventriloquist's real craft. It is tightly bound to theme, since the dummy says what the grieving widow won't, tying mechanic, story and bittersweet mood together. B's loop is sparser, but every element serves the central idea. On appeal, A offers broader, more immediate pull with flight, music and a comedic tone, while B is a clever but demanding word-puzzle niche that may feel too hard live.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "a3431c089758ed5c345a": {
+  "notes": "A turns a real ventriloquism constraint (no lip-moving letters) into a lipogram writing mechanic. Nothing quite like it exists. The constraint, the widow-and-dummy story and the funny-sad Catskills mood all reinforce each other. Its audience is a niche of wordplay and narrative players, though, and live constrained writing is a real barrier. B is a lively mashup of afterlife, jazz, noir and space flight. The individual mechanics are familiar (momentum flight, collect-a-thon, tailing missions, ability upgrades), so it is less original. The rhythm-boosted flight ties music to movement well, but the noir tailing and the afterlife-nightclub-in-space layers feel partly bolted on. Its arcade flight and music hooks give it broader appeal.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "47477d0c3055aa72ad0c": {
+  "notes": "Pitch A is a battle royale reworked around diplomacy, civilian convoys and a cooperative railgun ending. The pieces are inventive, but the shrinking circle, squad drops and scavenging are all familiar, so it reads as a fresh twist on a known formula. Its parts mostly support each other: cold drains stamina, flares are used both to track squads and to parley, and civilians give the circle emotional weight. However, the alien invasion, rival nations and a 60-squad scale with negotiation stack many systems, and the pitch admits diplomacy may simply be ignored. Its genre has broad, proven pull, and the social twist could draw streamers. Pitch B, a rodeo clown who reads bulls and draws their charge, has almost no precedent as a game. It is tightly unified: reading tells, protecting the fallen rider, bulls with memory and an aging protagonist all serve the same tension between humor and danger. Its audience is a smaller, curious niche.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "80e2884e1e0b54136b52": {
+  "notes": "A tightly binds Klondike-style rules to its theme. Consignment is a purge, face-down 'mourners' mark grief, and a shrinking deck makes a perfect reign an empty hall. It is very coherent, though the underlying formula is still solitaire with typed commands. Text-only, bleak and one-life, it suits a narrow literary or IF niche. B builds a whole game around brood parasitism: timed laying, egg-color matching, hawk mimicry, then playing the chick that evicts the host eggs, then a solo migration. Nothing quite like it exists. Its acts follow the cuckoo's life cycle, and the ringer's notebook adds a human frame. Still, the three acts are fairly different modes, and the migration act is thinly defined, so it is a bit less unified than A. A lush naturalistic setting and a striking, shareable premise give B broader pull despite the unsettling chick act.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "96f1e942a75f5e1e508c": {
+  "notes": "A (cuckoo) is a brood-parasite life sim with no clear precedent. Its stealth laying, egg-matching and hawk-mimicry mechanics come straight from real cuckoo biology. The ringer's notebook adds a quiet outside perspective. It spans three acts (laying, chick, migration), and the migration act is thinly defined, so it feels somewhat bolted on. B (Imperial Patience) maps solitaire rules tightly onto a purge bureaucracy. Consigned cards vanish for the run, buried subordinates turn into unreadable mourners, and the stock refills with the children of the people you consigned. Every rule reinforces the dread, which makes B the more coherent pitch. B's form, a story-wrapped card game, has more relatives than a cuckoo life cycle does, so A is the more original pitch. On appeal, A's nature setting and striking hook should draw more players than B. B combines text-only input, typed commands and relentless bleakness, which narrows it to a small niche, even though A's chick act carries its own risk of repelling players.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "1d2d9101d1cc75e357c0": {
+  "notes": "Pitch A blends idle auto-sim, Sunday-league football management and trading with a holiday road-trip frame. Its standout idea is using the song playlist as your tactics, and every system ties back to the bus summer. Each part is familiar on its own, though, and the result reads as a clever mashup more than a new kind of game. Pitch B puts you inside a mascot suit with a tiny mesh view, silence and a handler guiding you by touch. That turns a mundane job into comedy-horror, and the restricted perception is a fresher core hook than A's combination, even though eerie theme-park horror is an established vibe. On coherence, A's loop is spelled out end to end: route, scrapbook, trade, playlist, upgrades. B's mood and mechanics reinforce each other tightly, but the moment-to-moment goals and the after-hours walk are underdefined. On appeal, B's unsettling, streamable premise suits the large indie-horror audience. A's cozy idle football trader sits in a pleasant but narrower overlap.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "fc8c64e00995a4213620": {
+  "notes": "Pitch A blends Total War-style sealed-order tactics, seasonal farming and a mythic monster hunt. The fields-as-bait-and-supply idea is a genuinely fresh twist, but the parts are familiar. It is ambitious and mostly interlocking: planting shapes bait, movement, ambush cover and supply, and harvest versus burn feeds into morale. Some layers, such as rival generals, the prophecy acts and the cinematic battle phase, risk feeling added on, and the pitch itself admits planting turns may sag. Its appeal reaches strategy and monster-hunt fans, a solid and fairly broad audience. Pitch B casts the player as a pansori gosu, the drummer who sustains a singer through a five-hour performance. There is almost nothing like this, as it reframes the rhythm game around partnership and endurance rather than chart-following. It is tightly coherent: drum, shouts, stamina management, audience call-and-response, the dying teacher and the sparse stage all serve one theme of devotion. Its appeal is narrow, a contemplative rhythm game about an obscure Korean art form, though it could find an art-game audience.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "9b3466fc0e83344c288b": {
+  "notes": "Pitch A puts you inside a mascot suit with a mesh-mouth view, no outside sound, a handler's taps for guidance and a stay-in-character rule. Every constraint feeds the comedy-shot-as-horror tone, and the after-hours walk delivers the creepy payoff. The core loop is narrow but very clear. The risk is that the restricted view only irritates, and the pitch admits this. Pitch B combines idle auto-sim football, barter trading, postcard boosts and a playlist that sets tactics. The playlist-as-tactics idea is clever, and the breezy summer-holiday tone ties the systems together. Still, it stacks many systems, and the trading feels at odds with the idle 'close the game' framing: it is unclear when the player actually trades. It reads as a fresh blend of known formulas rather than something with no precedent. On appeal, A has a strong viral, streamer-friendly hook and taps a large indie-horror audience. B targets a pleasant cozy-idle sports niche with less immediate pull.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "692ba1102b7b0e866b04": {
+  "notes": "Pitch A turns the gosu, the pansori drummer, into the player role. Its core is a rhythm game about supporting a performer rather than matching a fixed chart, and it adds stamina management and audience-leading. I can't think of a close precedent. Setting, mechanics, mood and risk test all serve one feeling, endurance and partnership, so it is very tight. Its audience, though, is niche: a culturally specific, five-hour, austere rhythm experience. Pitch B is a fresh twist on hex strategy and monster hunting. Fields double as supply and bait, and sealed simultaneous orders add tension. Its parts connect well: planting, scent-tracking, burning versus harvesting, and morale. But the cinematic battle phase and the many systems make it a bit busier, and the risk it names (planting turns killing tension between hunts) admits possible friction. B's mythic giant beast, strategy depth and striking ink-wash look give it wider pull.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "df5401f4bcebebffbe28": {
+  "notes": "Pitch A maps courtroom cross-examination directly onto fighting-game grammar. Objections work as blocks, the jury meter is health, the judge's patience is a stage hazard and prepped testimony becomes counters. That translation is unusual, and the 1959 Bombay case gives it a distinctive setting. Pitch B blends familiar ingredients in a fresh mix: Undertale-style sparing and recruiting, a Hades-like Hell climb and Persona-style negotiation. Its line-plus-move Nerve system is clever, but the whole feels closer to existing games. On coherence, A is tighter because every courtroom element has a combat role and the loop is crystal clear. B is also coherent: the vacation tone, non-punishing falls and recruit-your-rivals goal all fit together. Still, its dual meter and conversational tells carry more risk of feeling layered rather than unified. On appeal, B has the broader pull: a 3D brawler with humor, a vivid Hell resort, recruitable allies and forgiving progression. A is a PvP-focused courtroom fighter set around a historical Indian trial, which is a solid but narrower niche.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "377e15184043932cd988": {
+  "notes": "A blends real-time brawling with dialogue-as-combat, Undertale-style sparing and recruitment, and a forgiving fall-and-reroute climb. It's a fresh mix, but each ingredient is recognisable, and the Hell-tower setting echoes Hades. B maps courtroom cross-examination directly onto fighting-game grammar: questions with speed and strength, objections as blocks, exhibits as supers, the judge's patience as a stage hazard. Set in 1959 Bombay and played PvP, it has few real precedents, so B wins originality. On coherence, A's parts reinforce each other well. Talking ties into fighting through tells and line-move pairings, recruitment feeds the climb, lava failure reroutes rather than punishes, and the holiday-resort tone suits a carefree tourist. B's metaphor is elegant, but the loop is fuzzier: it's unclear who voices the witness, how answers are generated, or how witness prep plays. Its own stated risk, that testimony becomes noise, cuts at its core fantasy. A has the edge. On appeal, A offers colourful action, humour and a broad brawler hook. B's competitive historical courtroom fighter is a smart but narrower niche, so A wins.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "a7f279e0febe125b5620": {
+  "notes": "Pitch A puts a familiar horde brawler under a poker-dice combo system. Re-rolling enemy faces, a five-slot hand bar, gamble-or-cash-in tension and relics that lock die faces all build on one another. The casino-isles setting, the croupier hero and dice-rolled bosses carry the theme into story, art and sound, and the pitch names a sensible readability risk with a concrete test. Originality is a fresh twist (around 3-4), since dice and poker builders exist, but this combination is distinctive. Coherence is high (around 5) and appeal is broad (around 4). Pitch B is a Napoleonic triage and management sim. The historical angle is interesting, but it sits close to existing hospital and moral-management games like Theme Hospital, This War of Mine and Papers, Please, so originality is around 2-3. The loop is plausible and the tone matches, but it is underdeveloped: no progression, no consequences system, and only a vague risk. Coherence is around 3. Its grim subject points to a narrower niche, so appeal is around 2-3.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "dd3c4205ff9197d82b82": {
+  "notes": "A casts the player as a mutating rumor in 1780s Paris. That is very unusual: an incorporeal protagonist, with exaggeration balanced against staleness and absurdity. B combines tactics on a song-length clock with band-member classes. It is a fresh twist, but it builds on known tactics games and on rhythm and timer ideas. A wins originality. On coherence, B is tightly integrated: the song is the clock, the guitar solo signals pressure, the band roles map onto tactical functions, late finishes lead to shorter songs, and Pip's texts tie the story to the route. A is thematically unified, with a sound core tension, but its win condition and the moment-to-moment play are vaguer, and the pitch itself flags the abstraction risk. B wins coherence. On appeal, B's metal-band tactics with comedic stakes has broader, more immediate pull than a historical rumor-strategy game, which is niche. B wins appeal.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "62dfc570bdaf9c0c4e6c": {
+  "notes": "Pitch A is a Napoleonic field-hospital triage manager. It sits very close to existing titles such as War Hospital and other hospital or triage sims. The one twist, need versus rank, is thin, and the pitch is sketchy, giving only a loose list of systems with no progression or failure stakes. Pitch B fuses a horde brawler with poker-hand chaining on living dice. The re-rolling faces, the hold-or-cash-in gamble and the Loaded Die relics that change how you read crowds make a fresh whole, even though it echoes the dice and poker trend Balatro popularised. In B, setting, art, audio and boss design all reinforce the dice and casino loop, and its risk analysis and test are sharp. B's bright, readable, arcade hook also reaches a far broader audience than A's grim, niche management premise.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "0529673783674f853072": {
+  "notes": "Pitch A turns the boxing clinch into a covert handoff. The suspicion system makes throwing fights a strategic choice, a mix of genres with no clear precedent. Pitch B's bowerbird courtship is fresh too, but it sits closer to existing cozy decorate-and-collect and nature-sim games. Its forced-perspective arrangement is a lovely detail rather than a whole new structure. On coherence, B is tight because real bowerbird behaviour maps cleanly onto build, collect, raid and dance. A is clever, but it stacks timing boxing, clinch minigames, corner split-screens and suspicion management, and admits these may feel disconnected. On appeal, B's cozy, funny, animal-centred loop reaches a broad casual and wholesome-game audience. A's harsh pixel boxing-espionage hybrid suits a smaller niche.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "384f2ddf9036242b114c": {
+  "notes": "Pitch A mixes tactics RPG, rhythm and timer games, and its song-length clock is a clever twist. Still, it sits inside a well-known genre (Crypt of the NecroDancer, Brütal Legend, timed tactics games). Pitch B, playing as a mutating rumor in 1780s Paris, has almost no precedent (loosely Plague Inc.-like, but social and narrative). B wins originality.\n\nFor coherence, A is very tight. The music is the clock, each band member's abilities fit their role, and finishing late shortens the next song. The cartoon stakes match the pressured-but-light tone, and the loop is spelled out in detail. B is coherent in concept, with the mutate-to-stay-interesting tension between going stale and becoming absurd. But its loop is thinly specified: how being overheard works and what winning looks like are vague. A wins coherence.\n\nFor appeal, A has a broad hook (metal, tactics, humor, music) and a clear audience. B is a smart niche for history and narrative-strategy fans. A wins appeal.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "d2eda5675604258d1695": {
+  "notes": "Pitch A, Bower, grounds every mechanic in real bowerbird behaviour. Building, curating blue objects, forced-perspective layouts, raiding rivals and paced dancing form one clear loop toward a single goal. The green-versus-blue male status detail and the backyard peg bag tie story to systems. Its parts (builder, scavenging, rhythm courtship) are familiar genres in a fresh animal skin. It has an Untitled Goose Game-style comedic hook that could draw a wide casual and cozy audience. Pitch B, Clinch Protocol, is a stranger whole. The clinch as a covert handoff, the corner break as recovery versus decoding, and deliberately throwing fights to manage suspicion have no clear precedent. The suspicion and venue-access tension ties the parts together well. Still, it stacks many minigames, as its own stated risk admits. Harsh timing combat plus layered spycraft also narrows its audience to a retro-action and thriller niche despite the punchy hook.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "6bb8490ffa7755c5cccf": {
+  "notes": "Pitch A inverts the stealth-heist formula: you break in to return looted objects in 1947 Vienna. Its setting, the housekeeper's knowledge of each home and the placement mechanic all serve one emotional idea, which makes it both more original and tightly coherent. Its sombre, tense tone and lack of a conventional reward narrow its audience. Pitch B is a lively mix of creature recruitment by negotiation (Shin Megami Tensei style), weather-timing puzzles and roguelite time pressure. It's a fresh twist rather than something wholly new. Its parts mostly reinforce each other, but the rushed clock pulls against careful parley, a tension the pitch admits as its biggest risk. Creature-collecting has broad, proven pull, so B is the more appealing pitch for a wide audience.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "e10d7d1f9efd7ebe3276": {
+  "notes": "Pitch A is a mail-delivery game built on deduction about where nomadic recipients are, set on a post-collectivization steppe. It feels genuinely unusual: letters going stale changes their meaning, and the death-letter dilemma gives it weight. It does share some DNA with Lorelei-style detective games and Death Stranding delivery. Pitch B mashes up a rhythm game, trivia and automation (bots built from your own answer history, mistakes included). That is novel as a combination, but its parts are familiar (Trivia Murder Party, rhythm runners, idle automation). A goes further on originality. On coherence, A is tight: setting, mechanics, mood and the deduction loop all reinforce each other. B has more friction. Trivia on the beat at 180 BPM sits awkwardly with reading questions, and automation can undercut the very skill the game tests, which the pitch admits. The pop-chart theme fits nicely, but the loop is less clearly sound. Appeal favors B: an upbeat trivia-rhythm game with broad, immediate pull, set against A's contemplative niche.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "33303136b7a47f474677": {
+  "notes": "Originality: A fuses brawler, interrogation, type-setting puzzle, and co-op with a letterpress look; it's a novel blend, though built on familiar beat-em-up and detective parts. B's whale-fall succession metroidvania with a changing map and inherited routes is closer to nothing existing, even if metroidvania is a known frame. Coherence: A's loop is clear and the theme (print, truth, community) reinforces mechanics and look, but type-setting vs brawling is a flagged tension and co-op drop-in feels bolted on. B's creatures, changing carcass, and succession theme align well, though the 'mark resources' and rival scavengers are thin and loop specifics are vaguer. A is more fully specified as a playable loop; B's theme-mechanic unity is tighter. I lean B slightly on coherence since every part reinforces succession, but A's loop is more clearly playable. Call it tie-ish; choose A for clear playable loop? A has acknowledged friction; B has strong unity. Choose B. Appeal: A has a broad hook (brawler, co-op, strong style, underdog story). B is a niche (atmospheric metroidvania) though attractive to that audience. A wins.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "674fe18df1c205832d16": {
+  "notes": "Pitch A blends Pokemon-style creature recruiting with SMT-style negotiation, then adds weather windows and tide deadlines. That makes it a fresh twist on a known formula rather than something wholly new. Its parts lock together tightly: time-lapse weather drives both urgency and parley conditions, envoys gate traversal and lower future prices, and rivalries shape routing. The loop is very clear. Creature collecting with a cozy-but-urgent wrapper should draw a broad audience. Pitch B inverts the stealth heist into restitution, set in postwar Vienna. That concept is genuinely unusual, and the reversal carries real moral weight. Its theme, setting and mechanics reinforce each other well: the housekeeper's memory of the homes, precise placement, and new occupants who are also victims. However, the loop is thinner, and the pitch itself flags uncertainty about whether the core tension holds up. Its sorrowful historical subject points to a smaller, prestige-indie niche.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "f45ca2e7d254d2a9bee4": {
+  "notes": "Pitch A combines rhythm, trivia and automation, and it has a genuinely novel twist: the bots inherit your own mistakes. Nothing quite like it exists as a whole. Pitch B is fresh, with moving addresses and letters whose meaning changes when they arrive late. It still sits nearer to existing contemplative delivery and deduction games. On coherence, B is tighter: the setting, the deduction loop, the moral weight of the letters and the solitary mood all reinforce one another. A's automation pulls against its own engagement, a risk the pitch itself flags, so the player could end up watching rather than playing. On appeal, A's pop, trivia and rhythm hook has broad, immediate pull. B is a thoughtful niche title.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "2d5a639c772d5a65c38d": {
+  "notes": "A: A text-as-battlefield rail shooter where you shoot words inside sentences, zoom phrases into detail, and use verb-based traversal. It is a strange hybrid with little direct precedent, though it echoes typing games and text-based shooters. The pieces mostly fit (words as targets, the Empress's balcony, parchment visuals, a drumbeat tied to scroll speed), but the reading-versus-shooting load is unclear and the pirate movement feels a bit bolted on. Its appeal is niche, since it demands heavy reading under pressure. B: Marble-flicking in 1987 Old Dhaka is a fresh setting and personal story, but the mechanics are a familiar physics-flick formula (marble games, pool, carrom) with environmental hazards. It is highly coherent: the setting, child stakes, marble history, betting and alley hazards all reinforce one another, and the loop is instantly clear. Its appeal is broader thanks to the simple touch controls and emotional hook, though the depth is a risk. Originality goes to A, coherence to B, and appeal to B for its accessibility.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "3010b190274b54eaf2ae": {
+  "notes": "Originality: B is a text-as-battlefield shooter with word-scoping, decrees and verb-based traversal, which has few close precedents. A is a marble-flicking game; marble games and flick-physics mobile games exist, though the Old Dhaka setting and marble-history betting add flavor. B wins. Coherence: A is tightly unified (flick physics, alley hazards, a child's stakes, 1987 Dhaka), with a clear and playable loop. B has many systems (reading, scoping, shooting, decrees, verb-movement, meta upgrades) that may overload the core, and the risk it names is real, though the typographic visuals and cavalier mood do fit. A is cleaner and more certain to work. Appeal: A has an immediate, intuitive hook and an emotional story, and the mobile flick format is broadly accessible. B is a novel concept but demands heavy reading under pressure, which narrows the audience to a niche. A has broader pull.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "807f0ed9d0cd373e92f4": {
+  "notes": "Pitch A is a very unusual premise: auditing an empire by reading khipu, with detective-style discrepancy hunting. Few games resemble it, so it is more original as a whole. Pitch B combines known pieces (tactical pause like Mark of the Ninja or Dragon Age, shooter, revenge story, moral ledger), and the combination is fresh but each part is familiar. Coherence: B's loop is detailed and each part supports the others (ledger cards, hardening, sunlit mood, pause reveals the human cost). A is thematically tight, but the core loop of decoding and reconciling is less clearly playable and the risk of homework is real. B wins on coherence. Appeal: B offers action, a strong hook and a wide audience. A is a thoughtful niche with narrow pull. B wins.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "cccc3c7926262d2ce523": {
+  "notes": "Originality: A fuses extraction shooter, roguelite dice-building and a rotating-gravity dungeon, which is a striking combination, though it builds on known extraction and looter-shooter formulas. B is a buzkashi sim with a horse-bond mechanic, a subject almost no game covers, and its whole premise is largely unique. Slight edge to B. Coherence: A's parts reinforce each other strongly (dice theme, reload reroll, tumbling dungeon, broadcast betting, J-rock rush), and the loop is clear. B is coherent in mood and setting, but the horse-trust mechanic versus the scrum and the loop's playability are less clear, and the pitch admits the scrum may be unreadable. A wins. Appeal: A has a broad hook, with squad extraction shooters and a clear, immediate pitch. B is a niche, though a possibly critically admired one. A wins.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "fa96de9b7cfa518012c1": {
+  "notes": "Originality: A fuses pause-and-queue tactical shooting with moral ledger cards and a revenge-gone-hardening mechanic; it feels like a twist on known formulas (Mutant Year Zero, Dishonored, Fallen Order-style pause tactics, Hitman). B is a khipu-decoding audit/detective game in the Inca empire as smallpox spreads; nothing quite like it exists as a whole (Return of the Obra Dinn is the nearest cousin). B wins. Coherence: A's elements reinforce each other (daylight clarity, pause revealing humans, hardening losing non-lethal tools), though pausing a shooter is a tension it acknowledges. B's loop is clear and every part supports a slow tragedy, but travel and discovery are somewhat thin; still very tight thematically. A has a clearer, more fully specified loop with mechanical-theme interlock; B is cohesive too but less specified. Slight edge A. Appeal: A has broad pull with action, stylish setup, and revenge hook; B is a niche audience of deduction fans who may find arithmetic homework. A wins.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "55485bf74a5cdd1870ff": {
+  "notes": "Originality: A (buzkashi sim with horse trust and 2004 Afghan politics) is almost unprecedented as a whole; B mixes extraction shooter with a tumbling dungeon and dice ammo, a fresh twist but built on known formulas. Coherence: B's loop is clear and every piece (dice, tumble, extraction, carve) reinforces the others, plus tone matches. A's loop is playable but the scrum readability is unclear and the horse-trust, care management and politics feel somewhat loosely joined to the chaotic play. Appeal: B has a broad, immediate hook for the shooter/extraction audience; A is a niche, though intriguing, audience.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "938ef2ee0b2f484e8364": {
+  "notes": "Pitch A fuses a rhythm platformer with code-editing as magic, fae rave setting, and a suspicion meter. The mechanics reinforce each other, and the years-passing clock is a clever story hook. The beat-commit is a known risk but is addressed. Pitch B is very fresh as a sound-clash game in 1978 Kingston, with dubplate commissioning and crowd reading, and few games touch that. Its loop is thinner and less clearly specified (pick, cue, talk over, read the crowd), with the risk of being a menu. A is more concretely playable and has broader pull through its platforming and humor. B wins on originality because of its setting and its subject, and in terms of mechanics A leans on a hybrid of familiar parts (platformer plus Baba Is You-style rule editing). A wins on coherence and appeal.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "70baac967431bdd80ea7": {
+  "notes": "Pitch A is a genuinely unusual premise: a metroidvania where the map is a decaying whale carcass, protagonists change by era, and the story is ecological succession. Nothing close exists, though the inherited-routes mechanic is only sketched. Pitch B mixes brawler, interrogation, type-setting deduction and restoration. It is a fresh blend, but each piece has precedent (beat-em-ups, Return of the Obra Dinn-style deduction, base restoration), so it is less far from existing games. For coherence, B is tightly themed: letterpress look, type-as-clues, printing as consequence, and a loop that is clearly playable. The risk it names is real but manageable. A is thematically strong, but the loop is less clear: how successors inherit marks, what the rival scavengers do, and how a metroidvania with changing map and creatures stays playable are unresolved. B wins on coherence. For appeal, B offers brawling with co-op, a strong hook, and a clear fantasy of fighting for the truth, which suits a broader audience. A is atmospheric and aimed at a niche of exploration and art-game fans. B has broader pull.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "2c79fc0e1f2735a0379b": {
+  "notes": "Pitch A is a chaotic multitasking comedy; its plate-spinning management, rhythm timing, and absurd sci-fi premise are fun, but it blends known formulas (Diner Dash-style juggling, rhythm tapping, Overcooked chaos). Pitch B is a tuning-by-ear simulation using acoustic beating as the core mechanic, with a mystery narrative layered on piano visits. Nothing quite like it exists. Coherence: B's mechanics, mood, setting, and story all reinforce each other (listening leads to discovering secrets in houses), though A's pieces also fit together well (bass drop timing, club setting, chaotic tone); A's five-court loop is clear, but B's integration is tighter. Appeal: A has broad, immediate pull with a funny hook and accessible one-tap play; B is a narrow niche, dependent on hearing ability and patience.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "fea1af9d3c22d90a6d22": {
+  "notes": "Pitch A is a strongly original blend: sound-system clash culture, dubplates, crowd reading and political tension in 1978 Kingston. Nothing quite like it exists, though the loop is card-like. Its pieces reinforce each other well (rival-specific dubplates, split crowd, brother as selector), and the loop is clear, though the menu-pick risk is real. Appeal is a solid niche, with strong cultural hook but a narrow audience. Pitch B mixes platformer, property-editing puzzles (Baba Is You, Hack 'n' Slash style) and rhythm; it is a fresh twist on known formulas rather than wholly new. Its elements fit thematically (code-like glamours, rave beats, time passing), though the beat-commit may fight platforming flow and the stealth meter feels slightly stacked on. Appeal is broader: a clear, funny hook, accessible platforming, and a strong visual and audio identity. A wins originality; B wins appeal; coherence is close, but A's core loop is a tighter fit of theme and mechanics, while B has more bolted-on systems and a flagged feel risk.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "531d5f50e8862c2c2aef": {
+  "notes": "A is a quiet, ear-based piano tuning game with an investigative story, and nothing like it exists. B is a chaotic multi-court management game with a rhythm-timing layer. It is fun and coherent but combines familiar ideas (plate-spinning management plus rhythm taps) in a goofy setting. Coherence: A's mechanics, mood, story and darkness-driven audio all reinforce each other, though the link between tuning and the hidden-object mystery is a bit loose. B's parts fit well in tone, but the five-court chaos and rhythm taps could clash. Appeal: B has broader, immediate pull, with humor, a clear hook and approachable controls. A is a narrow niche that depends on players hearing beats, which is a serious barrier.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "cb12400382d03bde9bef": {
+  "notes": "Originality: A is a two-person elevator bottle episode in a specific real building; nothing quite like it as a whole, though it echoes survival-sim and Papers Please-style small-scope games. B blends detective, faction-reputation and political sim, which is a fresh twist on known formulas (Disco Elysium, Pentiment, Crusader Kings-ish) but more recognizable. A edges it. Coherence: A's loop is clear and the mood fits the setting, but the author admits one room may not sustain three days and the inventory/hatch/escape parts feel thin. B's systems all feed each other (class standing, evidence, votes, accusation), though it risks spreadsheet-ness and is somewhat busy. B is more clearly playable at length. Appeal: B has a broader hook (mystery, choices, pastoral look, replayable origins) than A's niche claustrophobic drama. B wins.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "9d12ff77f417830ef2a6": {
+  "notes": "Originality: A fuses detective investigation with class-faction standing, public votes that reshape the political map, and an accusation that rewrites land law, set in a pastoral English commons. That is a fresh whole, though it echoes Disco Elysium, Obra Dinn and Pentiment. B is a confined two-character survival drama in a real, specific setting. It echoes The Escapists and Papers Please-style moral squeeze, but the elevator-with-a-stranger premise is rarer. Both are fairly fresh, but A's system integration goes further. Coherence: A has many moving parts (four meters, deals, assembly votes, origins), and it admits the spreadsheet risk. Its mood, daylight tone and stakes do fit together. B is tightly unified: one room, a few verbs, and bodies and time as pressure, with the risk of thin content over three days. B's loop is clearer and its parts reinforce each other more. Appeal: A suits the large audience for narrative mysteries and has a broad hook with the Midsummer deadline and the vivid setting. B is a niche, arty premise with a limited-variety risk. A has the wider pull.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "bc7948b20b04b4c01c14": {
+  "notes": "A is a distinctive blend of a barbershop sim, conversation and a Troubles-era mystery. It is a very unusual setting and premise, though the multitasking haircut-plus-dialogue loop is somewhat unclear and the mystery plot is thin in the loop. B is a strategy/4X-lite with epidemic spread (Plague Inc., Pandemic) plus sacrifice mechanics and an East Asian myth skin. The destruction-as-currency twist is fresh, but the overall frame is closer to known strategy/board game formulas. B's parts reinforce each other tightly: destroying to contain and to brew, legitimacy scored by what remains, and cute-versus-sinister tone. A's pieces mostly fit, but the cutting and talking compete, as the pitch itself admits, and the spy plot is bolted on. Appeal: B has a broad hook with cute visuals and strategy depth, while A is a strong niche with critical-darling potential but narrower pull.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "e13915a68a30499363e5": {
+  "notes": "A merges a pandemic-spread, resource-sacrifice, and race/sabotage loop with a cute-horror mythic setting; the 'destroy your own realm to win' scoring is a distinctive structural idea, though it echoes Pandemic and 4X variants. B's barber-shop conversation sim in 1995 Belfast is fresh in setting and premise, with dual-task haircut plus dialogue, and echoes Papers Please and Coffee Talk but with a rare theme. A is more coherent: the destruction theme, legitimacy scoring, and tonal contrast all reinforce each other, with a clear loop. B's mood and setting fit, but the haircut and conversation may compete and the message-passing mystery is thin, so it is less certain. Appeal: A has a strategy audience and cute-sinister hook, a broad-ish niche; B has a strong narrative hook but a narrower, more sensitive niche, though it could draw critical acclaim. I give A the edge on appeal for clearer replayable pull. Originality is close; B's whole-package feel is rarer, since a barber sim with Troubles-era tension barely exists, while A's mechanics are more familiar strategy under new paint with an inventive twist. I pick B for originality.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "ded8096fdc77bd51e539": {
+  "notes": "Pitch A is a distinctive, specific fantasy (steeplejack chimney felling, 1970s Lancashire) with little precedent, though the physics-demolition core is closer to known sims. Its coherence is decent in mood and loop, but the loop is thin and the self-identified randomness risk threatens playability. Its audience is a narrow niche. Pitch B mashes martial arts, escape-room puzzles, racing and co-op in a fresh combination; the verbs-as-puzzle-tools idea is novel, though escape-room and puzzle forms are known. B's pieces reinforce each other well (garage rivalry, kata inputs, music reacting to strikes, co-op bracing, finale of all crews), and the loop is clear. B has broader appeal through co-op, humor, and a stylish aesthetic. Originality is close, but A's whole concept is further from existing games, while B is a mix of known elements. I lean A for originality.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "ef9b57725c727a8657cb": {
+  "notes": "Pitch A is a battle royale with a diplomacy layer and a cooperative win condition; the shrinking-circle-as-alien-front and ceasefire/betrayal systems are a real twist, but it sits on a known formula, and parts like civilians, scavenging, parley and railgun are many mechanics that might not hold together in a 60-squad match. Pitch B is a rodeo clown protector game, a very uncommon premise with little precedent as a whole. Its loop is clear and focused: read tells, draw the charge, dodge. Mood and setting reinforce the mechanics, though it risks being thin. Appeal: A has broad multiplayer genre pull but diplomacy among 60 squads is hard to sustain; B has a charming hook but a narrower audience. A probably has wider reach, though B has strong curiosity appeal. I give originality to B, coherence to B for its tight loop, and appeal to A for the larger multiplayer audience.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "610ce5308813401fc5ea": {
+  "notes": "Pitch A blends martial arts, street racing and escape-room puzzles with co-op, and the combination is unusual, though escape-room puzzlers and co-op physical puzzle games exist. Pitch B is a steeplejack chimney-felling sim with a distinctive, grounded premise that few games touch, so it is the more original as a whole. Coherence: A's loop is clear and its kata verbs, garages, crew-respect fiction and music tie together well, while the racing and martial arts elements are a bit stitched together. B's loop is clear and theme-aligned, but it is thin, with the climbing and inspection steps lightly connected to the main puzzle of the fall. A is more developed. Appeal: A has a broad hook with a fun tone, co-op, and speedrun-friendly time records. B is a narrow niche of demolition and sim fans, with a wistful mood that limits reach.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "2a74966af50e36ff0cc5": {
+  "notes": "Originality: Barrelman inhabits a rarely explored role (rodeo clown as protector) with a fresh core fantasy; nothing quite like it, though it's a dodge/read-patterns loop. Whiteout Accord is a battle royale with diplomacy layered on, a twist on a known formula. A is more original. Coherence: B's parts reinforce each other (shrinking circle as alien front, cooperation win condition, civilians as stakes), though the loop is complex and the shooter vs diplomacy tension is a risk. A is tightly coherent too, with tone, role, and loop aligned, but the loop is narrower and the between-rodeo study is a bit bolted on. Both are strong; A's loop is clearer and simpler to play, B is more ambitious but riskier. I lean A for coherence by clarity, but B's integration is excellent; call it a tie-ish, pick A for clear playable loop. Appeal: B rides the battle royale audience with a hook of cooperation, broad and immediate. A is a niche, charming, but narrower audience.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "320caf6d915ba6f60776": {
+  "notes": "A is a distinctive wordplay game: live lipogram joke-writing as a ventriloquist, with a poignant widow-and-husband's-dummy story. Nothing quite like it, though feasibility is a risk. Its loop is a bit loosely defined (word fragments, audience mood, hecklers) but the constraint, setting, and emotional tone all reinforce each other. B is a mashup of known pieces (space flight, rhythm collecting, noir tailing, Metroidvania-style upgrades) in a jazz-afterlife wrapper; it's stylish but the loop parts feel bolted together and familiar. B has broader immediate appeal with a clear flight-and-music loop, while A is a niche for word-game fans, though a hit with a strong hook.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "6850a08d290df14096bc": {
+  "notes": "Pitch A blends rhythm flight, noir tailing and band-recruitment upgrades in a vivid jazz-afterlife-space setting. It is charming and the loop is clear, though the mix of genres (flight, rhythm, stealth, dialogue) is somewhat bolted together. Pitch B is a highly original word-puzzle premise: a lipogram constraint tied to ventriloquism, with the dummy saying what you won't. The constraint fits the theme tightly and the emotional hook (widow, husband's dummy) reinforces it. However, the core loop is less specified and the playability risk is real (writing live under a constraint), though the pitch acknowledges it. Appeal: A has broader pull with its flashy visuals, music and flight; B is a niche for word-game fans. Originality goes to B since nothing like it exists. Coherence goes to B for tight alignment of mechanic and theme, though A is clearer as a playable loop; B's mechanics reinforce each other more. Appeal goes to A.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "39f7fb50603a1fb9416f": {
+  "notes": "A: Text-based solitaire where cards are named courtiers, with consignment erasing cards permanently and mourner flipping. Fresh fusion of solitaire with narrative dread; mechanics and theme reinforce each other tightly (erased deck, fewer names, petitioners as children). Audience is niche (text input solitaire, bleak). B: Cuckoo brood parasite game with stealth, mimicry, and chick phases. Very uncommon premise, though acts are separate genres and the migration act feels vague, so coherence is a bit looser. Appeal broader: nature, stealth, novel animal fantasy. Originality: A is a strong twist on a known formula (solitaire with narrative); B's premise is rarer as a whole game, but stealth/egg-matching mechanics are more familiar. I give originality to A slightly for the mechanical-theme fusion, though B is close. Coherence: A clearer loop and every part reinforces. Appeal: B.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "c1abafce20c15e2ded4e": {
+  "notes": "Pitch A blends idle auto-sim, trading, and music-as-tactics into a warm, cohesive whole; the playlist-as-tactics idea and postcards from loaned players are distinctive, though idle/management and football-manager elements are known. Pitch B is a mascot-horror premise in the vein of FNAF and Mascot-style games; the restricted-view concept is a fresh angle but the loop is vague (heat management, character, after-hours walk) and parts feel thinly connected. A has a clearer, more playable loop and everything reinforces the cozy holiday mood. B has a strong hook and horror audience pull, but A's cozy, accessible pitch likely reaches a broader audience; horror-comedy mascot games have proven appeal too. I lean A on originality as a whole, A on coherence, and B slightly on appeal due to immediate hook and horror streaming audience, though A's cozy idle appeal is broad. I'll pick B for appeal.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "5fe5e3635a4443021505": {
+  "notes": "Pitch A blends strategy, farming-as-bait, and simultaneous sealed orders with a hunting-a-monster frame. It is rich and coherent, though it recalls Monster Hunter-meets-Total War with farming layers, and the planting and hunting loops could feel bolted together. Pitch B is a rhythm game built around the gosu role in pansori, a very rare subject. The drummer-as-supporter, responsive-lead idea is close to nothing existing, and mood, mechanic and setting reinforce each other tightly, though it risks a thin loop over five hours. Appeal: A has a broad strategy audience with a strong hook; B is a narrow niche. Originality goes to B, coherence is arguably B for tight unity, though A's loop is clearer and more fully playable. I'll give coherence to A for loop clarity and depth, since B's loop is less certain to sustain.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "ec23fdf807e230fd6387": {
+  "notes": "Pitch A is a mascot horror game built on a restricted-view gimmick. It sits close to existing found-footage and liminal horror games such as Five Nights at Freddy's, Fazbear-style settings and job-sim horror. The costume POV and the 'stay in character' rule are fresh, but the whole is a familiar theme-park animatronic horror. Its loop is a little unclear (greetings, heat management, then after-hours walking), and the risk of irritation is real. Appeal is a solid horror niche, and streamers would like it.\n\nPitch B mixes idle auto-simulation, football management, trading and a music-as-tactics system. Nothing quite like this whole exists, so it is more original. Its parts mostly reinforce each other: the playlist works as tactics, the soundtrack comes from traded songs, the route and bus upgrades drive progression, and the holiday mood suits the no-pressure design. Some sim details (postcards, loans) are a little busy but still fit. Its appeal is broad and cozy, with football and pop-music fans, though it is less immediate than horror for streamers.\n\nOverall: B is more original and more coherent. For appeal, A has a clearer hook and a proven horror audience, while B has a wider cozy audience but a diffuse hook. I lean B slightly on appeal for its breadth, but A's immediate pull is strong enough that I'd call it close.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "tie"
+ },
+ "572cea24a2f251af33aa": {
+  "notes": "A: Brood-parasite cuckoo sim spanning laying, chick, and migration is highly unusual, though the stealth-and-observe loop is familiar and Act Three is thin. Mechanics (egg matching, hawk mimicry, evicting eggs, begging) tie tightly to the theme, and the notebook framing fits, though three acts may feel disjointed. Broad curiosity pull, nature-sim appeal, moral tension. B: Text-based solitaire with narrative attrition is a clever fusion, with erased cards and mourner flipping, but solitaire reskinned with narrative has precedents (Dungeon-card hybrids, Solitairica, Reigns-like). Coherence is strong: the mechanic of consigning to progress embodies the theme, though typed commands for solitaire is clunky. Appeal is niche: text-only, bleak, typing solitaire. A has wider appeal. Originality: A is further from existing games as a whole; B is a fresh twist on a known formula. Coherence: B's single loop is tighter and each element reinforces the others; A has three acts with different loops, so B edges it.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "A"
+ },
+ "de49d0cf63225a66af76": {
+  "notes": "Originality: Both blend dialogue with combat. A fuses conversation and 3D brawling with recruitable opponents, but it echoes Undertale-style talk-or-fight, Persona negotiation and brawler tag mechanics. B recasts a courtroom as a one-on-one fighting game with questions as attacks, objections as blocks and a judge's patience as a hazard, which is a more unusual whole, though it resembles Ace Attorney and Hot Seat card dueling. B edges out A. Coherence: A's loop is clear, with Nerve, tells, recruiting and a forgiving failure state, and the tone fits the vacation-in-Hell premise. Its pairing of lines with moves is a stated risk. B's pieces fit well (jury as health, exhibits as supers, prep as deck-building), but its real-time speed undermines the reading of testimony, so the loop is murkier. A is more clearly playable and cohesive. Appeal: A has a charismatic protagonist, a bright tone, 3D action and a broad hook. B is a niche of courtroom-drama and fighting-game fans, and the PvP fighting-game format is hard to learn. A has the broader pull.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "54e735da1aec7b438acb": {
+  "notes": "Pitch A is a rhythm game built on pansori's drummer-singer relationship (gosu), which is a very unusual premise. The partnership has the player follow an unpredictable lead, so the loop is clear and the mood fits. Its audience is a small niche, though, and the risk it names is real. Pitch B combines strategy, bait-and-trap and farming, which is a fresh mix, but it sits closer to existing genres such as monster-hunting strategy and Total War-style tactics. It is also more elaborate, and its parts reinforce each other: crops are both supply and lure, and the harvest-or-burn choice is tied to morale. Its appeal is broader because strategy fans are a bigger audience and the hook is immediate. Originality goes to A. Coherence goes to B for its tight mechanical interlock, though A is also coherent. Appeal goes to B.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "c9998e0583edf7c784bb": {
+  "notes": "Pitch A fuses brawler with poker-hand dice matching and a gamble-vs-cash-in tension, plus a rigging progression; mechanics, tone and look all reinforce each other and the loop is concrete. Pitch B is a familiar triage/hospital management idea (Theme Hospital, Papers Please-like) with a historical skin and thin detail; the loop is generic and the wagon retrieval is unclear how it fits. A has broader immediate pull with its colorful arcade appeal; B is a solid niche at best.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "97f94ba614067891aa5c": {
+  "notes": "A is a Napoleonic field hospital triage sim: a clear premise with a fresh setting and an interesting moral angle (need over rank), but it's thinly specified and resembles existing triage and hospital management games (Project Hospital, Overcooked-style time pressure, Papers Please-like dilemmas). B fuses a musou-style brawler with poker/dice combo scoring and a re-rolling enemy crowd, and adds a risk/reward gamble and a permanent rigging meta layer. That combination is rarer, and the theme, visuals, audio and mechanics all reinforce each other. B's loop is detailed and playable, and its risk is acknowledged with a concrete test. A's loop is playable but loosely defined, and the wagon retrieval and officer-demand parts feel somewhat bolted on. On appeal, B has an immediate, flashy, broad hook, while A is a grim niche.",
+  "originality": "B",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "1210adce23b085d75e10": {
+  "notes": "Pitch A turns a courtroom trial into a 1v1 fighting game. Examining witnesses is a fresh premise, and the mapping of questions to attacks, objections to blocks, jury to health, and exhibits to supers is unusually tight. It's also very coherent: setting, mood and mechanics all reinforce each other. The risk it names (testimony becoming noise) is real, but the structure is clear. Its appeal is niche, though, since it mixes fighting-game and legal-drama audiences, and PvP is the main mode. Pitch B is an action brawler with dialogue-as-combat and recruiting enemies. That has more precedent (Undertale, Persona negotiation, Nemesis-style recruiting, roguelite hub loops), so it's less original. Its coherence is decent but busier: Nerve, tells, tag partners, shortcuts and a roguelite fall-down loop add up to several systems, and matching lines to moves may be clunky. Its tone is fun and its appeal broader, thanks to the charming holiday-in-Hell hook, single-player focus and recruitable partners. Originality and coherence go to A; appeal goes to B.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "ac7e3bcbf64f8a0c3203": {
+  "notes": "Originality: A casts the player as a rumor, mutating through social networks, which has almost no precedent as a whole game. B is a fresh twist on tactics RPGs (song-length clock) but sits on a known formula. A wins. Coherence: B's loop is clear and every part reinforces the others (music as timer, comic tone, chase stakes, escalating penalty). A's loop is plausible but abstract and underspecified, with a self-admitted risk about the lack of a body. B wins. Appeal: B has an immediate hook (metal band, rescue, real songs, humor) and a known tactics audience. A is a niche of narrative and strategy fans with a historical setting. B wins.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "563c71a7f1fd11f5d620": {
+  "notes": "Pitch A fuses boxing timing minigames with espionage in a layered way: clinch minigames, corner split-screen, and a suspicion meter that makes throwing fights a strategic choice. Its parts reinforce each other, though the minigame collection risk is real, and the premise has a clear audience (retro, spy-fiction fans). Pitch B is fresher as a whole: a bowerbird courtship/collecting/raiding sim with a spatial perspective-illusion design (forced perspective by size arrangement) is something that barely exists. Its loop is coherent (build, collect, raid, dance) and charming, but female judgment is vague and the loop is less deeply interlocked. Appeal: B has broad cute/comedy/nature pull, with a distinctive hook; A is a solid niche of pixel-art and spy fans. Originality goes to B, coherence to A for its tightly interlocked systems and clear tension, appeal to B for broader immediate pull.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "c7ce4e028d953f3f8be5": {
+  "notes": "Originality: B is a rumor as protagonist, mutating across hosts in pre-revolution Paris; nothing quite like it, though it echoes Plague Inc. and social-network sims. A is tactics with a real-song timer, a fresh twist on a known formula (SRPG plus real-time pressure). B is further from existing games. Coherence: A is very tight, with the song as clock, band roles, tone and stakes all reinforcing each other, and the loop is clear (the catch-up penalty, shorter songs, ties in neatly). B's loop is plausible but vague (what do mutation choices do mechanically, how is stale measured, what is the win condition), so it is less clearly playable. Appeal: A has a clear hook, humor, music, and a familiar genre audience, so broader pull. B is a niche, abstract concept with a literary appeal.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "b26fade8dcc95b6a7452": {
+  "notes": "A (Bower) is a bowerbird courtship and decoration sim with raiding and a dance minigame. It is a very unusual premise and perspective, and nothing quite like it exists as a whole. The decorate, steal and dance loop is clear, and the setting, mimicry audio and comedy tone all reinforce each other. Appeal is a charming niche, though female judgment is a risk. B (Clinch Protocol) is a spy-boxing hybrid. The mashup is fresh, but it is built from familiar timing minigames and a suspicion meter, so it is less original overall. Its coherence is decent: clinch as covert window and throwing fights tie the two layers together, yet the author admits it risks feeling like a minigame collection. Appeal is a solid niche of retro and arcade fans with a clear hook. Originality goes to A. Coherence goes to A, since its parts fit more naturally. Appeal is close; B has a more familiar genre pull and tension, while A is quirky and charming with wide cozy and nature appeal. I give a slight edge to A for its broader, more distinctive pull, though B's clearer genre audience makes it contestable.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "e5cd8d068e8ee258c84e": {
+  "notes": "Pitch A blends creature recruitment, weather-timed negotiation and faction rivalry into a loop with clear pressure (tide, dusk, fronts); it is a fresh twist on monster-collecting but the pieces strongly reinforce each other. Pitch B reverses stealth-theft into restitution in postwar Vienna, which is a more striking concept with a distinctive theme, but the loop is thinly specified (watch, sneak, place) and the 'placing' payoff and tension are uncertain. Originality: B's inversion plus setting feels further from existing games, though stealth mechanics are familiar; A is a twist on Pokemon/Pikmin-like formulas with diplomacy. I give B originality. Coherence: A is clearly playable and every element feeds the others. Appeal: A has broader pull with colorful creatures and fast pacing; B is a solid niche of narrative stealth fans.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
+ },
+ "b90c2e0fc0adc35ba793": {
+  "notes": "Originality: A inverts stealth by having you return things in a post-war Vienna setting, which is quite fresh in theme and framing, though mechanically it is stealth-infiltration with a delivery twist. B is a creature-collecting game reframed as diplomacy with weather timing; it blends known elements (Pokemon-style recruiting, time-pressure exploration, faction rivalries), a strong twist but a recognizable formula. A feels further from existing games as a whole. Coherence: B's loop is detailed, with weather, recruitment, rivalry and tide pressure all feeding each other, and the story reinforces it. A is thematically unified, but its loop has a flagged hole (stealth without something to steal) and the placement/recognition mechanic is less clearly playable. B wins. Appeal: B has a broad, immediate hook (creature befriending, exploration, a charming world) with a wide audience. A is a solid but narrower niche of mature, narrative stealth fans. B wins.",
+  "originality": "A",
+  "coherence": "B",
+  "appeal": "B"
+ },
+ "3c893cc815a304caa16f": {
+  "notes": "Pitch A is a mail-delivery deduction game on a moving steppe, with a letter-staleness mechanic and a moral choice about a death notice. Nothing quite like it exists. Its mood, setting, and loop all point the same way, though the travel between deliveries is a real risk and the audience is a niche one. Pitch B mixes rhythm, trivia, and automation. The bots that learn from your own mistakes are a fresh twist, but it is built from known parts (rhythm gates, trivia, auto-battlers). Its pieces mostly fit, but trivia on the beat and a lethal tower feel somewhat bolted together, and the automation may undercut the core play. B has the broader, more immediate hook, with a clear pitch and a party-friendly tone. A is more original, and its parts reinforce each other more tightly. B wins on appeal.",
+  "originality": "A",
+  "coherence": "A",
+  "appeal": "B"
+ },
+ "03a29da9b6c543d234e2": {
+  "notes": "Pitch A blends rhythm, trivia and a training-bot mechanic where bots inherit the player's mistakes. It is a mashup with a striking hook, but the pieces (rhythm gates, trivia, auto-battlers) are familiar and the tone is gimmicky. Pitch B, a deduction-driven mail delivery game across a moving nomadic steppe with letters whose meaning changes with delay, is a rarer setting and loop, closer to nothing quite like it, though it resembles Death Stranding delivery plus Return of the Obra Dinn-style deduction. A's loop is very clear and the parts reinforce each other (chart climb, pop track layering, bots as automation), though trivia plus dodges plus bots is somewhat busy and the spectator risk is real. B's tone, setting and loop cohere well, but the deduction mechanics and stale-letter systems are vaguer, and riding could be empty. Appeal: A has broad, immediate, party-friendly pull; B is a thoughtful niche audience.",
+  "originality": "B",
+  "coherence": "A",
+  "appeal": "A"
  }
 }

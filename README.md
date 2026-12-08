@@ -266,6 +266,24 @@ Both judges find plain Opus's niche, everyday-job pitches more original one pitc
 sampler's genre-grounded pitches far more appealing, with coherence about even. At β=0.5 the sampler trades
 per-pitch strangeness for appeal and breadth.
 
+**Raising β doesn't make the sampler more original** (`judge_pairwise_b0.6.json`, `judge_pairwise_b0.7.json`;
+20 pairs each against the same plain-Opus pool). Sampler win rate:
+
+| β | Opus orig | Sonnet orig | Opus coh | Sonnet coh | Opus appeal | Sonnet appeal |
+|---|---|---|---|---|---|---|
+| 0.5 (30 pairs) | 0.25 | 0.37 | 0.48 | 0.62 | 0.90 | 0.88 |
+| 0.6 | 0.20 | 0.33 | 0.33 | 0.71 | 0.88 | 0.82 |
+| 0.7 | 0.17 | 0.20 | 0.35 | 0.65 | 0.80 | 0.81 |
+
+Higher β pushes coherence down to its floor (median z(C) 1.46 → 1.30 → 1.09), while z(U) rises only a little
+(1.63 → 2.26 → 2.34). Judged originality falls slightly instead of rising, and appeal falls a little.
+
+Unavailability measured from developer repertoires doesn't become originality as readers judge it. Every atom
+comes from Steam games, so the sampler only recombines existing building blocks (Musou + Dice + relic quest),
+which reads as a mashup. Plain Opus's strangeness comes from subjects games have rarely touched (bell-ringing,
+khipu record-keeping, barbering), which this vocabulary can't contain. To compete on that, the premise and theme
+atoms would need sources outside games.
+
 LLM judges are useful for cheap, consistent comparisons between versions of this tool. They don't stand in
 for a human reader: they disagree with the one we have and can't see repetition across a set.
 
