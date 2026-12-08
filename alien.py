@@ -283,22 +283,31 @@ def local_search(scorer: Scorer, corpus, facets, n_seeds=600, sweeps=4, temp=0.6
     return S
 
 
-def select_diverse(S, F, k=30, max_shared=2, max_atom_uses=3):
-    """Greedy top-k by F with limits on overlap and atom reuse."""
-    order = np.argsort(-F)
-    chosen, uses = [], {}
-    for i in order:
-        s = set(S[i].tolist())
-        if any(len(s & set(S[j].tolist())) > max_shared for j in chosen):
-            continue
-        if any(uses.get(a, 0) >= max_atom_uses for a in s):
-            continue
-        chosen.append(i)
-        for a in s:
-            uses[a] = uses.get(a, 0) + 1
-        if len(chosen) == k:
+def select_diverse(S, F, k=30, max_shared=2, reuse_penalty=0.1, max_atom_uses=6):
+    """Greedy top-k with limits on overlap and a soft limit on atom reuse.
+
+    Each step takes the candidate with the best F minus reuse_penalty times the number of earlier picks
+    that already use each of its atoms. So a reused atom costs more the more it is used, and an exceptional
+    idea can still use an atom a fourth or fifth time; max_atom_uses is only a backstop. Candidates sharing
+    more than max_shared atoms with a chosen idea are near-duplicates and are always skipped.
+    Returns (chosen, reserve): reserve is every other candidate that passes the overlap rule, best first."""
+    S = np.asarray(S)
+    alive = np.ones(len(S), dtype=bool)
+    uses = np.zeros(S.max() + 1, dtype=np.int32)
+    chosen = []
+    while len(chosen) < k and alive.any():
+        u = uses[S]
+        adj = np.where(alive & (u.max(1) < max_atom_uses), F - reuse_penalty * u.sum(1), -np.inf)
+        i = int(np.argmax(adj))
+        if not np.isfinite(adj[i]):
             break
-    return chosen
+        chosen.append(i)
+        alive[i] = False
+        uses[S[i]] += 1
+        shared = (S[:, :, None] == S[i][None, None, :]).any(2).sum(1)
+        alive &= shared <= max_shared
+    reserve = [int(j) for j in np.argsort(-F) if alive[j]]
+    return chosen, reserve
 
 
 def nearest_games(corpus, atoms, n=3):

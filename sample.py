@@ -20,6 +20,9 @@ def main():
     ap.add_argument("--seeds", type=int, default=600)
     ap.add_argument("--atoms", choices=["tags", "llm"], default="tags",
                     help="tags: Steam tags only, all games. llm: plus story/mood/ambience atoms, trial games only")
+    ap.add_argument("--reuse-penalty", type=float, default=0.1,
+                    help="F cost per earlier use of each atom when selecting (0 = no reuse limit but the backstop)")
+    ap.add_argument("--reserve", type=int, default=50, help="runners-up to save alongside the ideas")
     ap.add_argument("--facets", nargs="+", default=None,
                     help="default: genre mechanic setting narrative tone aesthetic (tags), "
                          "genre mechanic place premise theme mood ambience (llm)")
@@ -46,12 +49,11 @@ def main():
     F, zc, zu = scorer.score(S)
     ok = (zc >= args.floor_c) & (zu >= args.floor_u)
     S, F, zc, zu = S[ok], F[ok], zc[ok], zu[ok]
-    chosen = select_diverse(S, F, k=args.k)
+    chosen, reserve = select_diverse(S, F, k=args.k, reuse_penalty=args.reuse_penalty)
 
-    ideas = []
-    for rank, i in enumerate(chosen, 1):
+    def describe(rank, i):
         atoms = S[i].tolist()
-        ideas.append({
+        return {
             "rank": rank,
             "atoms": {f: corpus.vocab[a] for f, a in zip(args.facets, atoms)},
             "F": round(float(F[i]), 3),
@@ -60,13 +62,18 @@ def main():
             "games_with_all_atoms": exact_matches(corpus, atoms),
             "nearest_games": [{"name": n, "shared_atoms": s} for n, s in nearest_games(corpus, atoms)],
             "nearest_developers": ava.nearest_devs(atoms),
-        })
+        }
+
+    ideas = [describe(r, i) for r, i in enumerate(chosen, 1)]
+    # runners-up that are not near-duplicates of a chosen idea: nothing good is silently dropped
+    reserve = [describe(r, i) for r, i in enumerate(reserve[:args.reserve], len(ideas) + 1)]
 
     out = args.out or f"ideas_{'llm_' if args.atoms == 'llm' else ''}beta{args.beta:.1f}.json"
     with open(out, "w", encoding="utf-8") as f:
-        json.dump({"beta": args.beta, "atoms": args.atoms, "facets": args.facets, "ideas": ideas}, f, indent=2, ensure_ascii=False)
+        json.dump({"beta": args.beta, "atoms": args.atoms, "facets": args.facets,
+                   "reuse_penalty": args.reuse_penalty, "ideas": ideas, "reserve": reserve}, f, indent=2, ensure_ascii=False)
 
-    print(f"{len(S)} distinct candidates, kept {len(ideas)} -> {out}")
+    print(f"{len(S)} distinct candidates, kept {len(ideas)} (+{len(reserve)} in reserve) -> {out}")
     for idea in ideas:
         near = ", ".join(f"{g['name']} ({g['shared_atoms']})" for g in idea["nearest_games"][:2])
         print(f"{idea['rank']:>2}. zC={idea['z_coherence']:+.2f} zU={idea['z_unavailability']:+.2f}  "

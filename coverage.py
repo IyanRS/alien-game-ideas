@@ -51,6 +51,9 @@ def main():
     ap.add_argument("files", nargs="+")
     ap.add_argument("--n", type=int, default=None, help="compare the first n pitches of each file")
     ap.add_argument("--out", default="coverage.json")
+    ap.add_argument("--ideas", default=None,
+                    help="the ideas JSON the first file was decoded from: also report decoder drift, i.e. how often "
+                         "each sampled atom survives in its pitch and which atoms the decoder adds on its own")
     args = ap.parse_args()
 
     vocab = json.loads((LLM_DIR / "vocab.json").read_text(encoding="utf-8"))
@@ -71,6 +74,21 @@ def main():
                                           "top3_share": round(top3, 2), "top": cnt.most_common(5)}
             row += f"{len(cnt):>20}{eff:>7.1f}{top3:>7.0%}"
         print(row + f"   (of {len(atoms)})")
+    if args.ideas:
+        ideas = json.loads(Path(args.ideas).read_text(encoding="utf-8"))["ideas"]
+        t0 = tags[args.files[0]]
+        if len(ideas) != len(t0):
+            raise SystemExit(f"{args.ideas} has {len(ideas)} ideas but {args.files[0]} has {len(t0)} pitches")
+        report["drift"] = {}
+        print(f"\ndecoder drift in {args.files[0]}: sampled atom kept / atoms most often added on its own")
+        for facet in vocab:
+            pairs = [(i["atoms"][facet], t.get(facet, [])) for i, t in zip(ideas, t0) if facet in i["atoms"]]
+            if not pairs:
+                continue
+            kept = sum(a in got for a, got in pairs) / len(pairs)
+            added = Counter(x for a, got in pairs for x in got if x != a).most_common(3)
+            report["drift"][facet] = {"kept": round(kept, 2), "added": added}
+            print(f"  {facet:10} {kept:5.0%}   {added}")
     Path(args.out).write_text(json.dumps(report, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"-> {args.out}")
 

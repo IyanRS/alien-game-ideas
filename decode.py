@@ -20,6 +20,10 @@ SYSTEM = """You are a senior game designer. You turn a set of design atoms into 
 Rules:
 - Use every atom, in a way a player would actually feel. Reinterpret an atom when the literal reading is weak
   (for example "Dice" can be a mechanic of chance, not literal dice), and say how you read it.
+- The atoms are the whole spine of the game. Do not add a second premise, mood or art direction of your own:
+  the premise atom is the story, the mood atom is the feeling, the ambience atom is the look and sound. In
+  particular, don't fall back on post-collapse rebuilding, lone-hero-versus-hordes, bittersweet melancholy or
+  an eerie soundscape unless an atom asks for it.
 - The atoms were chosen because they rarely appear together. Do not water that down into a familiar game;
   find the reading where they reinforce each other.
 - Do not use existing franchises, characters or studios. The nearest existing games are listed only so you

@@ -173,6 +173,36 @@ less of the total.
 - Tagger and writer are both Claude.
 - Coverage is not quality. The blind ratings still decide that.
 
+### Tuning: atom reuse and decoder drift
+
+**Where the repetition came from.** Selection already allowed each atom in at most 3 ideas. The repeats in
+the pitches came from the decoder, not the sampler. `python coverage.py ... --ideas ideas_llm5_100.json`
+reports, for each facet, how often the sampled atom survives in its pitch and which atoms Opus adds on its own:
+
+| facet | sampled atom kept | most often added by Opus |
+|---|---|---|
+| premise | 94% | survivors rebuilding after collapse (23), lone fighter versus hordes (16) |
+| mood | 59% | bittersweet melancholy (26), tense strategic pressure (25) |
+| ambience | 87% | eerie unsettling soundscape (26), storybook watercolor (16) |
+
+`decode.py`'s prompt now makes the atoms the whole spine and names these defaults to avoid. The prompt change
+has **not been re-measured yet**: re-decode some ideas and rerun `coverage.py --ideas` to check it.
+
+**Soft reuse limit.** A hard cap throws away strong ideas: it fills an atom's 3 slots early, then has to skip
+better candidates later. `select_diverse` now subtracts `--reuse-penalty` (default 0.1) per earlier use of
+each atom. A hard backstop of 6 uses remains. On the same 1,706 candidates, choosing 100:
+
+| selection | mean F | lowest F | distinct atoms | atoms used > 3× |
+|---|---|---|---|---|
+| old hard cap of 3 | 1.641 | 1.254 | 235 | 0 |
+| penalty 0.05 | 1.720 | 1.379 | 256 | 26 |
+| **penalty 0.1 (default)** | 1.656 | 1.278 | **276** | 12 |
+| penalty 0.15 | 1.610 | 1.227 | 290 | 4 |
+
+The 0.1 penalty is better than the hard cap on both score and breadth. `sample.py` also saves the next 50
+runners-up as `reserve` in the ideas JSON, so a strong idea left out of the selection is still there to read.
+Reserve ideas are never near-duplicates of a chosen one.
+
 The blind ratings in `blind_review.md` are the comparison that matters. It now holds 60 pitches (7-facet,
 5-facet and both baselines) and is not rated yet.
 

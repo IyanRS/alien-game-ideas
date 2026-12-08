@@ -400,5 +400,58 @@
     ]
    }
   }
+ },
+ "drift": {
+  "premise": {
+   "kept": 0.94,
+   "added": [
+    [
+     "survivors rebuilding after collapse",
+     23
+    ],
+    [
+     "lone fighter versus hordes",
+     16
+    ],
+    [
+     "searching for missing family",
+     15
+    ]
+   ]
+  },
+  "mood": {
+   "kept": 0.59,
+   "added": [
+    [
+     "bittersweet melancholy",
+     26
+    ],
+    [
+     "tense strategic pressure",
+     25
+    ],
+    [
+     "grim desperate determination",
+     19
+    ]
+   ]
+  },
+  "ambience": {
+   "kept": 0.87,
+   "added": [
+    [
+     "eerie unsettling soundscape",
+     26
+    ],
+    [
+     "storybook watercolor illustration",
+     16
+    ],
+    [
+     "thunderous war battlefield",
+     12
+    ]
+   ]
+  }
  }
 }
