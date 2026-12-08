@@ -1,0 +1,2059 @@
+{
+ "judge": "sonnet",
+ "effort": "high",
+ "n_per_set": 20,
+ "orders": 10,
+ "sets": {
+  "pitches_llm_outside-only_beta0.5.md": {
+   "runs": 10,
+   "variety": 6.1,
+   "originality": 6.3,
+   "coherence": 6.0,
+   "appeal": 5.7,
+   "sd": {
+    "variety": 0.7,
+    "originality": 0.64,
+    "coherence": 0.63,
+    "appeal": 0.64
+   },
+   "weak_pitches_per_run": 6.5,
+   "pitches_in_patterns_per_run": 51.3,
+   "weak_in_most_runs": {
+    "1": {
+     "title": "Herd Line",
+     "why": "Recordable posts that replay combos automatically risk making the player redundant, so the rush and the automation undercut each other."
+    },
+    "9": {
+     "title": "Drawback",
+     "why": "A hidden wave clock the player can't deduce makes deaths feel unfair, and exploration and warning decisions don't clearly connect."
+    },
+    "14": {
+     "title": "Crook & Almanac",
+     "why": "Mapping trivia answers to crook stances that steer a dog is arbitrary and forces aiming and answering at once."
+    },
+    "15": {
+     "title": "The Comma Before the Curtain",
+     "why": "Tuning-as-logic-puzzle and split-second strike QTEs pull in different directions, and the beat-wobble is hard to read."
+    },
+    "16": {
+     "title": "Drop Cap Knockout",
+     "why": "Reading combo prompts while defending in a boxing round pulls attention two ways, and the writing-by-punching link is only thematic."
+    },
+    "20": {
+     "title": "Strewn Field",
+     "why": "Solitaire-style retrieval and mahjong hand-building are two loops competing for attention."
+    }
+   },
+   "patterns": [
+    [
+     [
+      "Beat or chant synced scoring in which the soundtrack speeds up as your chain grows",
+      6
+     ],
+     [
+      "Non-lethal polar bear patrol premise",
+      2
+     ],
+     [
+      "Fireworks, sky or festival show as the goal of a musou or action game",
+      2
+     ],
+     [
+      "Sentimental personal backstory with named relationships woven into the mechanics (crush, dead friend, estranged brother, apprentice)",
+      6
+     ],
+     [
+      "Cheerful or saturated visuals over grim stakes",
+      3
+     ],
+     [
+      "Two modes or genres juggled, flagged as an attention-split risk (QTE plus puzzle, rhythm plus defence, trivia plus steering, matching plus mahjong)",
+      5
+     ],
+     [
+      "Mythic East Asian or Japanese setting",
+      5
+     ],
+     [
+      "Rival-targeted damage or sabotage as the tactical engine",
+      2
+     ],
+     [
+      "Every biggest risk is a 'genre A may drown genre B' line with a paper-prototype test",
+      20
+     ]
+    ],
+    [
+     [
+      "Genre A mechanics bolted onto an unrelated genre B theme, with the pitch resting on the collision",
+      17
+     ],
+     [
+      "Polar-bear patrol or bear-herding as a musou/action premise",
+      2
+     ],
+     [
+      "Musou or hack-and-slash crossed with a meaningful-choice or ledger layer (tally, fireworks, parley)",
+      3
+     ],
+     [
+      "Cute pastel visuals and bubbly pop or chiptune scores over morbid stakes",
+      6
+     ],
+     [
+      "Rival-troupe or rival-lab sabotage framing, where the opponent is also on stage with you",
+      3
+     ],
+     [
+      "Saturated cel-shaded or anime palette with 'bright colors, dark undertone' ambience",
+      3
+     ],
+     [
+      "Ending in mournful revelation, such as a dead friend or reconciliation, via warm hospitality or music",
+      3
+     ],
+     [
+      "Risk section always says the two systems may fight for attention, with a paper-prototype test",
+      7
+     ]
+    ],
+    [
+     [
+      "Genre A fused with genre B in a quirky cultural setting (bells + rave, sumo + solitaire, tuner + visual novel, boxing + scribes, mahjong + meteors)",
+      8
+     ],
+     [
+      "Auto-play or physics chaos where the player programs or plans and then watches it run",
+      4
+     ],
+     [
+      "Musou with a non-lethal or composed-kill twist (herding bears, kills as fireworks) and a moral or political ledger",
+      3
+     ],
+     [
+      "Recurring character and setting stamps: Okonkwo-Brandt trapeze family, Arctic bears, falconers, tea-ceremony heists, sumo stables, kabuki",
+      7
+     ],
+     [
+      "Every pitch ends with a 'biggest risk' paired with a 'paper prototype' test",
+      17
+     ],
+     [
+      "Tone is playful and warm or slapstick, with a faint wrong-note undertone (pastel plus afterlife or organs)",
+      5
+     ]
+    ],
+    [
+     [
+      "Two genres fused around an unexpected trade or craft, named 'X as Y' (solitaire as sumo, mahjong as meteorite lab, match-3 as pearl diving, pinball as mourning)",
+      12
+     ],
+     [
+      "Beat or rhythm sync as the central skill, with the soundtrack layering up as a reward",
+      6
+     ],
+     [
+      "Polar-bear patrol town premise, with non-lethal hazing as the verb (near-duplicate pitches)",
+      2
+     ],
+     [
+      "Hordes plus a moral or political layer on kills, with a ledger or tally of who paid",
+      2
+     ],
+     [
+      "Warm, no-real-villain mood where everyone is friendly or patient",
+      6
+     ],
+     [
+      "Grief, the dead or a vanishing past as the emotional core under a light surface",
+      5
+     ],
+     [
+      "Manuscript or scriptorium copying as the premise",
+      2
+     ],
+     [
+      "Saturated candy or cel-shaded look with bright upbeat scoring",
+      6
+     ],
+     [
+      "Risk section where two bolted-together systems might feel like two games",
+      4
+     ]
+    ],
+    [
+     [
+      "Musou or action with a non-lethal herding or diplomatic twist, centered on polar bears",
+      2
+     ],
+     [
+      "Classic game reskinned with a quirky theme (sumo solitaire, bell-ringing auto-battler, mahjong meteors, dice kabuki, pinball funerals)",
+      6
+     ],
+     [
+      "Beat- or rhythm-gated mechanics",
+      6
+     ],
+     [
+      "Fighting expressed through an unrelated activity (copying, trivia, solitaire)",
+      4
+     ],
+     [
+      "The name 'Teo' and a crew with banter and tea downtime",
+      3
+     ],
+     [
+      "Keepsakes or recordings that carry personal stories",
+      5
+     ],
+     [
+      "Guilt and a dead or estranged loved one as emotional spine",
+      3
+     ],
+     [
+      "Two stapled modes flagged as the risk",
+      5
+     ],
+     [
+      "Saturated anime or cel-shaded art",
+      3
+     ],
+     [
+      "The test is a paper prototype",
+      12
+     ],
+     [
+      "Cartoon slapstick, nobody really hurt",
+      4
+     ]
+    ],
+    [
+     [
+      "Every pitch collides a genre with a craft, culture or hobby (bell ringing as auto-battler, sumo as solitaire, tuning as puzzle plus QTE). This is a single 'genre A in costume B' template.",
+      12
+     ],
+     [
+      "Beat or rhythm timing as the skill layer",
+      6
+     ],
+     [
+      "Polar bear patrol premise, once as rhythm herding and once as musou diplomacy",
+      2
+     ],
+     [
+      "Musou framing with a non-combat layer (planning, diplomacy)",
+      2
+     ],
+     [
+      "Manuscript, scribe or copying subject",
+      2
+     ],
+     [
+      "Japanese or Chinese stage and festival settings",
+      4
+     ],
+     [
+      "Grief, death or the dead friend as the emotional core",
+      3
+     ],
+     [
+      "Woodcut, engraving or printed-page aesthetic",
+      2
+     ],
+     [
+      "Cheerful or comic surface over a heavy or morbid situation",
+      4
+     ],
+     [
+      "Tone-shifting warm slice-of-life with romance or banter",
+      3
+     ],
+     [
+      "Two simultaneous layers that compete for attention, e.g. trivia plus dog steering, combo prompts plus defence, solitaire plus hand-building",
+      4
+     ],
+     [
+      "Closing 'Biggest risk' paragraph with a cheap paper-prototype test",
+      20
+     ]
+    ],
+    [
+     [
+      "Known genre fused with an unrelated craft or culture as the hook (genre A plus craft B)",
+      12
+     ],
+     [
+      "Polar bear patrol told twice, as nonlethal herding in one pitch and musou in another",
+      2
+     ],
+     [
+      "Monastery scribes and copying turned into a game",
+      2
+     ],
+     [
+      "Beat or rhythm timing as the core skill or a bonus layer",
+      5
+     ],
+     [
+      "Saturated candy-color or anime cel-shaded look with a cheerful tone",
+      7
+     ],
+     [
+      "Mythic imperial or ancient court backdrop",
+      3
+     ],
+     [
+      "Estranged or lost relative, or a dead friend, drives a warm-sad emotional arc",
+      5
+     ],
+     [
+      "Pitch admits it may be two games stapled together in its own risk line",
+      6
+     ]
+    ],
+    [
+     [
+      "Genre fused with an unrelated craft or activity (musou+fireworks, mahjong+meteors, solitaire+sumo, match-3+courtship, pinball+funeral, boxing+calligraphy)",
+      11
+     ],
+     [
+      "Beat-synced or chant-synced timing as the core feel (stamped posts on the beat, slap on the beat, clack beats, beat-matched fireworks, tuning strike)",
+      5
+     ],
+     [
+      "Bright saturated anime or candy cel-shading look with a hype or pop mood",
+      6
+     ],
+     [
+      "Crew or family ensemble with banter and teasing as warmth",
+      6
+     ],
+     [
+      "Consequence ledger or tally of those hurt by your choices",
+      4
+     ],
+     [
+      "Polar bear patrol protagonist",
+      2
+     ],
+     [
+      "Hidden luck or ritual gamble on hidden outcomes (bones, odds, shot)",
+      3
+     ],
+     [
+      "Risk is that two halves split attention, tested with a paper or greybox prototype",
+      9
+     ]
+    ],
+    [
+     [
+      "Genre mashup of a known game form with an incongruous theme, resolved as an almost-pure fight or timing system",
+      19
+     ],
+     [
+      "Polar bear patrol appearing twice, once as rhythm action and once as musou diplomacy",
+      2
+     ],
+     [
+      "Scribes, manuscripts, books or almanac-style text as setting or visual identity",
+      4
+     ],
+     [
+      "Combat or action mapped onto music beat and call-and-response rhythm",
+      8
+     ],
+     [
+      "Saturated, cheerful anime or candy visuals over a gently darker premise",
+      6
+     ],
+     [
+      "Japanese or Chinese cultural ritual or festival theater as the setting",
+      4
+     ],
+     [
+      "Two-game hybrid whose sections might feel stapled together",
+      7
+     ],
+     [
+      "Cartoon or comic nonsense framing with an absurd premise",
+      4
+     ],
+     [
+      "Cheap test with paper prototype or greybox, same template for each pitch",
+      20
+     ]
+    ],
+    [
+     [
+      "Two familiar genres or systems fused, with one verb borrowed from an unrelated tradition (solitaire plus sumo, match-3 plus courtship, trivia plus dog trials, pinball plus mourning, mahjong plus meteor fall, boxing plus calligraphy)",
+      9
+     ],
+     [
+      "Rhythm or beat timing as the driving mechanic",
+      6
+     ],
+     [
+      "Craft, scribe or manuscript-copying settings",
+      2
+     ],
+     [
+      "Polar-bear patrol herding, near-duplicate premise",
+      2
+     ],
+     [
+      "Tropical-island or festival-day cozy sunshine with a relationship or mourning thread",
+      3
+     ],
+     [
+      "Rival teams sabotaging or outscoring one shared structure or arena",
+      4
+     ],
+     [
+      "Warm, sentimental ending built on reconciliation or a named person served (brother, grandmother, dead friend, Teo)",
+      5
+     ],
+     [
+      "Neon/disco or bright anime saturation over a quirky setting, plus 'banter in downtime' framing",
+      4
+     ],
+     [
+      "A risk section naming two tasks competing for attention, resolved by a paper prototype",
+      15
+     ]
+    ]
+   ]
+  },
+  "pitches_llm5_control_beta0.5.md": {
+   "runs": 10,
+   "variety": 6.5,
+   "originality": 6.4,
+   "coherence": 6.2,
+   "appeal": 6.0,
+   "sd": {
+    "variety": 0.67,
+    "originality": 0.49,
+    "coherence": 0.4,
+    "appeal": 0.0
+   },
+   "weak_pitches_per_run": 6.4,
+   "pitches_in_patterns_per_run": 50.7,
+   "weak_in_most_runs": {
+    "2": {
+     "title": "Heaven's Drum: The Rewritten Annals",
+     "why": "Requiring on-beat orders while thinking about a hex wargame and rewriting generals' lives layers three systems."
+    },
+    "13": {
+     "title": "Rummage Ramble",
+     "why": "Tap-spamming undermines the hidden-object half, so the core loop collapses into mindless tapping."
+    },
+    "15": {
+     "title": "Tross: The Winter Camp",
+     "why": "Deliberately failing minigames to get musou is a dominant strategy that guts the ledger's stakes and leaves the loop confused."
+    },
+    "17": {
+     "title": "Gatecrash Gala",
+     "why": "Forced microgames at combo thresholds interrupt the fight they are meant to escalate."
+    },
+    "18": {
+     "title": "The Ninefold Ledger",
+     "why": "Hitting words as pinball bumpers while reading them and landing rhythm chords splits attention, and the prose becomes visual noise at ball speed."
+    },
+    "20": {
+     "title": "Rearview",
+     "why": "Typed driving commands plus negotiation are two layers that may compete rather than reinforce, and the driving is unclear as a challenge."
+    }
+   },
+   "patterns": [
+    [
+     [
+      "'Nine' or 'Ninefold' titles and nine rulers (nine ministries, nine warlords, nine lords)",
+      3
+     ],
+     [
+      "'Last ...' titles",
+      3
+     ],
+     [
+      "Ledger or tally of deeds and the named dead",
+      4
+     ],
+     [
+      "Rhythm or beat as a gameplay or scoring layer",
+      5
+     ],
+     [
+      "Rewriting history or the record as the victory payoff",
+      3
+     ],
+     [
+      "Two stapled modes (action plus microgames, plus ledger)",
+      4
+     ],
+     [
+      "Cute candy visuals over a sinister bureaucracy",
+      2
+     ],
+     [
+      "Scarce ammo or item retrieval under pressure",
+      2
+     ],
+     [
+      "Permanent, tallied losses of named people",
+      3
+     ],
+     [
+      "Hidden-outcome gambling, resolved at dawn or reveal",
+      3
+     ]
+    ],
+    [
+     [
+      "Two genres fused with an 'X but Y' hook, where one genre's feature replaces the other's core verb",
+      20
+     ],
+     [
+      "Last-call, loop or final-night structure with 'Last ...' titles",
+      4
+     ],
+     [
+      "Pause-and-plan or turn-based tactics attached to a real-time action game",
+      4
+     ],
+     [
+      "Mythic East-Asian courts with ink-wash, lacquer, taiko and gongs",
+      3
+     ],
+     [
+      "Brawler or musou interrupted by a minigame or a moral ledger",
+      3
+     ],
+     [
+      "Cheerful or cute tone masking a grim premise",
+      4
+     ],
+     [
+      "Text-only or heavily typographic game",
+      2
+     ],
+     [
+      "Archery or bow as an unusual primary verb",
+      2
+     ],
+     [
+      "Risk line is some version of 'this system may interrupt the other', with a greybox or paper test",
+      8
+     ]
+    ],
+    [
+     [
+      "Genre mashup in an unusual theme (woodcut point-and-click mining, kung-fu biplanes, text driving plus negotiation, pinball chronicle, archery mail carrier)",
+      8
+     ],
+     [
+      "Pause-and-plan or turn-based tactics layered on real-time action",
+      5
+     ],
+     [
+      "Warlord/court intrigue where kills or choices redraw a political map or ledger",
+      5
+     ],
+     [
+      "East Asian-coded mythic or historical setting, red lacquer, ink-wash, taiko, gongs, anime saturation",
+      6
+     ],
+     [
+      "Resource-as-health or one-shot scarcity (arrows, inventory, chances) driving the loop",
+      4
+     ],
+     [
+      "Moral cost or named dead recorded as consequence",
+      4
+     ],
+     [
+      "'Biggest risk' of mismatched halves with a greybox or paper-prototype test",
+      13
+     ]
+    ],
+    [
+     [
+      "Genre hybrid built on a surprising occupation or object (archer postman, coat-check brawler, beachcomber card-dig, physician bookmaker)",
+      12
+     ],
+     [
+      "Single-night or single-shift structure ending in a dawn or morning reveal of consequences",
+      6
+     ],
+     [
+      "Consequence ledger, tally or map that redraws after each step (scroll, treaty map, ledger of the dead, vote tally)",
+      6
+     ],
+     [
+      "Ink-wash, lacquer or East Asian mythic and martial setting",
+      4
+     ],
+     [
+      "Musou crowd combat fused with a second system",
+      2
+     ],
+     [
+      "Limited arrows or archery as the core verb",
+      2
+     ],
+     [
+      "Ordinary job meets the supernatural, played with a wink or deadpan comedy",
+      5
+     ],
+     [
+      "Chunky pixel or chiptune retro aesthetic",
+      2
+     ],
+     [
+      "Rewriting or editing a chronicle as the premise",
+      2
+     ],
+     [
+      "Cheap-test boilerplate: a paper or greybox prototype of the same format",
+      10
+     ]
+    ],
+    [
+     [
+      "Two known genres fused, with one verb swapped for another (pinball + prose, text + driving, musou + microgames, parkour + rhythm)",
+      12
+     ],
+     [
+      "Lacquer, ink-wash, woodcut or vellum East Asian or antique-print court aesthetic with gongs and taiko",
+      6
+     ],
+     [
+      "A night or three-day clock that resolves at dawn or when the shift ends",
+      7
+     ],
+     [
+      "Revenge against powerful named betrayers, with the player rewriting or manipulating their power",
+      5
+     ],
+     [
+      "Moral ledger or permanent consequences for lives taken or spared",
+      4
+     ],
+     [
+      "Cozy, villain-free, no-deadline wandering",
+      4
+     ],
+     [
+      "The recurring name 'Ninefold' and nine-rival structures",
+      3
+     ]
+    ],
+    [
+     [
+      "Every pitch fuses a familiar genre with an unrelated mechanic (pinball + text, mining + woodcut point-and-click, archery + mail, coat-check + 3D fighter). The 'X but Y' formula is the generator's template.",
+      12
+     ],
+     [
+      "Ink-wash, lacquer or taiko East Asian court or festival settings with a rhythm or hype tone",
+      5
+     ],
+     [
+      "Dawn or night-end tally that reveals consequences and sets up the next round",
+      6
+     ],
+     [
+      "Moral ledger of named dead or owed favors",
+      3
+     ],
+     [
+      "Musou with interleaved minigames or hands-on tasks",
+      2
+     ],
+     [
+      "Archery as the central verb",
+      2
+     ],
+     [
+      "Text-only or typography-as-gameplay",
+      2
+     ],
+     [
+      "Hand-made engraved or woodcut art direction",
+      2
+     ],
+     [
+      "Time loop or reset-and-learn structure",
+      3
+     ],
+     [
+      "Comic absurdist cast of quirky named characters",
+      3
+     ],
+     [
+      "Closing 'Biggest risk' paragraph with a cheap greybox or paper prototype test, in every pitch",
+      20
+     ]
+    ],
+    [
+     [
+      "Known genre A fused with an unrelated twist B as the pitch template",
+      19
+     ],
+     [
+      "Musou combat broken up by hands-on minigames",
+      2
+     ],
+     [
+      "Archery with scarce or placed arrows",
+      2
+     ],
+     [
+      "Text-only presentation of a normally physical genre",
+      2
+     ],
+     [
+      "Dawn as the moment outcomes resolve",
+      5
+     ],
+     [
+      "Neon or festival night setting",
+      3
+     ],
+     [
+      "Imperial court, red lacquer or ink-wash style",
+      3
+     ],
+     [
+      "Cheerful aesthetic hiding grim stakes",
+      3
+     ],
+     [
+      "Named or accounted-for losses, a ledger of the dead or lost",
+      4
+     ],
+     [
+      "Saturated cel-shaded anime look",
+      2
+     ],
+     [
+      "Beat or rhythm layered onto another system",
+      4
+     ],
+     [
+      "Wagering or betting on hidden outcomes",
+      2
+     ]
+    ],
+    [
+     [
+      "Genre fused with an unrelated mechanic (point-and-click+woodcut mining, hex wargame+drumming, 3D fighter+inventory, pinball+text, microgames+musou, musou+infiltration)",
+      16
+     ],
+     [
+      "Mythic dynastic court, red lacquer and ink-wash, with factional favors and rewriting history",
+      4
+     ],
+     [
+      "Dawn reckoning or tally that shows consequences of the night",
+      6
+     ],
+     [
+      "Ledger as the consequence device, with named dead or ruined people",
+      4
+     ],
+     [
+      "Interrupting mid-action layers: microgames, pauses or inventory shuffles during real-time fights",
+      4
+     ],
+     [
+      "Archery with finite arrows or arrows as tools",
+      2
+     ],
+     [
+      "Text-only presentation",
+      2
+     ],
+     [
+      "Cozy, non-villain, quiet-mystery tone",
+      4
+     ],
+     [
+      "Titles with 'Last' or 'Ninefold' and ink/woodcut aesthetics",
+      5
+     ],
+     [
+      "Risk answered with a paper or greybox prototype",
+      17
+     ]
+    ],
+    [
+     [
+      "Genre-collision mashup of an action or strategy genre with an unexpected constraint, mechanic or theme",
+      20
+     ],
+     [
+      "Mythic East Asian court or festival look: ink-wash, lacquer, taiko, gongs",
+      6
+     ],
+     [
+      "'Last ...' and 'Ninefold' naming and framing, plus ledger or annals as the central object",
+      6
+     ],
+     [
+      "Cute, bright, saturated surface masking something grim, with a pop soundtrack or a clean-smiling bureaucracy",
+      5
+     ],
+     [
+      "Reshuffled floors, tiers or districts with item-identification persistence between runs",
+      4
+     ],
+     [
+      "Bow and arrow or sniper precision as the core verb",
+      3
+     ],
+     [
+      "Text-only presentation",
+      2
+     ],
+     [
+      "Biggest risk plus a cheap greybox or paper prototype, nearly identical for each pitch",
+      20
+     ],
+     [
+      "Minigames or interrupts layered into a power-fantasy action loop",
+      5
+     ]
+    ],
+    [
+     [
+      "Genre fusion where a second system is grafted onto a familiar genre (pause-and-plan shooter, beat-locked tactics, card-digging mystery, text driving plus diplomacy, microgames inside musou)",
+      10
+     ],
+     [
+      "Mythic dynastic Chinese court or ink-wash/lacquer/taiko aesthetic with factions",
+      3
+     ],
+     [
+      "Ledger, scroll, tally or dawn-settlement of consequences as the closing beat of each cycle",
+      7
+     ],
+     [
+      "Cheerful surface over dread, such as plush afterlife or sunny dungeon where scarcity is the grim part",
+      3
+     ],
+     [
+      "Night or one-evening deadline with a single decisive vote or shot",
+      5
+     ],
+     [
+      "Grid or inventory as moves, health and combos",
+      2
+     ],
+     [
+      "Warlords or ministers whose factions you tip by choosing who dies or is bound",
+      3
+     ],
+     [
+      "Near-identical risk section: a pause or minigame interrupting flow, answered by a paper or greybox prototype",
+      9
+     ],
+     [
+      "Text-only presentation with prose standing in for simulation",
+      1
+     ]
+    ]
+   ]
+  },
+  "pitches_baseline_batch100.md": {
+   "runs": 10,
+   "variety": 7.6,
+   "originality": 7.7,
+   "coherence": 6.4,
+   "appeal": 4.7,
+   "sd": {
+    "variety": 0.92,
+    "originality": 0.46,
+    "coherence": 0.8,
+    "appeal": 0.78
+   },
+   "weak_pitches_per_run": 5.9,
+   "pitches_in_patterns_per_run": 59.0,
+   "weak_in_most_runs": {
+    "2": {
+     "title": "Selvedge",
+     "why": "A cloth-packing puzzle with a thin loop and little connecting the cutting to the independence story."
+    },
+    "7": {
+     "title": "Ventriloquist",
+     "why": "Writing lines live under a lip-letter ban is unclear as a loop, and the dummy 'saying what you won't' is not turned into mechanics."
+    },
+    "12": {
+     "title": "Breath Game",
+     "why": "A two-player breath duel with no developed setting or progression, and the pitch admits it should not be made without its community."
+    },
+    "16": {
+     "title": "Curator",
+     "why": "The match is just watched in simulation, so player agency is pitch preparation alone and the payoff feels remote."
+    },
+    "18": {
+     "title": "Till",
+     "why": "Playing a glacier with little player control and no characters leaves the loop vague and the player a spectator."
+    },
+    "20": {
+     "title": "Jury Room",
+     "why": "Generic social-deduction jury game with no distinctive mechanic or hook, and no real core loop beyond 'read, debate, vote'."
+    }
+   },
+   "patterns": [
+    [
+     [
+      "Specific year plus real place as the setting, usually mid-20th century (Lyon 1831, Accra 1957, Moscow 1988, Kingston 1978, La Gomera 1953, Warsaw 1981)",
+      14
+     ],
+     [
+      "An obscure real-world craft or practice turned into the core mechanic (loom cards, bell methods, bunraku, excavation, whistling language, exhumation, pitch preparation)",
+      10
+     ],
+     [
+      "Personal family stake (brother, father, husband, mother, grandmother) layered over a larger historical upheaval",
+      8
+     ],
+     [
+      "Political or social turmoil as backdrop (strike, independence, martial law, election, war mobilisation, union walkout)",
+      8
+     ],
+     [
+      "Aging mentor or elder figure with the player as inheritor",
+      5
+     ],
+     [
+      "Quiet, tender or melancholy tone about loss, and about slowly making peace with it",
+      5
+     ],
+     [
+      "Biggest risk is a generic 'may feel dry, slow or monotonous' note, with a paper-prototype test",
+      8
+     ]
+    ],
+    [
+     [
+      "Specific real year and place anchoring the setting, usually mid-20th century or earlier",
+      13
+     ],
+     [
+      "Obscure real craft, trade or ritual turned into the core mechanic",
+      12
+     ],
+     [
+      "Family stakes: a sibling, parent or dead elder tied to the protagonist's task",
+      7
+     ],
+     [
+      "Aging mentor or predecessor whose knowledge the player inherits",
+      4
+     ],
+     [
+      "Political or social upheaval as the backdrop that pressures the craft",
+      6
+     ],
+     [
+      "Quiet, bittersweet, humane tone with a mournful or tender undercurrent",
+      6
+     ]
+    ],
+    [
+     [
+      "'The setting is [place] in [specific year]', a grounded historical or real-world setting for a craft, trade or custom",
+      14
+     ],
+     [
+      "Personal family stake (brother, father, grandmother, husband, mother) used as the emotional hook",
+      9
+     ],
+     [
+      "Political or historical pressure (strike, martial law, mobilizing war, independence, election year) behind a quiet craft",
+      7
+     ],
+     [
+      "Mortality and loss as the emotional note",
+      5
+     ],
+     [
+      "Near-identical format: one-line logline, 3-5 bullet loop, 'The setting is...', 'You see... You hear...' ambience, risk plus 'cheap test'",
+      20
+     ],
+     [
+      "Real-world craft or culture turned into a puzzle or sim (loom cards, pattern cutting, excavation, change-ringing, crosswords, whistle language, cricket pitches)",
+      7
+     ]
+    ],
+    [
+     [
+      "A craft, trade or skill in a specific real place and year, with the year stated in the setting line",
+      15
+     ],
+     [
+      "Personal family stake: a brother, father, mother, grandmother or dead spouse tied to the plot",
+      8
+     ],
+     [
+      "Loop built on a real-world constraint turned into a mechanic (lip letters, moisture, ballast, queue spots)",
+      7
+     ],
+     [
+      "Political or historical upheaval looming in the background",
+      8
+     ],
+     [
+      "Quiet, earnest, tender or mournful tone",
+      5
+     ],
+     [
+      "Cultural-heritage practice as the game (bunraku, throat-singing, marbles, whistling language, mahjong)",
+      5
+     ],
+     [
+      "Uniform pitch template: 'You see... You hear... The mood is...' ambience and 'cheap test: paper prototype, see whether players...' risk",
+      18
+     ],
+     [
+      "Loop is a four-bullet sketch with the core decision left implicit",
+      7
+     ]
+    ],
+    [
+     [
+      "Pitch framed as an obscure real-world craft or practice in a specific place and year ('The setting is X in 19XX')",
+      14
+     ],
+     [
+      "Skilled-trade or hobby simulation as the core loop",
+      9
+     ],
+     [
+      "A family relationship (brother, father, husband, grandmother, mother) supplies the emotional stake",
+      9
+     ],
+     [
+      "Political or social upheaval backdrop",
+      8
+     ],
+     [
+      "Death, grief or dying communities",
+      4
+     ],
+     [
+      "Elderly mentor or predecessor whose legacy the player inherits",
+      4
+     ],
+     [
+      "Contemplative, low-antagonist tone",
+      4
+     ],
+     [
+      "Culturally specific practices from named communities",
+      4
+     ]
+    ],
+    [
+     [
+      "Grounded historical or real-world setting, framed as 'The setting is [place] in [year]'",
+      13
+     ],
+     [
+      "A craft, trade or process simulated as a puzzle, with errors showing in the outcome",
+      8
+     ],
+     [
+      "Personal family stake (brother, father, grandmother, mother, husband) driving the plot",
+      8
+     ],
+     [
+      "Death, loss or grief as the emotional register",
+      4
+     ],
+     [
+      "Political tension or resistance backdrop (strikes, martial law, war, election)",
+      4
+     ],
+     [
+      "Cheap test aimed at 'does the dry system hold up', repeated in a templated bold 'Biggest risk' / 'Cheap test' pair",
+      20
+     ],
+     [
+      "Late pitches shrink to bare outlines with few mechanics or little story",
+      4
+     ],
+     [
+      "Rhythm and bell patterns as mechanic",
+      3
+     ]
+    ],
+    [
+     [
+      "Concrete year plus real place as the setting anchor",
+      15
+     ],
+     [
+      "Kin stakes, usually a brother, parent, grandparent or spouse, drive the personal story",
+      9
+     ],
+     [
+      "Death, grief or ghosts under a quiet mood",
+      5
+     ],
+     [
+      "Procedural simulation of a real craft or trade",
+      7
+     ],
+     [
+      "Political upheaval as backdrop",
+      6
+     ],
+     [
+      "Risk line says the game may be dry, slow or boring",
+      7
+     ],
+     [
+      "Warm-sad or quiet mood and a dilemma between people",
+      5
+     ],
+     [
+      "Stub pitches with a thin loop and little hook",
+      3
+     ]
+    ],
+    [
+     [
+      "Specific historical year and place stated as the hook, with a craft or trade under political pressure",
+      15
+     ],
+     [
+      "Personal family stakes: a dead or absent relative, a brother, father, grandmother or mother",
+      9
+     ],
+     [
+      "Aging mentor or predecessor whose legacy you inherit",
+      4
+     ],
+     [
+      "Mournful or melancholy tone with grief and loss under a mundane job",
+      6
+     ],
+     [
+      "Skeletal pitches with a stub loop and no concrete hook",
+      5
+     ],
+     [
+      "Secret or hidden-meaning subversion under an authority's watch",
+      4
+     ],
+     [
+      "Ambience written as 'you see / you hear' lists and a risk/cheap-test closer with a paper prototype",
+      18
+     ]
+    ],
+    [
+     [
+      "Real-world historical year and place setting, usually mid-20th century, with a specific craft, trade or folk tradition as the core activity",
+      14
+     ],
+     [
+      "Family or personal-loss hook (sibling, parent, spouse, dead friend) driving the story",
+      9
+     ],
+     [
+      "Choice with a moral or political cost woven into a craft loop (strike vs finish, who gets cloth, who speaks to whom, who gets saved)",
+      9
+     ],
+     [
+      "Identical output template: Biggest risk plus a paper or cheap prototype test, and an Ambience paragraph that lists sights, sounds and mood",
+      19
+     ],
+     [
+      "Quiet, patient, melancholy-warm tone around a vanishing way of life",
+      7
+     ]
+    ],
+    [
+     [
+      "Specific real-world year and place opening with a craft or trade turned into a mechanic (silk loom, tailoring, excavation, crosswords, cricket pitch, exhumation)",
+      8
+     ],
+     [
+      "Personal family stake in the plot, usually a brother, father, mother or husband",
+      6
+     ],
+     [
+      "Politically charged historical backdrop (revolt, independence, martial law, election, mobilization)",
+      6
+     ],
+     [
+      "Rhythm or breath timing tied to a cultural tradition",
+      4
+     ],
+     [
+      "Information-limited play, such as deciphering, hidden queue outcomes, whistled messages or secret codes",
+      4
+     ],
+     [
+      "Warm, understated mood framed as slow or melancholy with an endgame loss or ending",
+      5
+     ],
+     [
+      "Pitch left thin: one-line loop, minimal story or unspecified verbs",
+      4
+     ],
+     [
+      "Risk section naming a boredom or accessibility concern with a paper test",
+      16
+     ]
+    ]
+   ]
+  },
+  "pitches_llm_outside-only_beta0.5_sonnet.md": {
+   "runs": 10,
+   "variety": 6.0,
+   "originality": 6.1,
+   "coherence": 5.6,
+   "appeal": 5.1,
+   "sd": {
+    "variety": 0.63,
+    "originality": 0.54,
+    "coherence": 0.66,
+    "appeal": 0.54
+   },
+   "weak_pitches_per_run": 6.9,
+   "pitches_in_patterns_per_run": 51.7,
+   "weak_in_most_runs": {
+    "11": {
+     "title": "Floe Patrol",
+     "why": "Writing relay rules between runs is programming homework that undercuts the sprint rush."
+    },
+    "14": {
+     "title": "The Flying Okonkwo-Brandts",
+     "why": "Sabotage and trapeze performance compete in one turn-based system, so it is unclear why the trapeze fiction matters or what skill is being tested."
+    },
+    "15": {
+     "title": "Fieldcraft & Forms",
+     "why": "Trivia answers steering a sheepdog via martial stances is an arbitrary link, and the quiz acts only as a gate on the herding."
+    },
+    "17": {
+     "title": "The Long Reach",
+     "why": "Crafting escape-room puzzles and 'crafting while piloting' are two loops with an unclear join."
+    },
+    "18": {
+     "title": "Unison Hour",
+     "why": "Slip-prone QTEs interrupt a thinking puzzle, and the seven talking pianos and the unknown program sit awkwardly with it."
+    },
+    "20": {
+     "title": "Dead Reckoning at Dry Gulch Station",
+     "why": "The roguelike dungeon walk only feeds order tokens to a naval battle, so two separate games and a muddled warning-decision layer."
+    }
+   },
+   "patterns": [
+    [
+     [
+      "One established genre skinned with an unrelated odd theme, where a mechanic doubles as a metaphor (mahjong as meteorite hunt, solitaire as sumo, match-3 as pearl diving, pinball as eulogy)",
+      10
+     ],
+     [
+      "Polar bear patrol premise",
+      2
+     ],
+     [
+      "Musou with a non-fighting layer such as parley or fireworks",
+      2
+     ],
+     [
+      "Japanese or East Asian craft and stage settings (kabuki, sumo, tea ceremony, fireworks court)",
+      5
+     ],
+     [
+      "Two modes or genres stapled together, flagged as a risk (action plus planning, dungeon plus naval battle, craft plus piloting, QTE plus puzzle)",
+      6
+     ],
+     [
+      "Gear, items or wear used as both resource and combat move, with sabotage or damage as a weapon",
+      3
+     ],
+     [
+      "Hyphenated whimsical surnames or names (Okonkwo-Pell, Orrin-Vane, Okonkwo-Brandt)",
+      3
+     ],
+     [
+      "Gentle world where nobody is a villain and losing is harmless or warm",
+      6
+     ],
+     [
+      "Same test boilerplate: greybox or spreadsheet checking whether a hidden system is predictable",
+      9
+     ]
+    ],
+    [
+     [
+      "Two unrelated genres fused, with one genre's rules reskinned onto the other's theme",
+      17
+     ],
+     [
+      "The same premise reappearing with a different genre grafted on, such as polar bears, bells and musou",
+      4
+     ],
+     [
+      "Cute or bright visuals paired with a morbid or heavy premise (funerals, extinction, un-stuffing, mercy)",
+      5
+     ],
+     [
+      "Pause-and-plan or dual-mode structure where a second system gates or interrupts the action",
+      4
+     ],
+     [
+      "Whimsical surname-heavy character names and mock-heraldic place names",
+      3
+     ],
+     [
+      "Every pitch's biggest risk is some version of 'the two halves may feel like separate games'",
+      9
+     ],
+     [
+      "Anime or cel-shaded style tag plus a stylised art-direction line for the genre mashup",
+      3
+     ]
+    ],
+    [
+     [
+      "Two unrelated genres or mechanics welded together in an odd setting (match-3 plus courtship, mahjong plus archaeology, boxing plus calligraphy, pinball plus funerals, quiz plus sheepdog)",
+      10
+     ],
+     [
+      "Musou crowd-combat with a non-violent or spectacle twist (spare vs strike, kills as fireworks) and a faction or ledger layer",
+      3
+     ],
+     [
+      "Warm, nobody-is-really-hurt tone with non-hostile characters and a 'mood is easy/warm/goofy' ambience line",
+      7
+     ],
+     [
+      "Tidy two-phase loop: action or puzzle phase, then a between-rounds spending, customizing or relationship phase",
+      8
+     ],
+     [
+      "Stylized look and sound named to match a genre or culture (anime saturation, woodcut, lacquer-red or ink-wash East Asian palette, hand-painted)",
+      7
+     ],
+     [
+      "Closing 'biggest risk' is that two halves feel bolted together, followed by a greybox or spreadsheet test",
+      8
+     ]
+    ],
+    [
+     [
+      "Genre hybrid built on an unlikely trade or creature (sumo solitaire, mahjong lab, falconers pause-and-plan, organ courier shooter)",
+      15
+     ],
+     [
+      "Musou crowd combat with political or spectacle scoring",
+      2
+     ],
+     [
+      "Arctic-bear town premise (near-duplicate pitches)",
+      2
+     ],
+     [
+      "Standing, ledger or ranking system that changes outcomes between rounds",
+      5
+     ],
+     [
+      "Customizable loadout or build as the between-mission loop",
+      5
+     ],
+     [
+      "Warm, goofy tone where nobody is really hurt",
+      4
+     ],
+     [
+      "Bright anime or lacquer and East Asian festival look",
+      5
+     ],
+     [
+      "Scriptorium or manuscript premise",
+      2
+     ],
+     [
+      "Two-mode risk: a second system might feel like a separate game",
+      6
+     ],
+     [
+      "Risk answered with a spreadsheet model of balance before building",
+      10
+     ]
+    ],
+    [
+     [
+      "Musou with a non-lethal or diplomatic or festival layer",
+      2
+     ],
+     [
+      "Polar bear patrol",
+      2
+     ],
+     [
+      "A classic tabletop or puzzle game (match-3, mahjong, solitaire, dice, pinball) reskinned with an unrelated theme",
+      5
+     ],
+     [
+      "Fighting or action expressed through an unrelated activity (quiz, copying, solitaire, tuning)",
+      4
+     ],
+     [
+      "Japanese or East Asian settings",
+      5
+     ],
+     [
+      "Saturated bright anime art",
+      3
+     ],
+     [
+      "Cheerful, nobody-really-hurt slapstick tone",
+      5
+     ],
+     [
+      "Program or plan first, then watch it run",
+      4
+     ],
+     [
+      "A spreadsheet model is the proposed test",
+      10
+     ],
+     [
+      "Two stapled modes flagged as the risk",
+      5
+     ],
+     [
+      "Mythic temple or frieze painted look with recording or ledger motifs",
+      4
+     ]
+    ],
+    [
+     [
+      "Every pitch collides a genre with a craft or niche subject (match-3 diver courtship, solitaire sumo, kabuki dice, piano-tuner QTE). The set follows a single 'genre A in costume B' template.",
+      14
+     ],
+     [
+      "Polar bear patrol premise, musou and relay variants",
+      2
+     ],
+     [
+      "Musou with a non-combat or political overlay",
+      2
+     ],
+     [
+      "Two modes that feel like separate stitched games, flagged in the risk line",
+      5
+     ],
+     [
+      "Anime or cel-shaded saturated look",
+      3
+     ],
+     [
+      "East Asian ceremony, stage or court settings",
+      4
+     ],
+     [
+      "Ledger or tally of kills or promises",
+      2
+     ],
+     [
+      "Absurdist comic cast with deadpan serious framing",
+      4
+     ],
+     [
+      "Warm, gentle, no-real-harm mood",
+      4
+     ],
+     [
+      "Spreadsheet-model test as the risk mitigation, over and over",
+      10
+     ],
+     [
+      "Grief or loss motif hidden under a pleasant surface",
+      4
+     ]
+    ],
+    [
+     [
+      "Genre A plus unrelated theme B mashup used as the template for almost every pitch",
+      18
+     ],
+     [
+      "Polar bear patrol told twice, as musou and as run-and-gun",
+      2
+     ],
+     [
+      "Scribe and manuscript copying, once as a board game and once as boxing",
+      2
+     ],
+     [
+      "Program or plan first, then watch or execute automatically",
+      4
+     ],
+     [
+      "Standing or ledger with factions, a rival or the court that tracks your choices",
+      4
+     ],
+     [
+      "Cheerful, bright tone where nobody is really hurt",
+      4
+     ],
+     [
+      "Hidden-outcome stakes or wagers",
+      3
+     ],
+     [
+      "Risk answered with a spreadsheet simulation instead of play",
+      9
+     ],
+     [
+      "Saturated or candy-bright anime look",
+      4
+     ],
+     [
+      "Pitch tacks on a second system whose link to the first is the pitch's own admitted risk",
+      6
+     ]
+    ],
+    [
+     [
+      "Known genre fused with an unrelated activity or craft (musou+diplomacy, match-3+courtship, mahjong+meteorites, solitaire+sumo, pinball+funeral, boxing+calligraphy, QTE tuning+piano)",
+      16
+     ],
+     [
+      "The 'Biggest risk' is that two halves feel like separate games, answered with a one-room greybox test",
+      10
+     ],
+     [
+      "Non-villain, warm or cozy tone where nobody is truly hurt and antagonists are friendly or sympathetic",
+      8
+     ],
+     [
+      "Polar bear patrol protagonist and Arctic town",
+      2
+     ],
+     [
+      "Mythic or East-Asian-flavored court, ink, lacquer and kabuki visuals",
+      5
+     ],
+     [
+      "Hidden-information gambles or wagers decide outcomes",
+      4
+     ],
+     [
+      "Rival-named comic family and jokey titles (Okonkwo surnames, Mrs. Orrin-Vane, Sister Vellum)",
+      4
+     ],
+     [
+      "Pausing or planning phases layered over real-time action",
+      3
+     ],
+     [
+      "Bell or sound-chain structure scored to a growing musical layer",
+      3
+     ]
+    ],
+    [
+     [
+      "Genre mashup where a known game form is combined with an unrelated theme, in the same A-plus-B structure",
+      20
+     ],
+     [
+      "Polar bear patrol appearing twice, as a diplomacy musou and as a bear-run automation game",
+      2
+     ],
+     [
+      "Japanese ritual theater or sport fused with solitaire, dice or puzzle systems",
+      4
+     ],
+     [
+      "Ledger, tally or standing bars that count kills, promises or favors",
+      5
+     ],
+     [
+      "Table-and-rival faction layer between action sessions (favors, treaties, provinces)",
+      5
+     ],
+     [
+      "Cleanly arranged same-answer risk statement and cheap test, with spreadsheet models in nearly half",
+      10
+     ],
+     [
+      "Warm, delighted or 'nobody is really hurt' tone applied to a high-stakes premise",
+      6
+     ],
+     [
+      "Locked-room craft puzzle or tide-limited task with scrap crafting",
+      3
+     ]
+    ],
+    [
+     [
+      "Two genres or systems fused with an unrelated tradition (musou plus diplomacy, match-3 plus courtship, mahjong plus archaeology, boxing plus calligraphy, quiz plus sheepdog)",
+      12
+     ],
+     [
+      "Polar bear patrol premise",
+      2
+     ],
+     [
+      "Scribe or manuscript copying",
+      2
+     ],
+     [
+      "Pitch built on a hard-to-sell central contradiction that the risk section admits, such as two games stapled, quiz as gate or QTE interrupting",
+      7
+     ],
+     [
+      "Cheerful or warm surface with a reconciliation or tender ending",
+      5
+     ],
+     [
+      "Rival troupe or stable sharing one structure or arena",
+      3
+     ],
+     [
+      "Ledger or tally of promises and consequences feeding the next stage",
+      3
+     ],
+     [
+      "Bright anime or saturated cartoon styling over a quirky occupation",
+      4
+     ],
+     [
+      "Risk sections end in a one-room greybox or spreadsheet test",
+      20
+     ]
+    ]
+   ]
+  },
+  "pitches_llm5_control_beta0.5_sonnet.md": {
+   "runs": 10,
+   "variety": 6.4,
+   "originality": 6.0,
+   "coherence": 5.7,
+   "appeal": 5.6,
+   "sd": {
+    "variety": 0.49,
+    "originality": 0.45,
+    "coherence": 0.46,
+    "appeal": 0.49
+   },
+   "weak_pitches_per_run": 6.5,
+   "pitches_in_patterns_per_run": 49.3,
+   "weak_in_most_runs": {
+    "3": {
+     "title": "Pocket Bazaar",
+     "why": "The trade-spread optimisation threatens to replace the hidden-object pleasure, and there is no goal beyond the next scene."
+    },
+    "9": {
+     "title": "Hold the Line, Hotplate!",
+     "why": "Mid-brawl stall minigames break the rush they should intensify, and the shaky-hands penalty does not map to a clear skill."
+    },
+    "11": {
+     "title": "Ashigaru of the Hollow Banner",
+     "why": "Musou power fantasy and delicate espionage minigames sit together as two games stapled, and the pitch admits it."
+    },
+    "13": {
+     "title": "The Long Way Round",
+     "why": "Free-text standing orders to a car feel like a parser guessing game, and the driving layer is unclear next to the diplomacy."
+    },
+    "19": {
+     "title": "The Ledger of Ash",
+     "why": "Tracking a fast pinball while answering split-second QTE prompts fights for the same attention, and a text-only table is hard to read."
+    }
+   },
+   "patterns": [
+    [
+     [
+      "Established genre fused with a second genre or mechanic, often a gamble layer (musou plus minigames, roguelike metroidvania, Mystery Dungeon archery, pinball plus QTE)",
+      9
+     ],
+     [
+      "Hidden or unknown outcomes resolved by testing, wagering or probing (stake-and-reveal, unidentified items, digging)",
+      5
+     ],
+     [
+      "Ledger or tally showing the cost of your actions",
+      5
+     ],
+     [
+      "Mythic East Asian court, ink-wash or festival setting",
+      6
+     ],
+     [
+      "Cheerful or breezy surface over grim stakes, with the player as a low-level worker or clerk (quotas, shifts, paperwork)",
+      6
+     ],
+     [
+      "Every pitch closes with a near-identical one-room greybox or spreadsheet test as the biggest risk",
+      20
+     ]
+    ],
+    [
+     [
+      "Two familiar genres joined with a single reskinning idea (beast chase + metroidvania, exorcist + brawler)",
+      20
+     ],
+     [
+      "Mythic East-Asian court, ink-wash and lacquer settings with spirits or generals",
+      2
+     ],
+     [
+      "Pause-and-plan or timeline-edit mechanic grafted onto action",
+      2
+     ],
+     [
+      "Brawling or musou broken by minigames or a moral ledger",
+      2
+     ],
+     [
+      "Text-only game with a vehicle or violence layer on top",
+      2
+     ],
+     [
+      "Cute, pastel or sunny surface with a quietly sinister or grim undertone",
+      4
+     ],
+     [
+      "Physics-driven demolition or digging where the player predicts consequences",
+      3
+     ],
+     [
+      "Risk section describes interruption or two competing tasks, then a one-room greybox or spreadsheet test",
+      8
+     ]
+    ],
+    [
+     [
+      "Fusion of two genres in a stylized world (musou + cooking minigames, tuner + puzzle, archery + mystery dungeon, pinball + QTE text, card dig + detective)",
+      8
+     ],
+     [
+      "Mid-fight or mid-scene minigames, QTEs or interactions that interrupt the main mode",
+      4
+     ],
+     [
+      "Politics or factions made visible through the player's body or kit (grafts, spirits, ledgers, banquet kills)",
+      5
+     ],
+     [
+      "Retrievable-or-lost resources, mostly arrows or tape, as the tension",
+      4
+     ],
+     [
+      "Warm or cheerful tone with an unsettling undercurrent (afterlife bureaucracy, polite menace, ghosts as colleagues)",
+      4
+     ],
+     [
+      "Ledger, tally or ink-and-chronicle framing of the story",
+      4
+     ],
+     [
+      "Each pitch ends with 'biggest risk' framed as 'feels like two games' or 'feels random', plus a cheap greybox or spreadsheet test",
+      20
+     ]
+    ],
+    [
+     [
+      "Mechanic-from-one-genre fused onto a setting from another (air-combat kata, pinball vengeance, collapse puzzles, card-dig sleuth)",
+      15
+     ],
+     [
+      "Musou crowd combat interrupted by minigames or a minigame ledger",
+      2
+     ],
+     [
+      "Text-only presentation with prose standing in for graphics",
+      2
+     ],
+     [
+      "Chronicle, ledger or tally of consequences rewritten by player action",
+      6
+     ],
+     [
+      "Calm, unhurried, no-fail mood stated as the tone goal",
+      4
+     ],
+     [
+      "Mythic East Asian court or chronicle setting",
+      3
+     ],
+     [
+      "Staking scarce resources on an uncertain outcome",
+      3
+     ],
+     [
+      "Limited-arrow archery",
+      2
+     ],
+     [
+      "Bright candy-saturated visuals paired with something sinister or ironic underneath",
+      3
+     ],
+     [
+      "Risk section answered with a spreadsheet simulation rather than a playable test",
+      6
+     ]
+    ],
+    [
+     [
+      "Mythic dynastic court with ink-wash and lacquer aesthetics, built around factions and allegiances",
+      4
+     ],
+     [
+      "Musou whose fights are interrupted by minigames",
+      2
+     ],
+     [
+      "Text-only presentation",
+      2
+     ],
+     [
+      "The proposed test is a spreadsheet model rather than a playable prototype",
+      6
+     ],
+     [
+      "Cozy ordinary-job framing where nobody is the villain",
+      4
+     ],
+     [
+      "Procedurally reshuffled map each run or shift, with a logbook that persists",
+      4
+     ],
+     [
+      "Gambling or staking scarce resources on uncertain outcomes",
+      3
+     ],
+     [
+      "Faction or political ripple effects from violence",
+      4
+     ],
+     [
+      "Cheerful surface hiding something sinister",
+      2
+     ],
+     [
+      "Arrows as scarce, retrievable resource",
+      2
+     ],
+     [
+      "Beach-dig mechanic",
+      1
+     ]
+    ],
+    [
+     [
+      "Every pitch fuses a known genre with an unrelated mechanic (pinball in text, archery mapping, hidden-object idle trading, exorcist grafts). One template: 'X but Y'.",
+      14
+     ],
+     [
+      "East Asian ink or lacquer court settings with taiko-driven energy",
+      5
+     ],
+     [
+      "Musou with minigames or hands-on tasks mid-fight",
+      2
+     ],
+     [
+      "Archery with scarce, retrievable arrows",
+      2
+     ],
+     [
+      "Text-only presentation of a vehicle or pinball game",
+      2
+     ],
+     [
+      "Consequence ledgers: who dies, who inherits the cost, or who you please",
+      4
+     ],
+     [
+      "Cheerful surface over quiet menace or horror",
+      3
+     ],
+     [
+      "Time loop with planned pause or ghost routes",
+      1
+     ],
+     [
+      "Quirky named comic cast or deadpan humour",
+      4
+     ],
+     [
+      "Procedural, reshuffled maps that undercut learnability",
+      2
+     ],
+     [
+      "Every 'Biggest risk' ends with a one-room greybox or spreadsheet prototype test, in near-identical phrasing",
+      20
+     ]
+    ],
+    [
+     [
+      "Two known genres stapled together plus an unrelated theme (mashup template)",
+      17
+     ],
+     [
+      "Faction allegiance or court politics layered over action",
+      4
+     ],
+     [
+      "Mythic imperial East Asian court or ink-wash look",
+      4
+     ],
+     [
+      "A different-mode minigame interrupts the main action mid-play",
+      4
+     ],
+     [
+      "Archery with limited or placed arrows",
+      2
+     ],
+     [
+      "Neon festival night",
+      2
+     ],
+     [
+      "Cheerful or cute surface hiding grim stakes",
+      3
+     ],
+     [
+      "Procedural reshuffled map each run",
+      4
+     ],
+     [
+      "Cost ledger of who pays for your choices",
+      3
+     ],
+     [
+      "Risk answered with spreadsheet modelling",
+      5
+     ],
+     [
+      "Afterlife or ghosts",
+      3
+     ],
+     [
+      "Build or customize layer over action",
+      4
+     ]
+    ],
+    [
+     [
+      "Genre fused with an unrelated mechanic (flying+martial arts, hidden-object+idle trading, farming+CRPG, musou+stall minigames, pinball+QTE, cards+dig)",
+      11
+     ],
+     [
+      "Mythic dynastic court with lacquer, ink-wash and faction intrigue",
+      4
+     ],
+     [
+      "Neon-lit festival or party as setting",
+      3
+     ],
+     [
+      "Ledger or tally of consequences as a feature",
+      3
+     ],
+     [
+      "Cozy, non-villain tone: breezy or hush-quiet, with no fail pressure",
+      6
+     ],
+     [
+      "Text-only presentation",
+      2
+     ],
+     [
+      "Musou with minigames that interrupt the brawl",
+      2
+     ],
+     [
+      "Archery shooter with scarce or retrievable arrows",
+      2
+     ],
+     [
+      "Risk is two-halves-stapled or interruption, tested with a one-room greybox",
+      8
+     ]
+    ],
+    [
+     [
+      "Genre-collision mashup: a named action, strategy or puzzle genre plus an unrelated constraint or second genre, announced up front",
+      20
+     ],
+     [
+      "Mythic East Asian dynastic court or ink-wash and lacquer look, with spirits, foxes and factions",
+      5
+     ],
+     [
+      "Cheerful or cute surface over a grim undertone, with bright saturated art and a pop or brass score",
+      6
+     ],
+     [
+      "Factions, favors and allegiance layer bolted onto the core action, with consequences carried between levels",
+      6
+     ],
+     [
+      "Wagering or hidden-odds resolution of deduction",
+      3
+     ],
+     [
+      "Text-only, no-image presentation",
+      2
+     ],
+     [
+      "Biggest risk is a spreadsheet model or one-room greybox, with near-identical test phrasing",
+      19
+     ],
+     [
+      "Afterlife, ghosts or the dead as setting",
+      4
+     ]
+    ],
+    [
+     [
+      "Two genres bolted together, with a hybrid verb as the hook (musou plus minigames, pinball plus QTE, Mystery Dungeon plus archery, point-and-click plus mining or betting)",
+      11
+     ],
+     [
+      "Ledger, tally or ranking screen that records consequences and feeds the next stage",
+      6
+     ],
+     [
+      "Mythic East-Asian dynastic court or ink-wash/lacquer/taiko styling",
+      4
+     ],
+     [
+      "Cheerful or breezy surface over a sinister premise, with no true villain",
+      5
+     ],
+     [
+      "Ordinary workplace shift with quota, bell or whistle and friendly colleagues",
+      3
+     ],
+     [
+      "Night or dawn deadline, with a single night or shift as the run structure",
+      5
+     ],
+     [
+      "Grid or inventory items as moves or health, with adjacency or customization economy",
+      3
+     ],
+     [
+      "Revenge or vengeance campaign against a set number of named wrongdoers",
+      3
+     ],
+     [
+      "Every pitch ends with a 'Biggest risk' of two games feeling stapled together or spreadsheet play, resolved by a one-room greybox or spreadsheet test",
+      12
+     ]
+    ]
+   ]
+  }
+ }
+}

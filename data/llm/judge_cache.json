@@ -5550,5 +5550,6681 @@
   "originality": "B",
   "coherence": "B",
   "appeal": "A"
+ },
+ "043ecbcf7a8bd20f0279-high": {
+  "sets": [
+   {
+    "set": "1",
+    "recurring_patterns": [
+     {
+      "pattern": "Two unrelated genres or mechanics welded together in an odd setting (match-3 plus courtship, mahjong plus archaeology, boxing plus calligraphy, pinball plus funerals, quiz plus sheepdog)",
+      "pitches": [
+       2,
+       3,
+       6,
+       7,
+       9,
+       15,
+       16,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Musou crowd-combat with a non-violent or spectacle twist (spare vs strike, kills as fireworks) and a faction or ledger layer",
+      "pitches": [
+       1,
+       11,
+       12
+      ]
+     },
+     {
+      "pattern": "Warm, nobody-is-really-hurt tone with non-hostile characters and a 'mood is easy/warm/goofy' ambience line",
+      "pitches": [
+       2,
+       3,
+       4,
+       5,
+       9,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Tidy two-phase loop: action or puzzle phase, then a between-rounds spending, customizing or relationship phase",
+      "pitches": [
+       1,
+       2,
+       5,
+       6,
+       12,
+       14,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Stylized look and sound named to match a genre or culture (anime saturation, woodcut, lacquer-red or ink-wash East Asian palette, hand-painted)",
+      "pitches": [
+       7,
+       10,
+       12,
+       13,
+       19,
+       6,
+       9
+      ]
+     },
+     {
+      "pattern": "Closing 'biggest risk' is that two halves feel bolted together, followed by a greybox or spreadsheet test",
+      "pitches": [
+       1,
+       5,
+       11,
+       13,
+       15,
+       17,
+       18,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 15,
+      "why": "The quiz and the sheepdog herding read as two separate games, and answers are mostly a gate."
+     },
+     {
+      "pitch": 20,
+      "why": "A roguelike dungeon, a naval battle and a send-the-alert decision are three loosely linked modes, and the dungeon feeds the battle only vaguely."
+     },
+     {
+      "pitch": 14,
+      "why": "Sabotage and trapeze performance compete in one turn-based system, so it is unclear why the trapeze fiction matters or what skill is being tested."
+     },
+     {
+      "pitch": 18,
+      "why": "Real-time QTEs interrupt a deduction puzzle, and the visual-novel scenes sit on top."
+     },
+     {
+      "pitch": 10,
+      "why": "Hidden-outcome gambling cuts against the calm, no-failure tone, and what the point-and-click adds is unclear."
+     },
+     {
+      "pitch": 17,
+      "why": "Escape-room crafting and river piloting are separate loops, and the piloting stays vague."
+     },
+     {
+      "pitch": 11,
+      "why": "Writing relay rules between runs is programming homework that undercuts the sprint rush."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 5
+   },
+   {
+    "set": "2",
+    "recurring_patterns": [
+     {
+      "pattern": "Genre A fused with genre B in a quirky cultural setting (bells + rave, sumo + solitaire, tuner + visual novel, boxing + scribes, mahjong + meteors)",
+      "pitches": [
+       2,
+       3,
+       7,
+       8,
+       11,
+       15,
+       16,
+       20
+      ]
+     },
+     {
+      "pattern": "Auto-play or physics chaos where the player programs or plans and then watches it run",
+      "pitches": [
+       1,
+       2,
+       3,
+       10
+      ]
+     },
+     {
+      "pattern": "Musou with a non-lethal or composed-kill twist (herding bears, kills as fireworks) and a moral or political ledger",
+      "pitches": [
+       1,
+       10,
+       13
+      ]
+     },
+     {
+      "pattern": "Recurring character and setting stamps: Okonkwo-Brandt trapeze family, Arctic bears, falconers, tea-ceremony heists, sumo stables, kabuki",
+      "pitches": [
+       1,
+       5,
+       6,
+       12,
+       13,
+       3,
+       8
+      ]
+     },
+     {
+      "pattern": "Every pitch ends with a 'biggest risk' paired with a 'paper prototype' test",
+      "pitches": [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       11,
+       12,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Tone is playful and warm or slapstick, with a faint wrong-note undertone (pastel plus afterlife or organs)",
+      "pitches": [
+       2,
+       6,
+       7,
+       16,
+       18
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 6,
+      "why": "Turn-based trick scoring and mutual sabotage with dialogue skill checks make the damage-passing loop slow and blurry, and it is thin on skill."
+     },
+     {
+      "pitch": 9,
+      "why": "A hidden wave clock, schooner combat and unidentified salvage are three loosely linked systems, and the dying-from-unfairness risk is real."
+     },
+     {
+      "pitch": 14,
+      "why": "Trivia answers mapped to crook stances that steer a dog is an arbitrary, hard-to-read link."
+     },
+     {
+      "pitch": 17,
+      "why": "Throwing bones to gate myths turns recording into random content withholding, which clashes with the calm ritual."
+     },
+     {
+      "pitch": 15,
+      "why": "QTE strikes layered on a constraint-ordering puzzle and visual novel scenes make three competing loops."
+     },
+     {
+      "pitch": 20,
+      "why": "Solitaire matching and building a 14-tile mahjong hand run side by side with a sniping rival, so the loop is overloaded and unclear."
+     },
+     {
+      "pitch": 10,
+      "why": "Pre-scripting beat targets before a free-form musou fight conflicts with a power fantasy built on free combat."
+     }
+    ],
+    "variety": 5,
+    "originality": 5,
+    "coherence": 6,
+    "appeal": 5
+   },
+   {
+    "set": "3",
+    "recurring_patterns": [
+     {
+      "pattern": "Genre mashup in an unusual theme (woodcut point-and-click mining, kung-fu biplanes, text driving plus negotiation, pinball chronicle, archery mail carrier)",
+      "pitches": [
+       1,
+       3,
+       11,
+       12,
+       18,
+       20,
+       19,
+       17
+      ]
+     },
+     {
+      "pattern": "Pause-and-plan or turn-based tactics layered on real-time action",
+      "pitches": [
+       2,
+       5,
+       19,
+       11,
+       17
+      ]
+     },
+     {
+      "pattern": "Warlord/court intrigue where kills or choices redraw a political map or ledger",
+      "pitches": [
+       2,
+       9,
+       14,
+       15,
+       18
+      ]
+     },
+     {
+      "pattern": "East Asian-coded mythic or historical setting, red lacquer, ink-wash, taiko, gongs, anime saturation",
+      "pitches": [
+       2,
+       7,
+       9,
+       14,
+       17,
+       3
+      ]
+     },
+     {
+      "pattern": "Resource-as-health or one-shot scarcity (arrows, inventory, chances) driving the loop",
+      "pitches": [
+       4,
+       7,
+       12,
+       14
+      ]
+     },
+     {
+      "pattern": "Moral cost or named dead recorded as consequence",
+      "pitches": [
+       4,
+       6,
+       15,
+       18
+      ]
+     },
+     {
+      "pattern": "'Biggest risk' of mismatched halves with a greybox or paper-prototype test",
+      "pitches": [
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       9,
+       10,
+       11,
+       12,
+       15,
+       17,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 13,
+      "why": "Tap-to-rummage and barter is shallow and idle-driven, and the hidden-object half collapses into tap-spamming."
+     },
+     {
+      "pitch": 9,
+      "why": "Intrigue and seal-grid menus sit on top of a side-scrolling brawl that may play the same each stage."
+     },
+     {
+      "pitch": 17,
+      "why": "Forced five-second microgames mid-fight interrupt combat and rely on constant task switching."
+     },
+     {
+      "pitch": 20,
+      "why": "Typed driving commands and mirror-negotiation fight for attention, and the driving may be busywork."
+     },
+     {
+      "pitch": 15,
+      "why": "Hand-to-hand musou and infiltration minigames are two games, and players can fail on purpose to get to the fighting."
+     },
+     {
+      "pitch": 18,
+      "why": "Reading prose on a fast pinball table is unreadable, and the QTE chord adds a second task."
+     },
+     {
+      "pitch": 2,
+      "why": "Requiring on-beat orders while thinking about a hex wargame and rewriting generals' lives layers three systems."
+     }
+    ],
+    "variety": 7,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "4",
+    "recurring_patterns": [
+     {
+      "pattern": "Fusion of two genres in a stylized world (musou + cooking minigames, tuner + puzzle, archery + mystery dungeon, pinball + QTE text, card dig + detective)",
+      "pitches": [
+       3,
+       5,
+       9,
+       10,
+       11,
+       16,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Mid-fight or mid-scene minigames, QTEs or interactions that interrupt the main mode",
+      "pitches": [
+       9,
+       11,
+       19,
+       16
+      ]
+     },
+     {
+      "pattern": "Politics or factions made visible through the player's body or kit (grafts, spirits, ledgers, banquet kills)",
+      "pitches": [
+       4,
+       8,
+       13,
+       14,
+       11
+      ]
+     },
+     {
+      "pattern": "Retrievable-or-lost resources, mostly arrows or tape, as the tension",
+      "pitches": [
+       10,
+       15,
+       18,
+       1
+      ]
+     },
+     {
+      "pattern": "Warm or cheerful tone with an unsettling undercurrent (afterlife bureaucracy, polite menace, ghosts as colleagues)",
+      "pitches": [
+       5,
+       6,
+       4,
+       18
+      ]
+     },
+     {
+      "pattern": "Ledger, tally or ink-and-chronicle framing of the story",
+      "pitches": [
+       8,
+       11,
+       12,
+       19
+      ]
+     },
+     {
+      "pattern": "Each pitch ends with 'biggest risk' framed as 'feels like two games' or 'feels random', plus a cheap greybox or spreadsheet test",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 19,
+      "why": "A text-only pinball game with split-second QTE prompts on a fast ball is a task conflict, and text cannot be read mid-play."
+     },
+     {
+      "pitch": 11,
+      "why": "A power-fantasy musou stapled to delicate forgery and lockpicking minigames."
+     },
+     {
+      "pitch": 13,
+      "why": "The car is steered by typed prose orders, and the diplomacy layer is the real game, so the driving feels bolted on."
+     },
+     {
+      "pitch": 9,
+      "why": "Switching between brawling and stall minigames reads as constant interruption."
+     },
+     {
+      "pitch": 3,
+      "why": "Swapping scene-to-scene prices is a spreadsheet game, and the hidden-object pleasure becomes optional."
+     },
+     {
+      "pitch": 7,
+      "why": "Waiting for crops stalls a tactical CRPG, and a bad planting can soft-lock a floor."
+     },
+     {
+      "pitch": 20,
+      "why": "A shuffling tide and a clue board risk random digging with no real deduction."
+     }
+    ],
+    "variety": 6,
+    "originality": 5,
+    "coherence": 6,
+    "appeal": 5
+   },
+   {
+    "set": "5",
+    "recurring_patterns": [
+     {
+      "pattern": "'The setting is [place] in [specific year]', a grounded historical or real-world setting for a craft, trade or custom",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       7,
+       8,
+       9,
+       11,
+       14,
+       15,
+       17,
+       19,
+       13
+      ]
+     },
+     {
+      "pattern": "Personal family stake (brother, father, grandmother, husband, mother) used as the emotional hook",
+      "pitches": [
+       3,
+       5,
+       8,
+       9,
+       11,
+       12,
+       15,
+       19,
+       6
+      ]
+     },
+     {
+      "pattern": "Political or historical pressure (strike, martial law, mobilizing war, independence, election year) behind a quiet craft",
+      "pitches": [
+       1,
+       2,
+       5,
+       9,
+       14,
+       17,
+       8
+      ]
+     },
+     {
+      "pattern": "Mortality and loss as the emotional note",
+      "pitches": [
+       6,
+       10,
+       13,
+       15,
+       18
+      ]
+     },
+     {
+      "pattern": "Near-identical format: one-line logline, 3-5 bullet loop, 'The setting is...', 'You see... You hear...' ambience, risk plus 'cheap test'",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Real-world craft or culture turned into a puzzle or sim (loom cards, pattern cutting, excavation, change-ringing, crosswords, whistle language, cricket pitches)",
+      "pitches": [
+       1,
+       2,
+       4,
+       6,
+       16,
+       17,
+       19
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 20,
+      "why": "A bare social-deduction stub with no setting, mechanics or hook, so the loop is not really described."
+     },
+     {
+      "pitch": 7,
+      "why": "Writing jokes live under a lip-letter ban is unclear as a loop, and the audience-mood and heckler parts are barely tied to the constraint."
+     },
+     {
+      "pitch": 2,
+      "why": "Pattern layout is generic cloth packing, with thin links between the customer drama and the puzzle."
+     },
+     {
+      "pitch": 18,
+      "why": "The player has little agency over a glacier, and the humans-arrive ending is bolted on."
+     },
+     {
+      "pitch": 12,
+      "why": "A two-player breath duel with no developed setting or progression, and the pitch admits it should not be made without its community."
+     },
+     {
+      "pitch": 8,
+      "why": "The queue-hopping roguelike has an unclear payoff, and the husband-secret subplot is detached from the loop."
+     }
+    ],
+    "variety": 8,
+    "originality": 7,
+    "coherence": 6,
+    "appeal": 4
+   }
+  ]
+ },
+ "1d17cdc178ae46ca1228-high": {
+  "sets": [
+   {
+    "set": "1",
+    "recurring_patterns": [
+     {
+      "pattern": "Every pitch fuses a familiar genre with an unrelated mechanic (pinball + text, mining + woodcut point-and-click, archery + mail, coat-check + 3D fighter). The 'X but Y' formula is the generator's template.",
+      "pitches": [
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       11,
+       12,
+       13,
+       17,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Ink-wash, lacquer or taiko East Asian court or festival settings with a rhythm or hype tone",
+      "pitches": [
+       2,
+       3,
+       9,
+       14,
+       17
+      ]
+     },
+     {
+      "pattern": "Dawn or night-end tally that reveals consequences and sets up the next round",
+      "pitches": [
+       1,
+       10,
+       14,
+       15,
+       16,
+       20
+      ]
+     },
+     {
+      "pattern": "Moral ledger of named dead or owed favors",
+      "pitches": [
+       4,
+       9,
+       15
+      ]
+     },
+     {
+      "pattern": "Musou with interleaved minigames or hands-on tasks",
+      "pitches": [
+       15,
+       17
+      ]
+     },
+     {
+      "pattern": "Archery as the central verb",
+      "pitches": [
+       7,
+       11
+      ]
+     },
+     {
+      "pattern": "Text-only or typography-as-gameplay",
+      "pitches": [
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Hand-made engraved or woodcut art direction",
+      "pitches": [
+       1,
+       18
+      ]
+     },
+     {
+      "pattern": "Time loop or reset-and-learn structure",
+      "pitches": [
+       5,
+       6,
+       11
+      ]
+     },
+     {
+      "pattern": "Comic absurdist cast of quirky named characters",
+      "pitches": [
+       8,
+       12,
+       16
+      ]
+     },
+     {
+      "pattern": "Closing 'Biggest risk' paragraph with a cheap greybox or paper prototype test, in every pitch",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 9,
+      "why": "The court-intrigue seal layer reads as a menu bolted onto a generic side-scrolling brawler."
+     },
+     {
+      "pitch": 15,
+      "why": "Players can fail the minigames on purpose to trigger the musou, so the ledger and minigame half loses meaning."
+     },
+     {
+      "pitch": 17,
+      "why": "Microgames are triggered mid-wave inside a hack-and-slash, so the loop reads as constant interruption rather than escalating tension."
+     },
+     {
+      "pitch": 18,
+      "why": "Players have to read prose while tracking a fast pinball, so the central conceit competes with the core action."
+     },
+     {
+      "pitch": 20,
+      "why": "Driving rendered as text commands and mirror negotiation are two layers that may fight each other, and the car sim is only described in prose."
+     },
+     {
+      "pitch": 13,
+      "why": "Tap-spamming makes the hidden-object search pointless, and nothing but a self-set goal drives the idle trade loop."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "2",
+    "recurring_patterns": [
+     {
+      "pattern": "Every pitch collides a genre with a craft, culture or hobby (bell ringing as auto-battler, sumo as solitaire, tuning as puzzle plus QTE). This is a single 'genre A in costume B' template.",
+      "pitches": [
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       8,
+       11,
+       14,
+       15,
+       16,
+       20
+      ]
+     },
+     {
+      "pattern": "Beat or rhythm timing as the skill layer",
+      "pitches": [
+       1,
+       2,
+       3,
+       8,
+       10,
+       16
+      ]
+     },
+     {
+      "pattern": "Polar bear patrol premise, once as rhythm herding and once as musou diplomacy",
+      "pitches": [
+       1,
+       13
+      ]
+     },
+     {
+      "pattern": "Musou framing with a non-combat layer (planning, diplomacy)",
+      "pitches": [
+       10,
+       13
+      ]
+     },
+     {
+      "pattern": "Manuscript, scribe or copying subject",
+      "pitches": [
+       4,
+       16
+      ]
+     },
+     {
+      "pattern": "Japanese or Chinese stage and festival settings",
+      "pitches": [
+       3,
+       8,
+       10,
+       12
+      ]
+     },
+     {
+      "pattern": "Grief, death or the dead friend as the emotional core",
+      "pitches": [
+       11,
+       12,
+       17
+      ]
+     },
+     {
+      "pattern": "Woodcut, engraving or printed-page aesthetic",
+      "pitches": [
+       14,
+       17
+      ]
+     },
+     {
+      "pattern": "Cheerful or comic surface over a heavy or morbid situation",
+      "pitches": [
+       2,
+       9,
+       11,
+       13
+      ]
+     },
+     {
+      "pattern": "Tone-shifting warm slice-of-life with romance or banter",
+      "pitches": [
+       7,
+       12,
+       15
+      ]
+     },
+     {
+      "pattern": "Two simultaneous layers that compete for attention, e.g. trivia plus dog steering, combo prompts plus defence, solitaire plus hand-building",
+      "pitches": [
+       14,
+       16,
+       15,
+       20
+      ]
+     },
+     {
+      "pattern": "Closing 'Biggest risk' paragraph with a cheap paper-prototype test",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 14,
+      "why": "The mapping of trivia answers to crook stances that steer a dog is arbitrary, so the quiz and the herding don't reinforce each other."
+     },
+     {
+      "pitch": 16,
+      "why": "Reading combo prompts while boxing and defending makes two tasks fight for attention, and the 'copy text by punching' link is thin."
+     },
+     {
+      "pitch": 20,
+      "why": "Mahjong solitaire and 14-tile hand-building run as two separate games with a sniping rival bolted on."
+     },
+     {
+      "pitch": 15,
+      "why": "The tuning logic puzzle and the QTE strike are different skills, and the beat wobble depends on musical ear."
+     },
+     {
+      "pitch": 17,
+      "why": "Recording stakes against a chance throw: the story pays out as randomness, and it's unclear what the player's skill is."
+     },
+     {
+      "pitch": 19,
+      "why": "Keepsakes risk reading as generic escape-room inventory, with the drama sitting beside the craft-and-pilot puzzles."
+     },
+     {
+      "pitch": 11,
+      "why": "The pinball and the reading of facts and laments pull in different directions, and the lament mode's loop is vague."
+     },
+     {
+      "pitch": 13,
+      "why": "Mercy and slaughter are only weakly balanced, and killing is stated to be fast and easy, undermining the parley and diplomacy loops."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 5,
+    "appeal": 6
+   },
+   {
+    "set": "3",
+    "recurring_patterns": [
+     {
+      "pattern": "Every pitch collides a genre with a craft or niche subject (match-3 diver courtship, solitaire sumo, kabuki dice, piano-tuner QTE). The set follows a single 'genre A in costume B' template.",
+      "pitches": [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       11,
+       13,
+       14,
+       15,
+       16,
+       18,
+       19
+      ]
+     },
+     {
+      "pattern": "Polar bear patrol premise, musou and relay variants",
+      "pitches": [
+       1,
+       11
+      ]
+     },
+     {
+      "pattern": "Musou with a non-combat or political overlay",
+      "pitches": [
+       1,
+       12
+      ]
+     },
+     {
+      "pattern": "Two modes that feel like separate stitched games, flagged in the risk line",
+      "pitches": [
+       13,
+       15,
+       17,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Anime or cel-shaded saturated look",
+      "pitches": [
+       7,
+       18,
+       19
+      ]
+     },
+     {
+      "pattern": "East Asian ceremony, stage or court settings",
+      "pitches": [
+       7,
+       12,
+       13,
+       19
+      ]
+     },
+     {
+      "pattern": "Ledger or tally of kills or promises",
+      "pitches": [
+       1,
+       8
+      ]
+     },
+     {
+      "pattern": "Absurdist comic cast with deadpan serious framing",
+      "pitches": [
+       3,
+       4,
+       9,
+       20
+      ]
+     },
+     {
+      "pattern": "Warm, gentle, no-real-harm mood",
+      "pitches": [
+       2,
+       5,
+       11,
+       19
+      ]
+     },
+     {
+      "pattern": "Spreadsheet-model test as the risk mitigation, over and over",
+      "pitches": [
+       2,
+       3,
+       7,
+       8,
+       10,
+       14,
+       15,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Grief or loss motif hidden under a pleasant surface",
+      "pitches": [
+       10,
+       13,
+       16,
+       17
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 15,
+      "why": "Quiz answers that set a martial stance for the dog are artificially linked, so the questions and the sheep-pen puzzle read as two separate things."
+     },
+     {
+      "pitch": 17,
+      "why": "Crafting escape-room tools and piloting the ship by crafted corrections risk being two stitched games."
+     },
+     {
+      "pitch": 20,
+      "why": "A roguelike dungeon and a ship battle with a send-or-retract warning are three modes with unclear links, and the floors are described as lost on leaving."
+     },
+     {
+      "pitch": 18,
+      "why": "Quick-time slips interrupt a deduction puzzle, and the 'pianos talk' VN layer adds a third unrelated mode."
+     },
+     {
+      "pitch": 10,
+      "why": "A gamble on hidden outcomes with no score undermines the calm ritual tone, and the player's agency is unclear."
+     },
+     {
+      "pitch": 13,
+      "why": "Ceremony steps and theft steps may feel like two chores even though the pitch claims each action does both."
+     },
+     {
+      "pitch": 1,
+      "why": "Spare-or-strike choices inside a musou swarm slow the flow, and parley freezes the action."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "4",
+    "recurring_patterns": [
+     {
+      "pattern": "Grounded historical or real-world setting, framed as 'The setting is [place] in [year]'",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       8,
+       9,
+       11,
+       13,
+       14,
+       15,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "A craft, trade or process simulated as a puzzle, with errors showing in the outcome",
+      "pitches": [
+       1,
+       2,
+       4,
+       5,
+       6,
+       15,
+       16,
+       17
+      ]
+     },
+     {
+      "pattern": "Personal family stake (brother, father, grandmother, mother, husband) driving the plot",
+      "pitches": [
+       3,
+       6,
+       8,
+       9,
+       11,
+       12,
+       15,
+       19
+      ]
+     },
+     {
+      "pattern": "Death, loss or grief as the emotional register",
+      "pitches": [
+       6,
+       10,
+       13,
+       15
+      ]
+     },
+     {
+      "pattern": "Political tension or resistance backdrop (strikes, martial law, war, election)",
+      "pitches": [
+       1,
+       9,
+       14,
+       17
+      ]
+     },
+     {
+      "pattern": "Cheap test aimed at 'does the dry system hold up', repeated in a templated bold 'Biggest risk' / 'Cheap test' pair",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Late pitches shrink to bare outlines with few mechanics or little story",
+      "pitches": [
+       7,
+       12,
+       16,
+       20
+      ]
+     },
+     {
+      "pattern": "Rhythm and bell patterns as mechanic",
+      "pitches": [
+       5,
+       6,
+       12
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 20,
+      "why": "Generic social-deduction jury room with no distinctive mechanic, hook or loop beyond read, debate, vote."
+     },
+     {
+      "pitch": 7,
+      "why": "Writing jokes live under a no-lip-letter constraint is an unclear loop, and 'the dummy keeps saying what you won't' is not turned into a mechanic."
+     },
+     {
+      "pitch": 12,
+      "why": "Core loop is vague, and the pitch concedes it shouldn't be made without the community it draws on."
+     },
+     {
+      "pitch": 2,
+      "why": "Pattern layout and cutting is generic cloth packing, and the Ghana independence theme is not tied to the loop."
+     },
+     {
+      "pitch": 18,
+      "why": "Playing a glacier gives the player little agency until humans arrive, and the loop is only sketched."
+     },
+     {
+      "pitch": 3,
+      "why": "A 200 km endurance race built on alternating strokes risks monotony, and the brother-in-law stakes are a one-line plot."
+     },
+     {
+      "pitch": 16,
+      "why": "The simulation is passive: the player prepares and then watches, so there is no live loop."
+     },
+     {
+      "pitch": 13,
+      "why": "Reverse city builder where you just lose slowly; the scoring and decisions are only listed, not made distinctive."
+     }
+    ],
+    "variety": 8,
+    "originality": 7,
+    "coherence": 6,
+    "appeal": 4
+   },
+   {
+    "set": "5",
+    "recurring_patterns": [
+     {
+      "pattern": "Every pitch fuses a known genre with an unrelated mechanic (pinball in text, archery mapping, hidden-object idle trading, exorcist grafts). One template: 'X but Y'.",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       10,
+       13,
+       16,
+       17,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "East Asian ink or lacquer court settings with taiko-driven energy",
+      "pitches": [
+       4,
+       8,
+       9,
+       11,
+       14
+      ]
+     },
+     {
+      "pattern": "Musou with minigames or hands-on tasks mid-fight",
+      "pitches": [
+       9,
+       11
+      ]
+     },
+     {
+      "pattern": "Archery with scarce, retrievable arrows",
+      "pitches": [
+       10,
+       18
+      ]
+     },
+     {
+      "pattern": "Text-only presentation of a vehicle or pinball game",
+      "pitches": [
+       13,
+       19
+      ]
+     },
+     {
+      "pattern": "Consequence ledgers: who dies, who inherits the cost, or who you please",
+      "pitches": [
+       4,
+       11,
+       12,
+       14
+      ]
+     },
+     {
+      "pattern": "Cheerful surface over quiet menace or horror",
+      "pitches": [
+       5,
+       15,
+       18
+      ]
+     },
+     {
+      "pattern": "Time loop with planned pause or ghost routes",
+      "pitches": [
+       17
+      ]
+     },
+     {
+      "pattern": "Quirky named comic cast or deadpan humour",
+      "pitches": [
+       3,
+       9,
+       16,
+       20
+      ]
+     },
+     {
+      "pattern": "Procedural, reshuffled maps that undercut learnability",
+      "pitches": [
+       2,
+       10
+      ]
+     },
+     {
+      "pattern": "Every 'Biggest risk' ends with a one-room greybox or spreadsheet prototype test, in near-identical phrasing",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 2,
+      "why": "Metroidvania unlocks, a roguelike reshuffle and a beast chase pull against each other, so the loop is muddled."
+     },
+     {
+      "pitch": 11,
+      "why": "Power-fantasy musou and slow forging or lock-picking minigames feel like two games stapled together."
+     },
+     {
+      "pitch": 19,
+      "why": "Text-only pinball with split-second QTE prompts makes reading, flipper tracking and reaction fight for the same attention."
+     },
+     {
+      "pitch": 13,
+      "why": "Typed orders to a car risk becoming parser guessing, and driving and diplomacy only loosely join."
+     },
+     {
+      "pitch": 9,
+      "why": "Mid-brawl stall minigames interrupt the musou rhythm, and pausing around only the player is awkward."
+     },
+     {
+      "pitch": 3,
+      "why": "Trading mechanics threaten to crowd out the hidden-object core, and with no fail states there is little pull."
+     },
+     {
+      "pitch": 8,
+      "why": "Trait customization plus a fast order clock plus anachronism rules is a lot of layers for one fast hex-battle loop."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 6
+   }
+  ]
+ },
+ "36a4e8cb7ef5fe58cd63-high": {
+  "sets": [
+   {
+    "set": "1",
+    "recurring_patterns": [
+     {
+      "pattern": "Specific real year and place anchoring the setting, usually mid-20th century or earlier",
+      "pitches": [
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       8,
+       9,
+       11,
+       14,
+       15,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Obscure real craft, trade or ritual turned into the core mechanic",
+      "pitches": [
+       1,
+       2,
+       4,
+       5,
+       6,
+       7,
+       9,
+       12,
+       15,
+       16,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Family stakes: a sibling, parent or dead elder tied to the protagonist's task",
+      "pitches": [
+       3,
+       6,
+       8,
+       9,
+       11,
+       15,
+       19
+      ]
+     },
+     {
+      "pattern": "Aging mentor or predecessor whose knowledge the player inherits",
+      "pitches": [
+       5,
+       6,
+       12,
+       16
+      ]
+     },
+     {
+      "pattern": "Political or social upheaval as the backdrop that pressures the craft",
+      "pitches": [
+       1,
+       2,
+       8,
+       9,
+       14,
+       17
+      ]
+     },
+     {
+      "pattern": "Quiet, bittersweet, humane tone with a mournful or tender undercurrent",
+      "pitches": [
+       6,
+       10,
+       13,
+       15,
+       18,
+       19
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 20,
+      "why": "A generic social-deduction template with no setting detail, no distinct loop and no twist, so it reads as unfinished next to the others."
+     },
+     {
+      "pitch": 7,
+      "why": "Writing live comic lines under a letter ban is a loop that is hard to play and hard to judge, and the dummy's autonomy is never explained."
+     },
+     {
+      "pitch": 18,
+      "why": "The player has little control over a 20,000-year timeline, and the human-settlement payoff is disconnected from the moment-to-moment loop."
+     },
+     {
+      "pitch": 2,
+      "why": "The cloth-layout puzzle and the independence-day story barely touch, since who gets the good cloth has no clear consequence in the loop."
+     }
+    ],
+    "variety": 8,
+    "originality": 8,
+    "coherence": 8,
+    "appeal": 6
+   },
+   {
+    "set": "2",
+    "recurring_patterns": [
+     {
+      "pattern": "Two unrelated genres fused, with one genre's rules reskinned onto the other's theme",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       11,
+       12,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "The same premise reappearing with a different genre grafted on, such as polar bears, bells and musou",
+      "pitches": [
+       1,
+       11,
+       9,
+       12
+      ]
+     },
+     {
+      "pattern": "Cute or bright visuals paired with a morbid or heavy premise (funerals, extinction, un-stuffing, mercy)",
+      "pitches": [
+       1,
+       10,
+       13,
+       16,
+       20
+      ]
+     },
+     {
+      "pattern": "Pause-and-plan or dual-mode structure where a second system gates or interrupts the action",
+      "pitches": [
+       5,
+       17,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Whimsical surname-heavy character names and mock-heraldic place names",
+      "pitches": [
+       4,
+       9,
+       14
+      ]
+     },
+     {
+      "pattern": "Every pitch's biggest risk is some version of 'the two halves may feel like separate games'",
+      "pitches": [
+       1,
+       2,
+       5,
+       11,
+       13,
+       15,
+       17,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Anime or cel-shaded style tag plus a stylised art-direction line for the genre mashup",
+      "pitches": [
+       7,
+       18,
+       19
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 15,
+      "why": "Quiz answers acting as dog stances leaves the trivia and the herding as two separate games, and the link between a true claim and a sheep's movement is unconvincing."
+     },
+     {
+      "pitch": 20,
+      "why": "A shuffling dungeon crawl feeds a naval chart-table battle that feeds a send-or-retract warning, so the three layers have little reason to connect."
+     },
+     {
+      "pitch": 6,
+      "why": "Physics-driven shoving works against solitaire's ordered planning, so the intended skill is unclear."
+     },
+     {
+      "pitch": 18,
+      "why": "Reflex quick-time events interrupt a deduction and ordering puzzle, and the pianos' personalities don't change the loop."
+     },
+     {
+      "pitch": 10,
+      "why": "Staking tape on hidden speaker outcomes makes the tagging half feel disconnected, and the stake choice is a blind guess."
+     },
+     {
+      "pitch": 17,
+      "why": "Crafting escape-room items and then piloting by feel are two loops joined only by inventory."
+     }
+    ],
+    "variety": 6,
+    "originality": 7,
+    "coherence": 4,
+    "appeal": 4
+   },
+   {
+    "set": "3",
+    "recurring_patterns": [
+     {
+      "pattern": "Genre A mechanics bolted onto an unrelated genre B theme, with the pitch resting on the collision",
+      "pitches": [
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Polar-bear patrol or bear-herding as a musou/action premise",
+      "pitches": [
+       1,
+       13
+      ]
+     },
+     {
+      "pattern": "Musou or hack-and-slash crossed with a meaningful-choice or ledger layer (tally, fireworks, parley)",
+      "pitches": [
+       1,
+       10,
+       13
+      ]
+     },
+     {
+      "pattern": "Cute pastel visuals and bubbly pop or chiptune scores over morbid stakes",
+      "pitches": [
+       1,
+       2,
+       3,
+       7,
+       16,
+       18
+      ]
+     },
+     {
+      "pattern": "Rival-troupe or rival-lab sabotage framing, where the opponent is also on stage with you",
+      "pitches": [
+       2,
+       6,
+       20
+      ]
+     },
+     {
+      "pattern": "Saturated cel-shaded or anime palette with 'bright colors, dark undertone' ambience",
+      "pitches": [
+       8,
+       15,
+       16
+      ]
+     },
+     {
+      "pattern": "Ending in mournful revelation, such as a dead friend or reconciliation, via warm hospitality or music",
+      "pitches": [
+       12,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Risk section always says the two systems may fight for attention, with a paper-prototype test",
+      "pitches": [
+       1,
+       2,
+       3,
+       8,
+       15,
+       16,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 1,
+      "why": "Recordable posts that replay combos automatically risk making the player redundant, so the rush and the automation undercut each other."
+     },
+     {
+      "pitch": 2,
+      "why": "The fight plays itself and outcomes depend on opaque physics, so the player's only agency is a pre-round setup that is hard to read."
+     },
+     {
+      "pitch": 14,
+      "why": "Answers mapped to dog-steering stances are arbitrary, so aiming and answering at once is unclear."
+     },
+     {
+      "pitch": 15,
+      "why": "Tuning-as-logic-puzzle and split-second strike QTEs pull in different directions, and the beat-wobble is hard to read."
+     },
+     {
+      "pitch": 20,
+      "why": "Mahjong solitaire retrieval and 14-tile hand-building run as two games, with the sniping rival the only link."
+     },
+     {
+      "pitch": 16,
+      "why": "Reading and executing combo prompts while defending makes two attention-hungry tasks for one input."
+     },
+     {
+      "pitch": 9,
+      "why": "A hidden wave clock makes deaths unfair, and the schooner combat only loosely serves the deduction of when the wave arrives."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 5,
+    "appeal": 5
+   },
+   {
+    "set": "4",
+    "recurring_patterns": [
+     {
+      "pattern": "Two genres fused with an 'X but Y' hook, where one genre's feature replaces the other's core verb",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Last-call, loop or final-night structure with 'Last ...' titles",
+      "pitches": [
+       5,
+       6,
+       14,
+       20
+      ]
+     },
+     {
+      "pattern": "Pause-and-plan or turn-based tactics attached to a real-time action game",
+      "pitches": [
+       2,
+       5,
+       11,
+       19
+      ]
+     },
+     {
+      "pattern": "Mythic East-Asian courts with ink-wash, lacquer, taiko and gongs",
+      "pitches": [
+       2,
+       9,
+       17
+      ]
+     },
+     {
+      "pattern": "Brawler or musou interrupted by a minigame or a moral ledger",
+      "pitches": [
+       9,
+       15,
+       17
+      ]
+     },
+     {
+      "pattern": "Cheerful or cute tone masking a grim premise",
+      "pitches": [
+       3,
+       6,
+       8,
+       12
+      ]
+     },
+     {
+      "pattern": "Text-only or heavily typographic game",
+      "pitches": [
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Archery or bow as an unusual primary verb",
+      "pitches": [
+       7,
+       11
+      ]
+     },
+     {
+      "pattern": "Risk line is some version of 'this system may interrupt the other', with a greybox or paper test",
+      "pitches": [
+       2,
+       3,
+       5,
+       6,
+       7,
+       15,
+       17,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 1,
+      "why": "Striking blind rock faces risks pixel-hunting, and the knocker-counting and inventory trades do not clearly feed a puzzle."
+     },
+     {
+      "pitch": 15,
+      "why": "The cover-job minigames and the musou breakout are two separate games, and the incentive to fail on purpose undermines the ledger."
+     },
+     {
+      "pitch": 17,
+      "why": "Forced microgames at combo thresholds interrupt the fight they are meant to escalate."
+     },
+     {
+      "pitch": 18,
+      "why": "The prose is a fast-ball-readable text block that players will not read while tracking the ball, which undercuts the central concept."
+     },
+     {
+      "pitch": 20,
+      "why": "Typed driving commands plus negotiation are two layers that may compete rather than reinforce, and the driving is unclear as a challenge."
+     },
+     {
+      "pitch": 13,
+      "why": "Tap-rummaging, hidden-object spotting and bartering never converge into a single loop, and idle helpers undercut active play."
+     },
+     {
+      "pitch": 14,
+      "why": "One bullet a night leaves long stretches of infiltration and perch-choosing that may not pay off in the single shot."
+     }
+    ],
+    "variety": 7,
+    "originality": 7,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "5",
+    "recurring_patterns": [
+     {
+      "pattern": "Two familiar genres joined with a single reskinning idea (beast chase + metroidvania, exorcist + brawler)",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Mythic East-Asian court, ink-wash and lacquer settings with spirits or generals",
+      "pitches": [
+       4,
+       8
+      ]
+     },
+     {
+      "pattern": "Pause-and-plan or timeline-edit mechanic grafted onto action",
+      "pitches": [
+       8,
+       17
+      ]
+     },
+     {
+      "pattern": "Brawling or musou broken by minigames or a moral ledger",
+      "pitches": [
+       9,
+       11
+      ]
+     },
+     {
+      "pattern": "Text-only game with a vehicle or violence layer on top",
+      "pitches": [
+       13,
+       19
+      ]
+     },
+     {
+      "pattern": "Cute, pastel or sunny surface with a quietly sinister or grim undertone",
+      "pitches": [
+       1,
+       5,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Physics-driven demolition or digging where the player predicts consequences",
+      "pitches": [
+       6,
+       15,
+       20
+      ]
+     },
+     {
+      "pattern": "Risk section describes interruption or two competing tasks, then a one-room greybox or spreadsheet test",
+      "pitches": [
+       1,
+       2,
+       5,
+       8,
+       9,
+       11,
+       16,
+       19
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 11,
+      "why": "Musou power fantasy and delicate forging/lockpicking minigames are stapled together, and the ledger's guilt conflicts with the combat reward."
+     },
+     {
+      "pitch": 9,
+      "why": "Mid-brawl stall minigames break the rush they should intensify, and the shaky-hands penalty does not map to a clear skill."
+     },
+     {
+      "pitch": 19,
+      "why": "Text pinball with a quick-time prompt on every bumper means two attention-hungry tasks, and the text is hard to read at ball speed."
+     },
+     {
+      "pitch": 13,
+      "why": "Free-text orders to a car feel like parser guessing, and the diplomacy loop does not obviously depend on how you drive."
+     },
+     {
+      "pitch": 2,
+      "why": "A reshuffled map undermines both tracking skill and multiplier routing, so what the player actually learns is unclear."
+     },
+     {
+      "pitch": 3,
+      "why": "Idle growth and swap-spreadsheet optimization compete with the hidden-object pleasure the pitch is built on."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 5,
+    "appeal": 5
+   }
+  ]
+ },
+ "1631ac82c000adb92a39-high": {
+  "sets": [
+   {
+    "set": "1",
+    "recurring_patterns": [
+     {
+      "pattern": "Two known genres fused, with one verb swapped for another (pinball + prose, text + driving, musou + microgames, parkour + rhythm)",
+      "pitches": [
+       2,
+       3,
+       5,
+       6,
+       9,
+       12,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Lacquer, ink-wash, woodcut or vellum East Asian or antique-print court aesthetic with gongs and taiko",
+      "pitches": [
+       1,
+       2,
+       7,
+       9,
+       17,
+       18
+      ]
+     },
+     {
+      "pattern": "A night or three-day clock that resolves at dawn or when the shift ends",
+      "pitches": [
+       1,
+       5,
+       9,
+       10,
+       14,
+       17,
+       20
+      ]
+     },
+     {
+      "pattern": "Revenge against powerful named betrayers, with the player rewriting or manipulating their power",
+      "pitches": [
+       2,
+       9,
+       14,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Moral ledger or permanent consequences for lives taken or spared",
+      "pitches": [
+       4,
+       9,
+       12,
+       15
+      ]
+     },
+     {
+      "pattern": "Cozy, villain-free, no-deadline wandering",
+      "pitches": [
+       8,
+       11,
+       13,
+       19
+      ]
+     },
+     {
+      "pattern": "The recurring name 'Ninefold' and nine-rival structures",
+      "pitches": [
+       9,
+       14,
+       18
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 2,
+      "why": "Tapping orders on the beat and thinking tactically on a hex grid compete for the same attention."
+     },
+     {
+      "pitch": 13,
+      "why": "Tap-spam undermines the hidden-object search, and the barter loop has no pressure."
+     },
+     {
+      "pitch": 17,
+      "why": "Microgames interrupt a 300-enemy brawl, so it risks feeling like two games alternating."
+     },
+     {
+      "pitch": 18,
+      "why": "Reading prose on pinball tables while tracking a fast ball and hitting rhythm chords overloads the player."
+     },
+     {
+      "pitch": 20,
+      "why": "Text-driving simulation and mirror negotiation are two loops that may fight each other."
+     }
+    ],
+    "variety": 8,
+    "originality": 7,
+    "coherence": 7,
+    "appeal": 6
+   },
+   {
+    "set": "2",
+    "recurring_patterns": [
+     {
+      "pattern": "Mythic dynastic court with ink-wash and lacquer aesthetics, built around factions and allegiances",
+      "pitches": [
+       4,
+       8,
+       9,
+       11
+      ]
+     },
+     {
+      "pattern": "Musou whose fights are interrupted by minigames",
+      "pitches": [
+       9,
+       11
+      ]
+     },
+     {
+      "pattern": "Text-only presentation",
+      "pitches": [
+       13,
+       19
+      ]
+     },
+     {
+      "pattern": "The proposed test is a spreadsheet model rather than a playable prototype",
+      "pitches": [
+       4,
+       7,
+       12,
+       13,
+       14,
+       20
+      ]
+     },
+     {
+      "pattern": "Cozy ordinary-job framing where nobody is the villain",
+      "pitches": [
+       6,
+       10,
+       3,
+       9
+      ]
+     },
+     {
+      "pattern": "Procedurally reshuffled map each run or shift, with a logbook that persists",
+      "pitches": [
+       2,
+       6,
+       10,
+       17
+      ]
+     },
+     {
+      "pattern": "Gambling or staking scarce resources on uncertain outcomes",
+      "pitches": [
+       3,
+       12,
+       19
+      ]
+     },
+     {
+      "pattern": "Faction or political ripple effects from violence",
+      "pitches": [
+       4,
+       8,
+       13,
+       14
+      ]
+     },
+     {
+      "pattern": "Cheerful surface hiding something sinister",
+      "pitches": [
+       5,
+       18
+      ]
+     },
+     {
+      "pattern": "Arrows as scarce, retrievable resource",
+      "pitches": [
+       10,
+       18
+      ]
+     },
+     {
+      "pattern": "Beach-dig mechanic",
+      "pitches": [
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 3,
+      "why": "Spreadsheet-like price optimization may overwhelm the hidden-object pleasure the loop starts from."
+     },
+     {
+      "pitch": 4,
+      "why": "Combat grafts and political allegiance may never interact, leaving the politics decorative."
+     },
+     {
+      "pitch": 7,
+      "why": "Waiting for crops stalls the CRPG, and one bad planting can soft-lock a floor."
+     },
+     {
+      "pitch": 11,
+      "why": "Power-fantasy musou and delicate minigames feel like two games stapled together."
+     },
+     {
+      "pitch": 13,
+      "why": "Typed orders to the car risk feeling like guessing at a parser rather than driving."
+     },
+     {
+      "pitch": 19,
+      "why": "Tracking a fast pinball while answering quick-time prompts makes two tasks compete for attention."
+     }
+    ],
+    "variety": 7,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "3",
+    "recurring_patterns": [
+     {
+      "pattern": "Pitch framed as an obscure real-world craft or practice in a specific place and year ('The setting is X in 19XX')",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       11,
+       14,
+       15,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Skilled-trade or hobby simulation as the core loop",
+      "pitches": [
+       1,
+       2,
+       4,
+       6,
+       15,
+       16,
+       17,
+       18,
+       19
+      ]
+     },
+     {
+      "pattern": "A family relationship (brother, father, husband, grandmother, mother) supplies the emotional stake",
+      "pitches": [
+       3,
+       5,
+       7,
+       8,
+       9,
+       11,
+       12,
+       15,
+       19
+      ]
+     },
+     {
+      "pattern": "Political or social upheaval backdrop",
+      "pitches": [
+       1,
+       2,
+       4,
+       5,
+       8,
+       9,
+       14,
+       17
+      ]
+     },
+     {
+      "pattern": "Death, grief or dying communities",
+      "pitches": [
+       6,
+       7,
+       10,
+       15
+      ]
+     },
+     {
+      "pattern": "Elderly mentor or predecessor whose legacy the player inherits",
+      "pitches": [
+       5,
+       12,
+       16,
+       7
+      ]
+     },
+     {
+      "pattern": "Contemplative, low-antagonist tone",
+      "pitches": [
+       10,
+       13,
+       16,
+       18
+      ]
+     },
+     {
+      "pattern": "Culturally specific practices from named communities",
+      "pitches": [
+       10,
+       11,
+       12,
+       19
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 20,
+      "why": "It is a generic social-deduction template with no setting-specific mechanic and a vague loop."
+     },
+     {
+      "pitch": 7,
+      "why": "Writing lipogram jokes live under audience pressure is unclear as a loop and probably too hard to play."
+     },
+     {
+      "pitch": 12,
+      "why": "The abstract breath duel is thin on mechanics and the pitch itself admits it may not be makeable."
+     },
+     {
+      "pitch": 17,
+      "why": "Constructing valid crosswords with hidden messages is hard and the loop barely tells the player what to do."
+     },
+     {
+      "pitch": 5,
+      "why": "Two of the three players mostly copy the lead, so the mechanic rarely engages them."
+     }
+    ],
+    "variety": 9,
+    "originality": 8,
+    "coherence": 6,
+    "appeal": 4
+   },
+   {
+    "set": "4",
+    "recurring_patterns": [
+     {
+      "pattern": "Musou with a non-lethal or diplomatic or festival layer",
+      "pitches": [
+       1,
+       12
+      ]
+     },
+     {
+      "pattern": "Polar bear patrol",
+      "pitches": [
+       1,
+       11
+      ]
+     },
+     {
+      "pattern": "A classic tabletop or puzzle game (match-3, mahjong, solitaire, dice, pinball) reskinned with an unrelated theme",
+      "pitches": [
+       2,
+       3,
+       6,
+       7,
+       16
+      ]
+     },
+     {
+      "pattern": "Fighting or action expressed through an unrelated activity (quiz, copying, solitaire, tuning)",
+      "pitches": [
+       6,
+       15,
+       19,
+       18
+      ]
+     },
+     {
+      "pattern": "Japanese or East Asian settings",
+      "pitches": [
+       6,
+       7,
+       12,
+       13,
+       19
+      ]
+     },
+     {
+      "pattern": "Saturated bright anime art",
+      "pitches": [
+       7,
+       18,
+       19
+      ]
+     },
+     {
+      "pattern": "Cheerful, nobody-really-hurt slapstick tone",
+      "pitches": [
+       4,
+       7,
+       9,
+       19,
+       11
+      ]
+     },
+     {
+      "pattern": "Program or plan first, then watch it run",
+      "pitches": [
+       5,
+       9,
+       11,
+       14
+      ]
+     },
+     {
+      "pattern": "A spreadsheet model is the proposed test",
+      "pitches": [
+       2,
+       3,
+       7,
+       8,
+       10,
+       14,
+       15,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Two stapled modes flagged as the risk",
+      "pitches": [
+       13,
+       15,
+       17,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Mythic temple or frieze painted look with recording or ledger motifs",
+      "pitches": [
+       1,
+       8,
+       10,
+       13
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 15,
+      "why": "Quiz answers steering a dog is arbitrary, so trivia and herding feel like separate games."
+     },
+     {
+      "pitch": 20,
+      "why": "A telegraph-office dungeon crawl, naval battles and tsunami warning decisions are three loops bolted together."
+     },
+     {
+      "pitch": 14,
+      "why": "Sabotage may overwhelm trapeze performance, and CRPG exploration doesn't connect to the structural-damage battle."
+     },
+     {
+      "pitch": 17,
+      "why": "Crafting to escape locked ships and piloting by tide are separate loops joined only by inventory."
+     },
+     {
+      "pitch": 18,
+      "why": "Quick-time slips interrupt a deduction puzzle that wants calm thought."
+     },
+     {
+      "pitch": 16,
+      "why": "Pinball collectathon, walking funerals and eulogy writing are three loops with an unclear payoff."
+     }
+    ],
+    "variety": 7,
+    "originality": 7,
+    "coherence": 6,
+    "appeal": 5
+   },
+   {
+    "set": "5",
+    "recurring_patterns": [
+     {
+      "pattern": "Musou or action with a non-lethal herding or diplomatic twist, centered on polar bears",
+      "pitches": [
+       1,
+       13
+      ]
+     },
+     {
+      "pattern": "Classic game reskinned with a quirky theme (sumo solitaire, bell-ringing auto-battler, mahjong meteors, dice kabuki, pinball funerals)",
+      "pitches": [
+       2,
+       3,
+       8,
+       11,
+       20,
+       7
+      ]
+     },
+     {
+      "pattern": "Beat- or rhythm-gated mechanics",
+      "pitches": [
+       1,
+       2,
+       3,
+       8,
+       10,
+       16
+      ]
+     },
+     {
+      "pattern": "Fighting expressed through an unrelated activity (copying, trivia, solitaire)",
+      "pitches": [
+       3,
+       14,
+       16,
+       4
+      ]
+     },
+     {
+      "pattern": "The name 'Teo' and a crew with banter and tea downtime",
+      "pitches": [
+       5,
+       7,
+       19
+      ]
+     },
+     {
+      "pattern": "Keepsakes or recordings that carry personal stories",
+      "pitches": [
+       7,
+       11,
+       17,
+       19,
+       12
+      ]
+     },
+     {
+      "pattern": "Guilt and a dead or estranged loved one as emotional spine",
+      "pitches": [
+       12,
+       19,
+       13
+      ]
+     },
+     {
+      "pattern": "Two stapled modes flagged as the risk",
+      "pitches": [
+       11,
+       15,
+       20,
+       16,
+       9
+      ]
+     },
+     {
+      "pattern": "Saturated anime or cel-shaded art",
+      "pitches": [
+       8,
+       15,
+       16
+      ]
+     },
+     {
+      "pattern": "The test is a paper prototype",
+      "pitches": [
+       2,
+       3,
+       4,
+       6,
+       7,
+       8,
+       9,
+       12,
+       14,
+       17,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Cartoon slapstick, nobody really hurt",
+      "pitches": [
+       1,
+       16,
+       18,
+       2
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 10,
+      "why": "Hitting exact enemies on the beat conflicts with freeform crowd-cutting."
+     },
+     {
+      "pitch": 14,
+      "why": "Mapping trivia answers to stances makes steering arbitrary and answering plus aiming fight for attention."
+     },
+     {
+      "pitch": 16,
+      "why": "Reading combo prompts while defending in a boxing match fights for attention."
+     },
+     {
+      "pitch": 20,
+      "why": "Mahjong solitaire matching and 14-tile hand building are two games on one screen."
+     },
+     {
+      "pitch": 11,
+      "why": "Reading keepsake facts interrupts the pinball flow."
+     },
+     {
+      "pitch": 1,
+      "why": "Recorded posts that auto-replay combos threaten to make the player redundant."
+     }
+    ],
+    "variety": 7,
+    "originality": 7,
+    "coherence": 7,
+    "appeal": 5
+   }
+  ]
+ },
+ "c54db981d65e40061dc2-high": {
+  "sets": [
+   {
+    "set": "1",
+    "recurring_patterns": [
+     {
+      "pattern": "Established genre fused with a second genre or mechanic, often a gamble layer (musou plus minigames, roguelike metroidvania, Mystery Dungeon archery, pinball plus QTE)",
+      "pitches": [
+       2,
+       9,
+       10,
+       11,
+       12,
+       16,
+       17,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Hidden or unknown outcomes resolved by testing, wagering or probing (stake-and-reveal, unidentified items, digging)",
+      "pitches": [
+       6,
+       10,
+       12,
+       20,
+       19
+      ]
+     },
+     {
+      "pattern": "Ledger or tally showing the cost of your actions",
+      "pitches": [
+       4,
+       11,
+       19,
+       14,
+       15
+      ]
+     },
+     {
+      "pattern": "Mythic East Asian court, ink-wash or festival setting",
+      "pitches": [
+       1,
+       4,
+       8,
+       9,
+       14,
+       11
+      ]
+     },
+     {
+      "pattern": "Cheerful or breezy surface over grim stakes, with the player as a low-level worker or clerk (quotas, shifts, paperwork)",
+      "pitches": [
+       5,
+       6,
+       10,
+       12,
+       18,
+       3
+      ]
+     },
+     {
+      "pattern": "Every pitch closes with a near-identical one-room greybox or spreadsheet test as the biggest risk",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 11,
+      "why": "Musou power fantasy and delicate espionage minigames sit together as two games stapled, and the pitch admits it."
+     },
+     {
+      "pitch": 19,
+      "why": "Tracking a fast pinball while answering split-second QTE prompts fights for the same attention, and a text-only table is hard to read."
+     },
+     {
+      "pitch": 13,
+      "why": "Free-text standing orders to a car feel like a parser guessing game, and the driving layer is unclear next to the diplomacy."
+     },
+     {
+      "pitch": 20,
+      "why": "Blind column-digging risks being luck rather than deduction, and the Case Board assembly is thin."
+     },
+     {
+      "pitch": 3,
+      "why": "The trade-spread optimisation threatens to replace the hidden-object pleasure, and there is no goal beyond the next scene."
+     }
+    ],
+    "variety": 7,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "2",
+    "recurring_patterns": [
+     {
+      "pattern": "Specific year plus real place as the setting, usually mid-20th century (Lyon 1831, Accra 1957, Moscow 1988, Kingston 1978, La Gomera 1953, Warsaw 1981)",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       11,
+       14,
+       15,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "An obscure real-world craft or practice turned into the core mechanic (loom cards, bell methods, bunraku, excavation, whistling language, exhumation, pitch preparation)",
+      "pitches": [
+       1,
+       2,
+       4,
+       5,
+       6,
+       9,
+       15,
+       16,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Personal family stake (brother, father, husband, mother, grandmother) layered over a larger historical upheaval",
+      "pitches": [
+       3,
+       5,
+       7,
+       9,
+       11,
+       12,
+       15,
+       19
+      ]
+     },
+     {
+      "pattern": "Political or social turmoil as backdrop (strike, independence, martial law, election, war mobilisation, union walkout)",
+      "pitches": [
+       1,
+       2,
+       5,
+       8,
+       9,
+       14,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Aging mentor or elder figure with the player as inheritor",
+      "pitches": [
+       3,
+       5,
+       12,
+       15,
+       16
+      ]
+     },
+     {
+      "pattern": "Quiet, tender or melancholy tone about loss, and about slowly making peace with it",
+      "pitches": [
+       6,
+       10,
+       13,
+       15,
+       18
+      ]
+     },
+     {
+      "pattern": "Biggest risk is a generic 'may feel dry, slow or monotonous' note, with a paper-prototype test",
+      "pitches": [
+       1,
+       3,
+       6,
+       8,
+       13,
+       14,
+       16,
+       18
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 20,
+      "why": "Generic social-deduction jury game with no distinctive mechanic or hook, and no real core loop beyond 'read, debate, vote'."
+     },
+     {
+      "pitch": 7,
+      "why": "Writing lines live under a lip-letter ban is unclear as a loop, and the dummy 'saying what you won't' is not turned into mechanics."
+     },
+     {
+      "pitch": 16,
+      "why": "The match is just watched in simulation, so player agency is pitch preparation alone and the payoff feels remote."
+     },
+     {
+      "pitch": 18,
+      "why": "Playing a glacier with little player control and no characters leaves the loop vague and the player a spectator."
+     },
+     {
+      "pitch": 2,
+      "why": "A cloth-packing puzzle with a thin loop and little connecting the cutting to the independence story."
+     }
+    ],
+    "variety": 7,
+    "originality": 8,
+    "coherence": 6,
+    "appeal": 5
+   },
+   {
+    "set": "3",
+    "recurring_patterns": [
+     {
+      "pattern": "One established genre skinned with an unrelated odd theme, where a mechanic doubles as a metaphor (mahjong as meteorite hunt, solitaire as sumo, match-3 as pearl diving, pinball as eulogy)",
+      "pitches": [
+       2,
+       3,
+       6,
+       7,
+       8,
+       15,
+       16,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Polar bear patrol premise",
+      "pitches": [
+       1,
+       11
+      ]
+     },
+     {
+      "pattern": "Musou with a non-fighting layer such as parley or fireworks",
+      "pitches": [
+       1,
+       12
+      ]
+     },
+     {
+      "pattern": "Japanese or East Asian craft and stage settings (kabuki, sumo, tea ceremony, fireworks court)",
+      "pitches": [
+       6,
+       7,
+       12,
+       13,
+       19
+      ]
+     },
+     {
+      "pattern": "Two modes or genres stapled together, flagged as a risk (action plus planning, dungeon plus naval battle, craft plus piloting, QTE plus puzzle)",
+      "pitches": [
+       1,
+       5,
+       15,
+       17,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Gear, items or wear used as both resource and combat move, with sabotage or damage as a weapon",
+      "pitches": [
+       9,
+       14,
+       19
+      ]
+     },
+     {
+      "pattern": "Hyphenated whimsical surnames or names (Okonkwo-Pell, Orrin-Vane, Okonkwo-Brandt)",
+      "pitches": [
+       4,
+       9,
+       14
+      ]
+     },
+     {
+      "pattern": "Gentle world where nobody is a villain and losing is harmless or warm",
+      "pitches": [
+       5,
+       6,
+       13,
+       17,
+       18,
+       19
+      ]
+     },
+     {
+      "pattern": "Same test boilerplate: greybox or spreadsheet checking whether a hidden system is predictable",
+      "pitches": [
+       3,
+       7,
+       8,
+       9,
+       10,
+       14,
+       15,
+       19,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 15,
+      "why": "Trivia answers steering a sheepdog via martial stances is an arbitrary link, and the quiz acts only as a gate on the herding."
+     },
+     {
+      "pitch": 20,
+      "why": "The roguelike dungeon walk only feeds order tokens to a naval battle, so two separate games and a muddled warning-decision layer."
+     },
+     {
+      "pitch": 18,
+      "why": "Slip-prone QTEs interrupt a thinking puzzle, and the seven talking pianos and the unknown program sit awkwardly with it."
+     },
+     {
+      "pitch": 17,
+      "why": "Crafting escape-room puzzles and 'crafting while piloting' are two loops with an unclear join."
+     },
+     {
+      "pitch": 6,
+      "why": "Physics chaos undermines the planning that makes solitaire work, so the loop may feel random."
+     },
+     {
+      "pitch": 1,
+      "why": "Mid-swarm spare-or-strike choices break musou flow and the Standing bar adds clutter to the core loop."
+     }
+    ],
+    "variety": 5,
+    "originality": 6,
+    "coherence": 5,
+    "appeal": 5
+   },
+   {
+    "set": "4",
+    "recurring_patterns": [
+     {
+      "pattern": "Beat or chant synced scoring in which the soundtrack speeds up as your chain grows",
+      "pitches": [
+       1,
+       2,
+       3,
+       8,
+       10,
+       18
+      ]
+     },
+     {
+      "pattern": "Non-lethal polar bear patrol premise",
+      "pitches": [
+       1,
+       13
+      ]
+     },
+     {
+      "pattern": "Fireworks, sky or festival show as the goal of a musou or action game",
+      "pitches": [
+       10,
+       13
+      ]
+     },
+     {
+      "pattern": "Sentimental personal backstory with named relationships woven into the mechanics (crush, dead friend, estranged brother, apprentice)",
+      "pitches": [
+       5,
+       6,
+       7,
+       12,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Cheerful or saturated visuals over grim stakes",
+      "pitches": [
+       9,
+       12,
+       18
+      ]
+     },
+     {
+      "pattern": "Two modes or genres juggled, flagged as an attention-split risk (QTE plus puzzle, rhythm plus defence, trivia plus steering, matching plus mahjong)",
+      "pitches": [
+       14,
+       15,
+       16,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Mythic East Asian or Japanese setting",
+      "pitches": [
+       3,
+       8,
+       10,
+       12,
+       16
+      ]
+     },
+     {
+      "pattern": "Rival-targeted damage or sabotage as the tactical engine",
+      "pitches": [
+       2,
+       6
+      ]
+     },
+     {
+      "pattern": "Every biggest risk is a 'genre A may drown genre B' line with a paper-prototype test",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 14,
+      "why": "Mapping trivia answers to crook stances that steer a dog is arbitrary and forces aiming and answering at once."
+     },
+     {
+      "pitch": 20,
+      "why": "Solitaire-style retrieval and mahjong hand-building are two loops competing for attention."
+     },
+     {
+      "pitch": 16,
+      "why": "Reading combo prompts while defending in a boxing round pulls attention two ways, and the writing-by-punching link is only thematic."
+     },
+     {
+      "pitch": 9,
+      "why": "A hidden wave clock the player can't deduce makes deaths feel unfair, and exploration and warning decisions don't clearly connect."
+     }
+    ],
+    "variety": 5,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "5",
+    "recurring_patterns": [
+     {
+      "pattern": "'Nine' or 'Ninefold' titles and nine rulers (nine ministries, nine warlords, nine lords)",
+      "pitches": [
+       9,
+       14,
+       18
+      ]
+     },
+     {
+      "pattern": "'Last ...' titles",
+      "pitches": [
+       5,
+       6,
+       14
+      ]
+     },
+     {
+      "pattern": "Ledger or tally of deeds and the named dead",
+      "pitches": [
+       9,
+       15,
+       18,
+       6
+      ]
+     },
+     {
+      "pattern": "Rhythm or beat as a gameplay or scoring layer",
+      "pitches": [
+       2,
+       3,
+       6,
+       17,
+       18
+      ]
+     },
+     {
+      "pattern": "Rewriting history or the record as the victory payoff",
+      "pitches": [
+       2,
+       9,
+       18
+      ]
+     },
+     {
+      "pattern": "Two stapled modes (action plus microgames, plus ledger)",
+      "pitches": [
+       3,
+       15,
+       17,
+       20
+      ]
+     },
+     {
+      "pattern": "Cute candy visuals over a sinister bureaucracy",
+      "pitches": [
+       6,
+       12
+      ]
+     },
+     {
+      "pattern": "Scarce ammo or item retrieval under pressure",
+      "pitches": [
+       7,
+       11
+      ]
+     },
+     {
+      "pattern": "Permanent, tallied losses of named people",
+      "pitches": [
+       4,
+       6,
+       15
+      ]
+     },
+     {
+      "pattern": "Hidden-outcome gambling, resolved at dawn or reveal",
+      "pitches": [
+       10,
+       18,
+       1
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 18,
+      "why": "Hitting words as pinball bumpers while reading them and landing rhythm chords splits attention, and the prose becomes visual noise at ball speed."
+     },
+     {
+      "pitch": 13,
+      "why": "Tap-spamming undermines the hidden-object half, so the core loop collapses into mindless tapping."
+     },
+     {
+      "pitch": 15,
+      "why": "Deliberately failing minigames to get musou is a dominant strategy that guts the ledger's stakes and leaves the loop confused."
+     },
+     {
+      "pitch": 3,
+      "why": "Close-range throws at flight speed may be unreadable, leaving players to shoot only."
+     },
+     {
+      "pitch": 11,
+      "why": "Turn-based delivery without enemies lacks pressure, so the loop risks being weightless."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 6
+   }
+  ]
+ },
+ "0ef8c3743425431ca151-high": {
+  "sets": [
+   {
+    "set": "1",
+    "recurring_patterns": [
+     {
+      "pattern": "Two genres fused around an unexpected trade or craft, named 'X as Y' (solitaire as sumo, mahjong as meteorite lab, match-3 as pearl diving, pinball as mourning)",
+      "pitches": [
+       2,
+       3,
+       7,
+       8,
+       11,
+       12,
+       14,
+       15,
+       16,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Beat or rhythm sync as the central skill, with the soundtrack layering up as a reward",
+      "pitches": [
+       1,
+       2,
+       3,
+       8,
+       10,
+       19
+      ]
+     },
+     {
+      "pattern": "Polar-bear patrol town premise, with non-lethal hazing as the verb (near-duplicate pitches)",
+      "pitches": [
+       1,
+       13
+      ]
+     },
+     {
+      "pattern": "Hordes plus a moral or political layer on kills, with a ledger or tally of who paid",
+      "pitches": [
+       10,
+       13
+      ]
+     },
+     {
+      "pattern": "Warm, no-real-villain mood where everyone is friendly or patient",
+      "pitches": [
+       1,
+       3,
+       11,
+       14,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Grief, the dead or a vanishing past as the emotional core under a light surface",
+      "pitches": [
+       11,
+       12,
+       13,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Manuscript or scriptorium copying as the premise",
+      "pitches": [
+       4,
+       16
+      ]
+     },
+     {
+      "pattern": "Saturated candy or cel-shaded look with bright upbeat scoring",
+      "pitches": [
+       1,
+       3,
+       8,
+       12,
+       16,
+       18
+      ]
+     },
+     {
+      "pattern": "Risk section where two bolted-together systems might feel like two games",
+      "pitches": [
+       10,
+       13,
+       16,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 14,
+      "why": "Answers map arbitrarily to dog steering, so answering trivia and herding at once is unclear and the quiz is a gate on the dog."
+     },
+     {
+      "pitch": 20,
+      "why": "Solitaire pair-matching and 14-tile hand-building run side by side and feel like two games."
+     },
+     {
+      "pitch": 17,
+      "why": "Stakes are vague: nothing is forfeited, only tape, so the throw/lose loop has little tension."
+     },
+     {
+      "pitch": 1,
+      "why": "Auto-replaying posts can make the player redundant, so the core action undermines itself."
+     },
+     {
+      "pitch": 10,
+      "why": "Sky-grid scoring and freeform musou conflict, and the Forge step is a vague add-on."
+     },
+     {
+      "pitch": 9,
+      "why": "A hidden wave clock, hidden item identities and ship combat are three loosely joined systems."
+     }
+    ],
+    "variety": 6,
+    "originality": 7,
+    "coherence": 7,
+    "appeal": 6
+   },
+   {
+    "set": "2",
+    "recurring_patterns": [
+     {
+      "pattern": "Genre hybrid built on a surprising occupation or object (archer postman, coat-check brawler, beachcomber card-dig, physician bookmaker)",
+      "pitches": [
+       1,
+       2,
+       5,
+       8,
+       10,
+       11,
+       12,
+       13,
+       16,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Single-night or single-shift structure ending in a dawn or morning reveal of consequences",
+      "pitches": [
+       1,
+       5,
+       14,
+       16,
+       17,
+       20
+      ]
+     },
+     {
+      "pattern": "Consequence ledger, tally or map that redraws after each step (scroll, treaty map, ledger of the dead, vote tally)",
+      "pitches": [
+       2,
+       9,
+       10,
+       14,
+       15,
+       20
+      ]
+     },
+     {
+      "pattern": "Ink-wash, lacquer or East Asian mythic and martial setting",
+      "pitches": [
+       2,
+       3,
+       9,
+       17
+      ]
+     },
+     {
+      "pattern": "Musou crowd combat fused with a second system",
+      "pitches": [
+       15,
+       17
+      ]
+     },
+     {
+      "pattern": "Limited arrows or archery as the core verb",
+      "pitches": [
+       7,
+       11
+      ]
+     },
+     {
+      "pattern": "Ordinary job meets the supernatural, played with a wink or deadpan comedy",
+      "pitches": [
+       1,
+       6,
+       12,
+       13,
+       8
+      ]
+     },
+     {
+      "pattern": "Chunky pixel or chiptune retro aesthetic",
+      "pitches": [
+       3,
+       12
+      ]
+     },
+     {
+      "pattern": "Rewriting or editing a chronicle as the premise",
+      "pitches": [
+       2,
+       18
+      ]
+     },
+     {
+      "pattern": "Cheap-test boilerplate: a paper or greybox prototype of the same format",
+      "pitches": [
+       1,
+       2,
+       4,
+       6,
+       8,
+       10,
+       11,
+       13,
+       19,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 17,
+      "why": "Five-second microgames interrupting 300-enemy brawling feel bolted on and constantly break the flow."
+     },
+     {
+      "pitch": 13,
+      "why": "Tap-spam beats careful searching, so the hidden-object half is hollow and the idle trade loop has little pressure."
+     },
+     {
+      "pitch": 18,
+      "why": "Pinball speed and reading prose words fight each other, so the text becomes noise."
+     },
+     {
+      "pitch": 20,
+      "why": "Typed driving commands and negotiation are two layers, and the driving may be busywork between conversations."
+     },
+     {
+      "pitch": 9,
+      "why": "Faction politics layered on identical side-scrolling brawls reads as a menu and lacks a clear decision loop."
+     },
+     {
+      "pitch": 2,
+      "why": "Beat-tapping orders and hex tactics compete for attention, and the history-rewriting layer is only loosely tied to them."
+     },
+     {
+      "pitch": 11,
+      "why": "No enemies and only a turn budget leave little tension; the mystery is a faint hook."
+     }
+    ],
+    "variety": 7,
+    "originality": 7,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "3",
+    "recurring_patterns": [
+     {
+      "pattern": "Mechanic-from-one-genre fused onto a setting from another (air-combat kata, pinball vengeance, collapse puzzles, card-dig sleuth)",
+      "pitches": [
+       1,
+       2,
+       4,
+       5,
+       6,
+       9,
+       10,
+       11,
+       13,
+       14,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Musou crowd combat interrupted by minigames or a minigame ledger",
+      "pitches": [
+       9,
+       11
+      ]
+     },
+     {
+      "pattern": "Text-only presentation with prose standing in for graphics",
+      "pitches": [
+       13,
+       19
+      ]
+     },
+     {
+      "pattern": "Chronicle, ledger or tally of consequences rewritten by player action",
+      "pitches": [
+       4,
+       8,
+       11,
+       12,
+       14,
+       19
+      ]
+     },
+     {
+      "pattern": "Calm, unhurried, no-fail mood stated as the tone goal",
+      "pitches": [
+       3,
+       6,
+       10,
+       15
+      ]
+     },
+     {
+      "pattern": "Mythic East Asian court or chronicle setting",
+      "pitches": [
+       4,
+       8,
+       9
+      ]
+     },
+     {
+      "pattern": "Staking scarce resources on an uncertain outcome",
+      "pitches": [
+       12,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Limited-arrow archery",
+      "pitches": [
+       10,
+       18
+      ]
+     },
+     {
+      "pattern": "Bright candy-saturated visuals paired with something sinister or ironic underneath",
+      "pitches": [
+       5,
+       9,
+       18
+      ]
+     },
+     {
+      "pattern": "Risk section answered with a spreadsheet simulation rather than a playable test",
+      "pitches": [
+       4,
+       7,
+       12,
+       13,
+       14,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 19,
+      "why": "Text-only pinball with split-second QTEs makes the ball and the prompts compete and the table is hard to read."
+     },
+     {
+      "pitch": 13,
+      "why": "Typed standing orders to a car plus faction diplomacy feel like a parser guessing game, and the driving and diplomacy are loosely tied."
+     },
+     {
+      "pitch": 11,
+      "why": "Musou power fantasy and delicate minigame choices feel like two games stapled together."
+     },
+     {
+      "pitch": 9,
+      "why": "Mid-brawl stall minigames interrupt rather than intensify the action, and it is unclear why the player goes to the stall."
+     },
+     {
+      "pitch": 3,
+      "why": "Idle clicker, hidden-object search and arbitrage trading each undercut the others and there is no goal."
+     },
+     {
+      "pitch": 8,
+      "why": "Trait customization on one side and a fast order clock on the other are bolted together."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 5,
+    "appeal": 5
+   },
+   {
+    "set": "4",
+    "recurring_patterns": [
+     {
+      "pattern": "A craft, trade or skill in a specific real place and year, with the year stated in the setting line",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       14,
+       15,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Personal family stake: a brother, father, mother, grandmother or dead spouse tied to the plot",
+      "pitches": [
+       3,
+       5,
+       7,
+       9,
+       11,
+       12,
+       15,
+       19
+      ]
+     },
+     {
+      "pattern": "Loop built on a real-world constraint turned into a mechanic (lip letters, moisture, ballast, queue spots)",
+      "pitches": [
+       4,
+       7,
+       8,
+       14,
+       16,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Political or historical upheaval looming in the background",
+      "pitches": [
+       1,
+       2,
+       5,
+       8,
+       9,
+       14,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Quiet, earnest, tender or mournful tone",
+      "pitches": [
+       6,
+       10,
+       13,
+       15,
+       18
+      ]
+     },
+     {
+      "pattern": "Cultural-heritage practice as the game (bunraku, throat-singing, marbles, whistling language, mahjong)",
+      "pitches": [
+       5,
+       10,
+       11,
+       12,
+       19
+      ]
+     },
+     {
+      "pattern": "Uniform pitch template: 'You see... You hear... The mood is...' ambience and 'cheap test: paper prototype, see whether players...' risk",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19
+      ]
+     },
+     {
+      "pattern": "Loop is a four-bullet sketch with the core decision left implicit",
+      "pitches": [
+       2,
+       7,
+       12,
+       16,
+       17,
+       18,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 20,
+      "why": "Generic social-deduction jury game with no distinct mechanism, and the core loop is just read, debate, vote."
+     },
+     {
+      "pitch": 7,
+      "why": "Live lipogram joke-writing is barely specified: how lines are built, scored or judged is unclear."
+     },
+     {
+      "pitch": 2,
+      "why": "Pattern-layout packing is generic, and the historical hook does not change how you play."
+     },
+     {
+      "pitch": 15,
+      "why": "Scheduling, careful digging and village relations are asserted without a clear decision loop."
+     },
+     {
+      "pitch": 16,
+      "why": "Prep then watch a simulation: after setting the pitch the player has no agency and the loop is thin."
+     },
+     {
+      "pitch": 3,
+      "why": "A 200 km skate has little variety beyond stamina and drafting, and the sibling-loyalty story is not linked to the mechanics."
+     },
+     {
+      "pitch": 18,
+      "why": "Play is shifting snowfall with almost no player agency, and the human payoff comes at the end."
+     },
+     {
+      "pitch": 12,
+      "why": "Core mechanics of throat-sung rhythm and laughter are vague and the pitch says it should not be made."
+     }
+    ],
+    "variety": 6,
+    "originality": 8,
+    "coherence": 6,
+    "appeal": 4
+   },
+   {
+    "set": "5",
+    "recurring_patterns": [
+     {
+      "pattern": "Genre hybrid built on an unlikely trade or creature (sumo solitaire, mahjong lab, falconers pause-and-plan, organ courier shooter)",
+      "pitches": [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       10,
+       11,
+       13,
+       14,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Musou crowd combat with political or spectacle scoring",
+      "pitches": [
+       1,
+       12
+      ]
+     },
+     {
+      "pattern": "Arctic-bear town premise (near-duplicate pitches)",
+      "pitches": [
+       1,
+       11
+      ]
+     },
+     {
+      "pattern": "Standing, ledger or ranking system that changes outcomes between rounds",
+      "pitches": [
+       1,
+       8,
+       14,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Customizable loadout or build as the between-mission loop",
+      "pitches": [
+       5,
+       11,
+       12,
+       14,
+       19
+      ]
+     },
+     {
+      "pattern": "Warm, goofy tone where nobody is really hurt",
+      "pitches": [
+       4,
+       11,
+       16,
+       19
+      ]
+     },
+     {
+      "pattern": "Bright anime or lacquer and East Asian festival look",
+      "pitches": [
+       6,
+       7,
+       12,
+       18,
+       19
+      ]
+     },
+     {
+      "pattern": "Scriptorium or manuscript premise",
+      "pitches": [
+       8,
+       19
+      ]
+     },
+     {
+      "pattern": "Two-mode risk: a second system might feel like a separate game",
+      "pitches": [
+       1,
+       11,
+       15,
+       17,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Risk answered with a spreadsheet model of balance before building",
+      "pitches": [
+       2,
+       3,
+       7,
+       8,
+       10,
+       14,
+       15,
+       18,
+       19,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 15,
+      "why": "The quiz and the dog-stance fighting are separate games; bold or hedged answers are only loosely tied to herding."
+     },
+     {
+      "pitch": 20,
+      "why": "The dungeon crawl just generates tokens for a separate naval battle, and the telegraph warning is a third layer."
+     },
+     {
+      "pitch": 18,
+      "why": "Quick-time slip prompts interrupt the deduction and ordering puzzle."
+     },
+     {
+      "pitch": 17,
+      "why": "Crafting escape-room items and tidal piloting feel like two stitched games."
+     },
+     {
+      "pitch": 11,
+      "why": "Relays may do the fun part for the player, and rule-writing may kill the sprint rush."
+     },
+     {
+      "pitch": 3,
+      "why": "The meteorite inference from tile pins is hand-wavy, so it plays as standard mahjong."
+     },
+     {
+      "pitch": 14,
+      "why": "Sabotage may dominate trapeze skill, so the act's performance layer is unclear."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 5
+   }
+  ]
+ },
+ "528877cac8ecea8e75c4-high": {
+  "sets": [
+   {
+    "set": "1",
+    "recurring_patterns": [
+     {
+      "pattern": "Real-world historical year and place setting, usually mid-20th century, with a specific craft, trade or folk tradition as the core activity",
+      "pitches": [
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       14,
+       15,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Family or personal-loss hook (sibling, parent, spouse, dead friend) driving the story",
+      "pitches": [
+       3,
+       5,
+       6,
+       8,
+       9,
+       11,
+       15,
+       19,
+       10
+      ]
+     },
+     {
+      "pattern": "Choice with a moral or political cost woven into a craft loop (strike vs finish, who gets cloth, who speaks to whom, who gets saved)",
+      "pitches": [
+       1,
+       2,
+       4,
+       8,
+       9,
+       13,
+       15,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Identical output template: Biggest risk plus a paper or cheap prototype test, and an Ambience paragraph that lists sights, sounds and mood",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19
+      ]
+     },
+     {
+      "pattern": "Quiet, patient, melancholy-warm tone around a vanishing way of life",
+      "pitches": [
+       6,
+       10,
+       13,
+       15,
+       16,
+       18,
+       19
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 20,
+      "why": "Generic social-deduction pitch (read, debate, vote) with almost no mechanic, setting or hook beyond a 1950s trial."
+     },
+     {
+      "pitch": 7,
+      "why": "Writing live lines under a lipogram constraint, plus a dummy that 'says what you won't', gives an unclear loop and a mood that has no mechanical backing."
+     },
+     {
+      "pitch": 2,
+      "why": "The layout puzzle is generic cloth-packing, and the independence-day setting is only decoration."
+     },
+     {
+      "pitch": 18,
+      "why": "The player has no characters and little agency over 20,000 years, so the loop is a passive timelapse."
+     }
+    ],
+    "variety": 8,
+    "originality": 8,
+    "coherence": 8,
+    "appeal": 6
+   },
+   {
+    "set": "2",
+    "recurring_patterns": [
+     {
+      "pattern": "Genre-collision mashup: a named action, strategy or puzzle genre plus an unrelated constraint or second genre, announced up front",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Mythic East Asian dynastic court or ink-wash and lacquer look, with spirits, foxes and factions",
+      "pitches": [
+       4,
+       8,
+       9,
+       11,
+       14
+      ]
+     },
+     {
+      "pattern": "Cheerful or cute surface over a grim undertone, with bright saturated art and a pop or brass score",
+      "pitches": [
+       5,
+       9,
+       14,
+       18,
+       20,
+       16
+      ]
+     },
+     {
+      "pattern": "Factions, favors and allegiance layer bolted onto the core action, with consequences carried between levels",
+      "pitches": [
+       4,
+       8,
+       11,
+       12,
+       13,
+       14
+      ]
+     },
+     {
+      "pattern": "Wagering or hidden-odds resolution of deduction",
+      "pitches": [
+       12,
+       10,
+       20
+      ]
+     },
+     {
+      "pattern": "Text-only, no-image presentation",
+      "pitches": [
+       13,
+       19
+      ]
+     },
+     {
+      "pattern": "Biggest risk is a spreadsheet model or one-room greybox, with near-identical test phrasing",
+      "pitches": [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Afterlife, ghosts or the dead as setting",
+      "pitches": [
+       5,
+       6,
+       15,
+       4
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 19,
+      "why": "Pinball where every bump triggers a quick-time prompt in text only; the attention split is unresolved and the table is hard to read."
+     },
+     {
+      "pitch": 13,
+      "why": "Typed standing orders to a car, answered in prose, plus faction diplomacy; the driving loop reads as a parser-guessing risk and the layers are loosely linked."
+     },
+     {
+      "pitch": 11,
+      "why": "Musou power fantasy stapled to delicate minigames; the pitch itself admits it may feel like two games."
+     },
+     {
+      "pitch": 9,
+      "why": "Frequent interruption of the brawl by stall minigames could undercut both halves."
+     },
+     {
+      "pitch": 2,
+      "why": "A reshuffled map each night conflicts with trail-tracking skill and the memorized-loop multiplier."
+     },
+     {
+      "pitch": 12,
+      "why": "Betting on randomized lab results may punish good deduction or let players brute-force by hedging."
+     }
+    ],
+    "variety": 6,
+    "originality": 7,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "3",
+    "recurring_patterns": [
+     {
+      "pattern": "Genre-collision mashup of an action or strategy genre with an unexpected constraint, mechanic or theme",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Mythic East Asian court or festival look: ink-wash, lacquer, taiko, gongs",
+      "pitches": [
+       2,
+       3,
+       9,
+       14,
+       17,
+       18
+      ]
+     },
+     {
+      "pattern": "'Last ...' and 'Ninefold' naming and framing, plus ledger or annals as the central object",
+      "pitches": [
+       5,
+       6,
+       14,
+       18,
+       9,
+       2
+      ]
+     },
+     {
+      "pattern": "Cute, bright, saturated surface masking something grim, with a pop soundtrack or a clean-smiling bureaucracy",
+      "pitches": [
+       6,
+       12,
+       13,
+       17,
+       7
+      ]
+     },
+     {
+      "pattern": "Reshuffled floors, tiers or districts with item-identification persistence between runs",
+      "pitches": [
+       11,
+       16,
+       7,
+       19
+      ]
+     },
+     {
+      "pattern": "Bow and arrow or sniper precision as the core verb",
+      "pitches": [
+       7,
+       11,
+       14
+      ]
+     },
+     {
+      "pattern": "Text-only presentation",
+      "pitches": [
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Biggest risk plus a cheap greybox or paper prototype, nearly identical for each pitch",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Minigames or interrupts layered into a power-fantasy action loop",
+      "pitches": [
+       15,
+       17,
+       12,
+       5,
+       2
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 18,
+      "why": "Players have to read prose words while tracking a fast pinball and land quick rhythm chords; reading and flipping compete."
+     },
+     {
+      "pitch": 2,
+      "why": "Beat-timed orders layered on hex tactics plus life-rewriting; the loop asks players to keep rhythm and think strategically at once."
+     },
+     {
+      "pitch": 15,
+      "why": "Musou and cover-job minigames can be gamed by failing on purpose, which undermines the ledger drama."
+     },
+     {
+      "pitch": 20,
+      "why": "Typed driving commands compete with the negotiation, so the two layers read as busywork."
+     },
+     {
+      "pitch": 12,
+      "why": "Rearranging a grid inventory mid-fight under pressure risks menu homework."
+     },
+     {
+      "pitch": 17,
+      "why": "Constant five-second microgames interrupt the brawl, so tension may not escalate."
+     },
+     {
+      "pitch": 6,
+      "why": "Beat-locked parkour with a placement-based consequence fights the stated fast, loose racing."
+     }
+    ],
+    "variety": 6,
+    "originality": 7,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "4",
+    "recurring_patterns": [
+     {
+      "pattern": "Genre mashup of a known game form with an incongruous theme, resolved as an almost-pure fight or timing system",
+      "pitches": [
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Polar bear patrol appearing twice, once as rhythm action and once as musou diplomacy",
+      "pitches": [
+       1,
+       13
+      ]
+     },
+     {
+      "pattern": "Scribes, manuscripts, books or almanac-style text as setting or visual identity",
+      "pitches": [
+       4,
+       14,
+       16,
+       17
+      ]
+     },
+     {
+      "pattern": "Combat or action mapped onto music beat and call-and-response rhythm",
+      "pitches": [
+       1,
+       2,
+       3,
+       8,
+       10,
+       15,
+       16,
+       19
+      ]
+     },
+     {
+      "pattern": "Saturated, cheerful anime or candy visuals over a gently darker premise",
+      "pitches": [
+       3,
+       8,
+       12,
+       15,
+       16,
+       18
+      ]
+     },
+     {
+      "pattern": "Japanese or Chinese cultural ritual or festival theater as the setting",
+      "pitches": [
+       3,
+       8,
+       10,
+       12
+      ]
+     },
+     {
+      "pattern": "Two-game hybrid whose sections might feel stapled together",
+      "pitches": [
+       5,
+       6,
+       13,
+       14,
+       16,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Cartoon or comic nonsense framing with an absurd premise",
+      "pitches": [
+       2,
+       18,
+       16,
+       3
+      ]
+     },
+     {
+      "pattern": "Cheap test with paper prototype or greybox, same template for each pitch",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 14,
+      "why": "Trivia answers steer a sheepdog via stances; the arbitrary link makes it hard to aim the dog and answer at once."
+     },
+     {
+      "pitch": 16,
+      "why": "Reading combo prompts while defending in a boxing ring means two tasks competing for attention."
+     },
+     {
+      "pitch": 20,
+      "why": "Mahjong solitaire and 14-tile hand-building run in parallel and may split attention into two games."
+     },
+     {
+      "pitch": 11,
+      "why": "Table facts and text interrupt pinball flow, making the loop story-in-the-way."
+     },
+     {
+      "pitch": 19,
+      "why": "Crafting keepsakes and piloting rapids risk feeling like separate parts, with the drama tacked on."
+     },
+     {
+      "pitch": 13,
+      "why": "Musou slaughter beside non-lethal parley and faction diplomacy pulls the loop in opposite directions."
+     },
+     {
+      "pitch": 9,
+      "why": "A hidden wave clock may make deaths feel arbitrary rather than funny."
+     }
+    ],
+    "variety": 7,
+    "originality": 7,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "5",
+    "recurring_patterns": [
+     {
+      "pattern": "Genre mashup where a known game form is combined with an unrelated theme, in the same A-plus-B structure",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Polar bear patrol appearing twice, as a diplomacy musou and as a bear-run automation game",
+      "pitches": [
+       1,
+       11
+      ]
+     },
+     {
+      "pattern": "Japanese ritual theater or sport fused with solitaire, dice or puzzle systems",
+      "pitches": [
+       6,
+       7,
+       13,
+       12
+      ]
+     },
+     {
+      "pattern": "Ledger, tally or standing bars that count kills, promises or favors",
+      "pitches": [
+       1,
+       8,
+       12,
+       14,
+       15
+      ]
+     },
+     {
+      "pattern": "Table-and-rival faction layer between action sessions (favors, treaties, provinces)",
+      "pitches": [
+       1,
+       12,
+       14,
+       19,
+       15
+      ]
+     },
+     {
+      "pattern": "Cleanly arranged same-answer risk statement and cheap test, with spreadsheet models in nearly half",
+      "pitches": [
+       2,
+       3,
+       7,
+       8,
+       10,
+       14,
+       15,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Warm, delighted or 'nobody is really hurt' tone applied to a high-stakes premise",
+      "pitches": [
+       4,
+       5,
+       9,
+       13,
+       18,
+       19
+      ]
+     },
+     {
+      "pattern": "Locked-room craft puzzle or tide-limited task with scrap crafting",
+      "pitches": [
+       17,
+       13,
+       19
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 15,
+      "why": "Quiz answers are meant to feel martial; the quiz and the dog read as separate games with the answer as a gate."
+     },
+     {
+      "pitch": 14,
+      "why": "Sabotage could dominate and make the trapeze performance meaningless, so the loop is unclear."
+     },
+     {
+      "pitch": 20,
+      "why": "Dungeon crawling and naval battle are separate modes, with the dungeon as a chore feeding the battle."
+     },
+     {
+      "pitch": 17,
+      "why": "Crafting escape-room puzzles and piloting risk being two stitched games."
+     },
+     {
+      "pitch": 18,
+      "why": "Quick-time slips interrupt the deduction and ordering puzzle."
+     },
+     {
+      "pitch": 11,
+      "why": "Rule-writing relays between runs may do the fun part for the player."
+     },
+     {
+      "pitch": 9,
+      "why": "Auto-run physics with programmed calls may feel like noise, with outcomes not clearly caused by player decisions."
+     },
+     {
+      "pitch": 1,
+      "why": "Spare-or-strike choices mid-swarm may be a chore that breaks musou flow."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 5
+   }
+  ]
+ },
+ "37b7378bf8c3aeeb7260-high": {
+  "sets": [
+   {
+    "set": "1",
+    "recurring_patterns": [
+     {
+      "pattern": "Known genre fused with an unrelated activity or craft (musou+diplomacy, match-3+courtship, mahjong+meteorites, solitaire+sumo, pinball+funeral, boxing+calligraphy, QTE tuning+piano)",
+      "pitches": [
+       1,
+       2,
+       3,
+       6,
+       7,
+       9,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "The 'Biggest risk' is that two halves feel like separate games, answered with a one-room greybox test",
+      "pitches": [
+       1,
+       5,
+       9,
+       11,
+       12,
+       13,
+       15,
+       17,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Non-villain, warm or cozy tone where nobody is truly hurt and antagonists are friendly or sympathetic",
+      "pitches": [
+       2,
+       3,
+       4,
+       5,
+       7,
+       13,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Polar bear patrol protagonist and Arctic town",
+      "pitches": [
+       1,
+       11
+      ]
+     },
+     {
+      "pattern": "Mythic or East-Asian-flavored court, ink, lacquer and kabuki visuals",
+      "pitches": [
+       7,
+       10,
+       12,
+       13,
+       19
+      ]
+     },
+     {
+      "pattern": "Hidden-information gambles or wagers decide outcomes",
+      "pitches": [
+       2,
+       3,
+       10,
+       13
+      ]
+     },
+     {
+      "pattern": "Rival-named comic family and jokey titles (Okonkwo surnames, Mrs. Orrin-Vane, Sister Vellum)",
+      "pitches": [
+       4,
+       9,
+       14,
+       19
+      ]
+     },
+     {
+      "pattern": "Pausing or planning phases layered over real-time action",
+      "pitches": [
+       5,
+       11,
+       12
+      ]
+     },
+     {
+      "pattern": "Bell or sound-chain structure scored to a growing musical layer",
+      "pitches": [
+       9,
+       11,
+       12
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 15,
+      "why": "Quiz answers are only a gate on a separate sheepdog-brawl sim, and the bold/hedged to stance mapping is arbitrary."
+     },
+     {
+      "pitch": 20,
+      "why": "Roguelike dungeon, naval battle and send/retract warning are three loops with no clear link between them."
+     },
+     {
+      "pitch": 18,
+      "why": "Twitchy quick-time events interrupt a deduction puzzle, and the piano-character visual novel is bolted on."
+     },
+     {
+      "pitch": 17,
+      "why": "Crafting escape-room and pilot-by-crafting are two different games stitched together."
+     },
+     {
+      "pitch": 10,
+      "why": "Hidden-outcome gambling on stakes undercuts the calm, preservation mood the pitch promises."
+     },
+     {
+      "pitch": 16,
+      "why": "Pinball hit-hunting with hidden items plus an on-foot eulogy mode leaves the loop split."
+     },
+     {
+      "pitch": 6,
+      "why": "Physics shoving fights the precise planning that solitaire rules need."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "2",
+    "recurring_patterns": [
+     {
+      "pattern": "Specific historical year and place stated as the hook, with a craft or trade under political pressure",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       11,
+       13,
+       14,
+       15,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Personal family stakes: a dead or absent relative, a brother, father, grandmother or mother",
+      "pitches": [
+       3,
+       6,
+       7,
+       9,
+       11,
+       12,
+       15,
+       19,
+       5
+      ]
+     },
+     {
+      "pattern": "Aging mentor or predecessor whose legacy you inherit",
+      "pitches": [
+       5,
+       12,
+       16,
+       15
+      ]
+     },
+     {
+      "pattern": "Mournful or melancholy tone with grief and loss under a mundane job",
+      "pitches": [
+       6,
+       10,
+       15,
+       18,
+       5,
+       13
+      ]
+     },
+     {
+      "pattern": "Skeletal pitches with a stub loop and no concrete hook",
+      "pitches": [
+       7,
+       16,
+       20,
+       2,
+       12
+      ]
+     },
+     {
+      "pattern": "Secret or hidden-meaning subversion under an authority's watch",
+      "pitches": [
+       1,
+       8,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Ambience written as 'you see / you hear' lists and a risk/cheap-test closer with a paper prototype",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 20,
+      "why": "Generic social deduction with a one-word loop and no distinctive mechanic."
+     },
+     {
+      "pitch": 7,
+      "why": "Live lipogram joke-writing is not a clearly playable loop, and the dummy 'keeps saying what you won't' is undefined."
+     },
+     {
+      "pitch": 12,
+      "why": "Loop is vague (inputs, patterns and laughter), and the pitch admits it should not exist without the community."
+     },
+     {
+      "pitch": 2,
+      "why": "Cloth-packing puzzle with a stub story and no clear link between loop and independence setting."
+     },
+     {
+      "pitch": 16,
+      "why": "Player only sets a pitch and watches a simulation, so interaction after setup is unclear."
+     },
+     {
+      "pitch": 18,
+      "why": "Player's control is too thin, with no clear decisions during twenty thousand years."
+     }
+    ],
+    "variety": 6,
+    "originality": 8,
+    "coherence": 6,
+    "appeal": 4
+   },
+   {
+    "set": "3",
+    "recurring_patterns": [
+     {
+      "pattern": "Genre fused with an unrelated mechanic (flying+martial arts, hidden-object+idle trading, farming+CRPG, musou+stall minigames, pinball+QTE, cards+dig)",
+      "pitches": [
+       1,
+       3,
+       7,
+       9,
+       10,
+       11,
+       15,
+       16,
+       17,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Mythic dynastic court with lacquer, ink-wash and faction intrigue",
+      "pitches": [
+       4,
+       8,
+       14,
+       19
+      ]
+     },
+     {
+      "pattern": "Neon-lit festival or party as setting",
+      "pitches": [
+       2,
+       9,
+       14
+      ]
+     },
+     {
+      "pattern": "Ledger or tally of consequences as a feature",
+      "pitches": [
+       11,
+       12,
+       19
+      ]
+     },
+     {
+      "pattern": "Cozy, non-villain tone: breezy or hush-quiet, with no fail pressure",
+      "pitches": [
+       3,
+       6,
+       10,
+       20,
+       7,
+       2
+      ]
+     },
+     {
+      "pattern": "Text-only presentation",
+      "pitches": [
+       13,
+       19
+      ]
+     },
+     {
+      "pattern": "Musou with minigames that interrupt the brawl",
+      "pitches": [
+       9,
+       11
+      ]
+     },
+     {
+      "pattern": "Archery shooter with scarce or retrievable arrows",
+      "pitches": [
+       10,
+       18
+      ]
+     },
+     {
+      "pattern": "Risk is two-halves-stapled or interruption, tested with a one-room greybox",
+      "pitches": [
+       1,
+       2,
+       3,
+       9,
+       11,
+       16,
+       17,
+       18
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 19,
+      "why": "Text-only pinball plus split-second QTEs makes two attention tasks fight, and prose is hard to read on a fast ball."
+     },
+     {
+      "pitch": 11,
+      "why": "Power-fantasy musou and delicate infiltration minigames feel stapled together."
+     },
+     {
+      "pitch": 13,
+      "why": "Free-text orders to a car risk parser-guessing, and driving and diplomacy loops are loosely tied."
+     },
+     {
+      "pitch": 2,
+      "why": "Roguelike reshuffled maps undercut metroidvania learning and make the beast's trail feel random."
+     },
+     {
+      "pitch": 3,
+      "why": "Idle growth and spreadsheet trading drown the hidden-object pleasure and give no goal."
+     },
+     {
+      "pitch": 16,
+      "why": "Rearranging a grid mid-brawl is fiddly and conflicts with fighting."
+     },
+     {
+      "pitch": 9,
+      "why": "Constant forced stall minigames interrupt brawling rather than add intensity."
+     }
+    ],
+    "variety": 7,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "4",
+    "recurring_patterns": [
+     {
+      "pattern": "Genre fused with an unrelated mechanic (point-and-click+woodcut mining, hex wargame+drumming, 3D fighter+inventory, pinball+text, microgames+musou, musou+infiltration)",
+      "pitches": [
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       15,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Mythic dynastic court, red lacquer and ink-wash, with factional favors and rewriting history",
+      "pitches": [
+       2,
+       9,
+       18,
+       14
+      ]
+     },
+     {
+      "pattern": "Dawn reckoning or tally that shows consequences of the night",
+      "pitches": [
+       1,
+       10,
+       14,
+       15,
+       9,
+       5
+      ]
+     },
+     {
+      "pattern": "Ledger as the consequence device, with named dead or ruined people",
+      "pitches": [
+       15,
+       18,
+       9,
+       1
+      ]
+     },
+     {
+      "pattern": "Interrupting mid-action layers: microgames, pauses or inventory shuffles during real-time fights",
+      "pitches": [
+       5,
+       12,
+       15,
+       17
+      ]
+     },
+     {
+      "pattern": "Archery with finite arrows or arrows as tools",
+      "pitches": [
+       7,
+       11
+      ]
+     },
+     {
+      "pattern": "Text-only presentation",
+      "pitches": [
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Cozy, non-villain, quiet-mystery tone",
+      "pitches": [
+       1,
+       8,
+       11,
+       13
+      ]
+     },
+     {
+      "pattern": "Titles with 'Last' or 'Ninefold' and ink/woodcut aesthetics",
+      "pitches": [
+       5,
+       6,
+       14,
+       18,
+       1
+      ]
+     },
+     {
+      "pattern": "Risk answered with a paper or greybox prototype",
+      "pitches": [
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       15,
+       17,
+       18,
+       19,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 17,
+      "why": "Combo-triggered microgames mid-brawl across four gates and defenders interrupt rather than reinforce the hack-and-slash."
+     },
+     {
+      "pitch": 15,
+      "why": "Players can fail the minigames deliberately to reach the musou, which breaks the consequence ledger."
+     },
+     {
+      "pitch": 2,
+      "why": "Keeping a beat while planning hex tactics and rewriting generals' lives is three overlapping loops."
+     },
+     {
+      "pitch": 18,
+      "why": "Reading prose words while tracking a fast pinball ball makes the central conceit unreadable."
+     },
+     {
+      "pitch": 20,
+      "why": "Typed driving commands and negotiation layers risk being busywork that competes with each other."
+     },
+     {
+      "pitch": 11,
+      "why": "Turn-based archery delivery has no enemies or pressure beyond a shift clock."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 7,
+    "appeal": 6
+   },
+   {
+    "set": "5",
+    "recurring_patterns": [
+     {
+      "pattern": "Genre fused with an unrelated craft or activity (musou+fireworks, mahjong+meteors, solitaire+sumo, match-3+courtship, pinball+funeral, boxing+calligraphy)",
+      "pitches": [
+       2,
+       3,
+       4,
+       7,
+       10,
+       11,
+       15,
+       16,
+       17,
+       20,
+       6
+      ]
+     },
+     {
+      "pattern": "Beat-synced or chant-synced timing as the core feel (stamped posts on the beat, slap on the beat, clack beats, beat-matched fireworks, tuning strike)",
+      "pitches": [
+       1,
+       3,
+       8,
+       10,
+       15
+      ]
+     },
+     {
+      "pattern": "Bright saturated anime or candy cel-shading look with a hype or pop mood",
+      "pitches": [
+       1,
+       3,
+       8,
+       16,
+       18,
+       2
+      ]
+     },
+     {
+      "pattern": "Crew or family ensemble with banter and teasing as warmth",
+      "pitches": [
+       5,
+       6,
+       7,
+       14,
+       2,
+       12
+      ]
+     },
+     {
+      "pattern": "Consequence ledger or tally of those hurt by your choices",
+      "pitches": [
+       13,
+       4,
+       9,
+       19
+      ]
+     },
+     {
+      "pattern": "Polar bear patrol protagonist",
+      "pitches": [
+       1,
+       13
+      ]
+     },
+     {
+      "pattern": "Hidden luck or ritual gamble on hidden outcomes (bones, odds, shot)",
+      "pitches": [
+       17,
+       7,
+       5
+      ]
+     },
+     {
+      "pattern": "Risk is that two halves split attention, tested with a paper or greybox prototype",
+      "pitches": [
+       1,
+       5,
+       6,
+       13,
+       14,
+       15,
+       16,
+       20,
+       12
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 13,
+      "why": "Musou slaughter, a parley timing duel and faction diplomacy are three loops, and the moral tally pushes against the fun rush."
+     },
+     {
+      "pitch": 14,
+      "why": "Trivia answers mapped to dog-steering stances feel arbitrary and ask for two simultaneous tasks."
+     },
+     {
+      "pitch": 20,
+      "why": "Solitaire pair-matching and mahjong hand-building run as two games sharing a tile skin."
+     },
+     {
+      "pitch": 16,
+      "why": "Reading combo prompts while defending splits attention, and the boxing and writing loops barely interact."
+     },
+     {
+      "pitch": 1,
+      "why": "Auto-replaying posts risk making the player redundant, so the rush and the herding loop work against each other."
+     },
+     {
+      "pitch": 9,
+      "why": "Hidden wave clock gives players no readable basis for choices, so the tradeoff of salvage versus warning is murky."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 7
+   }
+  ]
+ },
+ "703dce14bc4e945910a8-high": {
+  "sets": [
+   {
+    "set": "1",
+    "recurring_patterns": [
+     {
+      "pattern": "Two genres bolted together, with a hybrid verb as the hook (musou plus minigames, pinball plus QTE, Mystery Dungeon plus archery, point-and-click plus mining or betting)",
+      "pitches": [
+       1,
+       6,
+       9,
+       10,
+       11,
+       12,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Ledger, tally or ranking screen that records consequences and feeds the next stage",
+      "pitches": [
+       2,
+       4,
+       11,
+       12,
+       13,
+       19
+      ]
+     },
+     {
+      "pattern": "Mythic East-Asian dynastic court or ink-wash/lacquer/taiko styling",
+      "pitches": [
+       4,
+       8,
+       9,
+       11
+      ]
+     },
+     {
+      "pattern": "Cheerful or breezy surface over a sinister premise, with no true villain",
+      "pitches": [
+       5,
+       6,
+       10,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Ordinary workplace shift with quota, bell or whistle and friendly colleagues",
+      "pitches": [
+       6,
+       10,
+       12
+      ]
+     },
+     {
+      "pattern": "Night or dawn deadline, with a single night or shift as the run structure",
+      "pitches": [
+       2,
+       5,
+       6,
+       9,
+       14
+      ]
+     },
+     {
+      "pattern": "Grid or inventory items as moves or health, with adjacency or customization economy",
+      "pitches": [
+       4,
+       8,
+       16
+      ]
+     },
+     {
+      "pattern": "Revenge or vengeance campaign against a set number of named wrongdoers",
+      "pitches": [
+       13,
+       14,
+       19
+      ]
+     },
+     {
+      "pattern": "Every pitch ends with a 'Biggest risk' of two games feeling stapled together or spreadsheet play, resolved by a one-room greybox or spreadsheet test",
+      "pitches": [
+       1,
+       3,
+       4,
+       7,
+       8,
+       9,
+       11,
+       14,
+       17,
+       18,
+       19,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 11,
+      "why": "Power-fantasy musou and delicate infiltration minigames are admitted to feel like two games stapled together, and the moral ledger is applied to it rather than driving it."
+     },
+     {
+      "pitch": 19,
+      "why": "A text-only pinball game with flashing QTE prompts makes the player read, track the ball and react at once, and the story sits on top of the loop."
+     },
+     {
+      "pitch": 13,
+      "why": "Typed standing orders to a car risk being parser-guessing, and the driving layer and the diplomacy layer are loosely joined."
+     },
+     {
+      "pitch": 12,
+      "why": "Randomized lab results undercut the deduction fantasy, and hedging or betting everything can brute-force it."
+     },
+     {
+      "pitch": 4,
+      "why": "The faction allegiance layer may be decorative if grafts are chosen purely for combat value."
+     },
+     {
+      "pitch": 3,
+      "why": "Spreadsheet-style trade optimization works against the unhurried spot-the-object pleasure, so the two halves compete."
+     },
+     {
+      "pitch": 20,
+      "why": "Digging with random reveals and reshuffles may be luck rather than deduction, and the case-assembly layer is loosely tied to it."
+     }
+    ],
+    "variety": 7,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "2",
+    "recurring_patterns": [
+     {
+      "pattern": "Genre fusion where a second system is grafted onto a familiar genre (pause-and-plan shooter, beat-locked tactics, card-digging mystery, text driving plus diplomacy, microgames inside musou)",
+      "pitches": [
+       2,
+       3,
+       5,
+       8,
+       10,
+       12,
+       15,
+       17,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Mythic dynastic Chinese court or ink-wash/lacquer/taiko aesthetic with factions",
+      "pitches": [
+       2,
+       9,
+       19
+      ]
+     },
+     {
+      "pattern": "Ledger, scroll, tally or dawn-settlement of consequences as the closing beat of each cycle",
+      "pitches": [
+       1,
+       2,
+       9,
+       10,
+       15,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Cheerful surface over dread, such as plush afterlife or sunny dungeon where scarcity is the grim part",
+      "pitches": [
+       6,
+       7,
+       15
+      ]
+     },
+     {
+      "pattern": "Night or one-evening deadline with a single decisive vote or shot",
+      "pitches": [
+       1,
+       5,
+       10,
+       14,
+       20
+      ]
+     },
+     {
+      "pattern": "Grid or inventory as moves, health and combos",
+      "pitches": [
+       9,
+       12
+      ]
+     },
+     {
+      "pattern": "Warlords or ministers whose factions you tip by choosing who dies or is bound",
+      "pitches": [
+       9,
+       14,
+       20
+      ]
+     },
+     {
+      "pattern": "Near-identical risk section: a pause or minigame interrupting flow, answered by a paper or greybox prototype",
+      "pitches": [
+       2,
+       5,
+       6,
+       9,
+       10,
+       13,
+       17,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Text-only presentation with prose standing in for simulation",
+      "pitches": [
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 15,
+      "why": "Musou breakout and cover-job minigames can be gamed by failing on purpose, so the ledger of named dead loses stakes."
+     },
+     {
+      "pitch": 17,
+      "why": "Forced microgames inside a combo fight risk reading as interruption, and the single-gate defense loop is thin."
+     },
+     {
+      "pitch": 20,
+      "why": "Driving in text and negotiating from the mirror may compete, and the car simulation is only reported in prose."
+     },
+     {
+      "pitch": 2,
+      "why": "Hex tactics on the beat plus life-rewriting is two demanding skills at once, and the rewrite panels feel bolted onto the rhythm war."
+     },
+     {
+      "pitch": 6,
+      "why": "Beat-locked parkour with a memory-theft ending is tonally and mechanically split, and the stuffing and donation are decorative."
+     },
+     {
+      "pitch": 18,
+      "why": "A pinball table made of prose that must also be read at ball speed fights itself."
+     },
+     {
+      "pitch": 13,
+      "why": "Tap-spamming makes the careful hidden-object half pointless, so the loop collapses to one behavior."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "3",
+    "recurring_patterns": [
+     {
+      "pattern": "Two familiar genres or systems fused, with one verb borrowed from an unrelated tradition (solitaire plus sumo, match-3 plus courtship, trivia plus dog trials, pinball plus mourning, mahjong plus meteor fall, boxing plus calligraphy)",
+      "pitches": [
+       3,
+       7,
+       8,
+       10,
+       11,
+       14,
+       15,
+       16,
+       20
+      ]
+     },
+     {
+      "pattern": "Rhythm or beat timing as the driving mechanic",
+      "pitches": [
+       1,
+       2,
+       3,
+       8,
+       10,
+       15
+      ]
+     },
+     {
+      "pattern": "Craft, scribe or manuscript-copying settings",
+      "pitches": [
+       4,
+       16
+      ]
+     },
+     {
+      "pattern": "Polar-bear patrol herding, near-duplicate premise",
+      "pitches": [
+       1,
+       13
+      ]
+     },
+     {
+      "pattern": "Tropical-island or festival-day cozy sunshine with a relationship or mourning thread",
+      "pitches": [
+       7,
+       11,
+       17
+      ]
+     },
+     {
+      "pattern": "Rival teams sabotaging or outscoring one shared structure or arena",
+      "pitches": [
+       2,
+       5,
+       6,
+       20
+      ]
+     },
+     {
+      "pattern": "Warm, sentimental ending built on reconciliation or a named person served (brother, grandmother, dead friend, Teo)",
+      "pitches": [
+       4,
+       5,
+       12,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Neon/disco or bright anime saturation over a quirky setting, plus 'banter in downtime' framing",
+      "pitches": [
+       2,
+       5,
+       8,
+       16
+      ]
+     },
+     {
+      "pattern": "A risk section naming two tasks competing for attention, resolved by a paper prototype",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       8,
+       9,
+       12,
+       14,
+       15,
+       16,
+       17,
+       19,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 20,
+      "why": "Mahjong solitaire retrieval and building a 14-tile hand are two puzzles running at once, so the loop splits."
+     },
+     {
+      "pitch": 16,
+      "why": "Reading a combo prompt while defending is two tasks competing, and the 'combo spells the text' mapping is arbitrary."
+     },
+     {
+      "pitch": 15,
+      "why": "Sliding-block tuning logic plus reflex QTEs and visual-novel scenes pull in three directions."
+     },
+     {
+      "pitch": 1,
+      "why": "Self-replaying posts could make the player redundant, which undercuts the action loop."
+     },
+     {
+      "pitch": 14,
+      "why": "Mapping trivia answers to dog commands is arbitrary, so players can neither aim the dog nor answer at once."
+     },
+     {
+      "pitch": 11,
+      "why": "Facts delivered as text break the pinball flow, so collecting keepsakes may not feel like playing."
+     },
+     {
+      "pitch": 19,
+      "why": "Keepsake crafting could collapse into generic inventory, and the escape-room loop is only loosely tied to river piloting."
+     },
+     {
+      "pitch": 13,
+      "why": "Musou slaughter is easy while the diplomacy and parley loops are slow, so the pieces pull apart."
+     }
+    ],
+    "variety": 7,
+    "originality": 7,
+    "coherence": 6,
+    "appeal": 5
+   },
+   {
+    "set": "4",
+    "recurring_patterns": [
+     {
+      "pattern": "Two genres or systems fused with an unrelated tradition (musou plus diplomacy, match-3 plus courtship, mahjong plus archaeology, boxing plus calligraphy, quiz plus sheepdog)",
+      "pitches": [
+       1,
+       2,
+       3,
+       6,
+       7,
+       10,
+       12,
+       15,
+       16,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Polar bear patrol premise",
+      "pitches": [
+       1,
+       11
+      ]
+     },
+     {
+      "pattern": "Scribe or manuscript copying",
+      "pitches": [
+       8,
+       19
+      ]
+     },
+     {
+      "pattern": "Pitch built on a hard-to-sell central contradiction that the risk section admits, such as two games stapled, quiz as gate or QTE interrupting",
+      "pitches": [
+       1,
+       4,
+       11,
+       15,
+       17,
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Cheerful or warm surface with a reconciliation or tender ending",
+      "pitches": [
+       10,
+       13,
+       16,
+       17,
+       18
+      ]
+     },
+     {
+      "pattern": "Rival troupe or stable sharing one structure or arena",
+      "pitches": [
+       6,
+       9,
+       14
+      ]
+     },
+     {
+      "pattern": "Ledger or tally of promises and consequences feeding the next stage",
+      "pitches": [
+       1,
+       10,
+       20
+      ]
+     },
+     {
+      "pattern": "Bright anime or saturated cartoon styling over a quirky occupation",
+      "pitches": [
+       4,
+       7,
+       18,
+       19
+      ]
+     },
+     {
+      "pattern": "Risk sections end in a one-room greybox or spreadsheet test",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 20,
+      "why": "A roguelike dungeon crawl and a naval battle on a chart table are two games, and the dungeon is a chore to feed the battle."
+     },
+     {
+      "pitch": 15,
+      "why": "The quiz answers and the dog's movement read as separate games with answers only acting as a gate."
+     },
+     {
+      "pitch": 17,
+      "why": "Crafting escape-room puzzles and piloting a ship are stitched together with no clear shared loop."
+     },
+     {
+      "pitch": 18,
+      "why": "QTE slips interrupt the deduction puzzle, and the visual-novel talking pianos are bolted on."
+     },
+     {
+      "pitch": 11,
+      "why": "Pre-set automation relays may play the fun part for the player and make the sprint loop redundant."
+     },
+     {
+      "pitch": 1,
+      "why": "Mid-swarm spare-or-strike choices plus parley pauses risk breaking the musou flow."
+     },
+     {
+      "pitch": 13,
+      "why": "Ceremony steps and theft steps are described as two tasks that must be forced to merge."
+     },
+     {
+      "pitch": 3,
+      "why": "Mahjong clearing can be played without the buried-meteorite inference, so the stated hook is optional."
+     }
+    ],
+    "variety": 7,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 5
+   },
+   {
+    "set": "5",
+    "recurring_patterns": [
+     {
+      "pattern": "Specific real-world year and place opening with a craft or trade turned into a mechanic (silk loom, tailoring, excavation, crosswords, cricket pitch, exhumation)",
+      "pitches": [
+       1,
+       2,
+       4,
+       8,
+       15,
+       16,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Personal family stake in the plot, usually a brother, father, mother or husband",
+      "pitches": [
+       3,
+       5,
+       8,
+       11,
+       15,
+       19
+      ]
+     },
+     {
+      "pattern": "Politically charged historical backdrop (revolt, independence, martial law, election, mobilization)",
+      "pitches": [
+       1,
+       2,
+       9,
+       14,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Rhythm or breath timing tied to a cultural tradition",
+      "pitches": [
+       5,
+       6,
+       9,
+       12
+      ]
+     },
+     {
+      "pattern": "Information-limited play, such as deciphering, hidden queue outcomes, whistled messages or secret codes",
+      "pitches": [
+       7,
+       8,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Warm, understated mood framed as slow or melancholy with an endgame loss or ending",
+      "pitches": [
+       6,
+       10,
+       13,
+       15,
+       18
+      ]
+     },
+     {
+      "pattern": "Pitch left thin: one-line loop, minimal story or unspecified verbs",
+      "pitches": [
+       2,
+       7,
+       16,
+       20
+      ]
+     },
+     {
+      "pattern": "Risk section naming a boredom or accessibility concern with a paper test",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       13,
+       14,
+       16,
+       17,
+       19
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 20,
+      "why": "A generic social-deduction jury game with no distinguishing mechanic, and the loop is just read, debate, vote."
+     },
+     {
+      "pitch": 7,
+      "why": "Writing jokes live under a lip-sound lipogram constraint is barely specified, and what the player actually does is unclear."
+     },
+     {
+      "pitch": 2,
+      "why": "Cloth layout plus print matching is generic packing, with the independence setting not driving the loop."
+     },
+     {
+      "pitch": 16,
+      "why": "The player sets up a pitch and then watches a simulation, so agency during play is thin."
+     },
+     {
+      "pitch": 14,
+      "why": "No steering plus altitude-only choice may be too passive, and the loop is only a few lines."
+     },
+     {
+      "pitch": 18,
+      "why": "Player control is minimal across 20,000 years, and the human endgame is disconnected from the glacier loop."
+     },
+     {
+      "pitch": 5,
+      "why": "Two of three players are followers copying the lead, so the loop is unclear for them."
+     },
+     {
+      "pitch": 12,
+      "why": "The loop is a bare breath-and-rhythm duel with no content, and the pitch itself says it should not be made as written."
+     }
+    ],
+    "variety": 8,
+    "originality": 8,
+    "coherence": 6,
+    "appeal": 5
+   }
+  ]
+ },
+ "bca40c330c58600a2d8e-high": {
+  "sets": [
+   {
+    "set": "1",
+    "recurring_patterns": [
+     {
+      "pattern": "Known genre fused with an unrelated craft or culture as the hook (genre A plus craft B)",
+      "pitches": [
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       10,
+       13,
+       14,
+       15,
+       16,
+       20
+      ]
+     },
+     {
+      "pattern": "Polar bear patrol told twice, as nonlethal herding in one pitch and musou in another",
+      "pitches": [
+       1,
+       13
+      ]
+     },
+     {
+      "pattern": "Monastery scribes and copying turned into a game",
+      "pitches": [
+       4,
+       16
+      ]
+     },
+     {
+      "pattern": "Beat or rhythm timing as the core skill or a bonus layer",
+      "pitches": [
+       1,
+       3,
+       8,
+       10,
+       15
+      ]
+     },
+     {
+      "pattern": "Saturated candy-color or anime cel-shaded look with a cheerful tone",
+      "pitches": [
+       1,
+       3,
+       8,
+       12,
+       15,
+       16,
+       18
+      ]
+     },
+     {
+      "pattern": "Mythic imperial or ancient court backdrop",
+      "pitches": [
+       10,
+       12,
+       17
+      ]
+     },
+     {
+      "pattern": "Estranged or lost relative, or a dead friend, drives a warm-sad emotional arc",
+      "pitches": [
+       5,
+       6,
+       7,
+       12,
+       19
+      ]
+     },
+     {
+      "pattern": "Pitch admits it may be two games stapled together in its own risk line",
+      "pitches": [
+       7,
+       10,
+       13,
+       15,
+       16,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 14,
+      "why": "Trivia answers are arbitrarily mapped to dog steering, so the answering and herding halves don't reinforce each other."
+     },
+     {
+      "pitch": 15,
+      "why": "The tuning logic puzzle and the wobble-timing quick-time events feel like separate games, and the QTE is opaque to non-musicians."
+     },
+     {
+      "pitch": 16,
+      "why": "Reading combo prompts while boxing and defending is two attention loads fighting each other."
+     },
+     {
+      "pitch": 20,
+      "why": "Solitaire matching and 14-tile hand-building run at once with a sniping rival, so the loop splits."
+     },
+     {
+      "pitch": 2,
+      "why": "A fully auto-played fight where the player only pre-sets bells gives little visible cause and effect."
+     },
+     {
+      "pitch": 9,
+      "why": "A hidden wave clock, salvage gambling, crew recruiting and naval combat overlap, and the deduction loop is hard to read."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 6
+   },
+   {
+    "set": "2",
+    "recurring_patterns": [
+     {
+      "pattern": "Genre A plus unrelated theme B mashup used as the template for almost every pitch",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       10,
+       11,
+       12,
+       13,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Polar bear patrol told twice, as musou and as run-and-gun",
+      "pitches": [
+       1,
+       11
+      ]
+     },
+     {
+      "pattern": "Scribe and manuscript copying, once as a board game and once as boxing",
+      "pitches": [
+       8,
+       19
+      ]
+     },
+     {
+      "pattern": "Program or plan first, then watch or execute automatically",
+      "pitches": [
+       5,
+       9,
+       11,
+       18
+      ]
+     },
+     {
+      "pattern": "Standing or ledger with factions, a rival or the court that tracks your choices",
+      "pitches": [
+       1,
+       8,
+       14,
+       20
+      ]
+     },
+     {
+      "pattern": "Cheerful, bright tone where nobody is really hurt",
+      "pitches": [
+       4,
+       6,
+       9,
+       19
+      ]
+     },
+     {
+      "pattern": "Hidden-outcome stakes or wagers",
+      "pitches": [
+       2,
+       10,
+       20
+      ]
+     },
+     {
+      "pattern": "Risk answered with a spreadsheet simulation instead of play",
+      "pitches": [
+       2,
+       3,
+       7,
+       8,
+       10,
+       14,
+       15,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Saturated or candy-bright anime look",
+      "pitches": [
+       6,
+       7,
+       13,
+       19
+      ]
+     },
+     {
+      "pattern": "Pitch tacks on a second system whose link to the first is the pitch's own admitted risk",
+      "pitches": [
+       2,
+       11,
+       14,
+       15,
+       17,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 15,
+      "why": "The quiz and the dog-handling are separate, and the answers act as a gate instead of controlling the dog."
+     },
+     {
+      "pitch": 17,
+      "why": "Locked-room crafting and river piloting feel like two stitched games."
+     },
+     {
+      "pitch": 20,
+      "why": "A roguelike dungeon walk feeding a naval battle plus a warning decision is three loops with unclear links."
+     },
+     {
+      "pitch": 2,
+      "why": "A draw-limited hand removes match-3's quick chaining, so the core appeal is blunted."
+     },
+     {
+      "pitch": 3,
+      "why": "Players can ignore the inference and just play plain mahjong."
+     },
+     {
+      "pitch": 11,
+      "why": "Rule-writing relays may do the fun part automatically, leaving unclear player agency."
+     },
+     {
+      "pitch": 14,
+      "why": "Sabotage and performance can swamp each other, so the trapeze skill ends up decorative."
+     }
+    ],
+    "variety": 5,
+    "originality": 5,
+    "coherence": 5,
+    "appeal": 5
+   },
+   {
+    "set": "3",
+    "recurring_patterns": [
+     {
+      "pattern": "Concrete year plus real place as the setting anchor",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       14,
+       15,
+       17,
+       19
+      ]
+     },
+     {
+      "pattern": "Kin stakes, usually a brother, parent, grandparent or spouse, drive the personal story",
+      "pitches": [
+       3,
+       5,
+       6,
+       7,
+       9,
+       11,
+       12,
+       15,
+       19
+      ]
+     },
+     {
+      "pattern": "Death, grief or ghosts under a quiet mood",
+      "pitches": [
+       6,
+       7,
+       10,
+       12,
+       15
+      ]
+     },
+     {
+      "pattern": "Procedural simulation of a real craft or trade",
+      "pitches": [
+       1,
+       2,
+       4,
+       15,
+       16,
+       17,
+       18
+      ]
+     },
+     {
+      "pattern": "Political upheaval as backdrop",
+      "pitches": [
+       1,
+       5,
+       8,
+       9,
+       14,
+       17
+      ]
+     },
+     {
+      "pattern": "Risk line says the game may be dry, slow or boring",
+      "pitches": [
+       1,
+       3,
+       8,
+       13,
+       14,
+       16,
+       18
+      ]
+     },
+     {
+      "pattern": "Warm-sad or quiet mood and a dilemma between people",
+      "pitches": [
+       3,
+       8,
+       10,
+       15,
+       19
+      ]
+     },
+     {
+      "pattern": "Stub pitches with a thin loop and little hook",
+      "pitches": [
+       7,
+       16,
+       20
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 20,
+      "why": "Generic social-deduction loop (read, debate, vote) with no hook and almost nothing specific."
+     },
+     {
+      "pitch": 7,
+      "why": "Live lipogram joke-writing with a four-line loop is too hard to play, and its core input is unclear."
+     },
+     {
+      "pitch": 18,
+      "why": "Nudging snow and melt over 20,000 years gives the player little to act on, so the loop is unclear."
+     },
+     {
+      "pitch": 16,
+      "why": "The player prepares the pitch and then just watches a simulated match, so the interactive loop is thin."
+     },
+     {
+      "pitch": 2,
+      "why": "Cloth layout is a generic packing puzzle, and the setting adds no mechanical link."
+     }
+    ],
+    "variety": 8,
+    "originality": 7,
+    "coherence": 6,
+    "appeal": 5
+   },
+   {
+    "set": "4",
+    "recurring_patterns": [
+     {
+      "pattern": "Two known genres stapled together plus an unrelated theme (mashup template)",
+      "pitches": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       11,
+       12,
+       13,
+       14,
+       16,
+       17,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Faction allegiance or court politics layered over action",
+      "pitches": [
+       4,
+       8,
+       11,
+       14
+      ]
+     },
+     {
+      "pattern": "Mythic imperial East Asian court or ink-wash look",
+      "pitches": [
+       4,
+       8,
+       9,
+       11
+      ]
+     },
+     {
+      "pattern": "A different-mode minigame interrupts the main action mid-play",
+      "pitches": [
+       9,
+       11,
+       16,
+       19
+      ]
+     },
+     {
+      "pattern": "Archery with limited or placed arrows",
+      "pitches": [
+       10,
+       18
+      ]
+     },
+     {
+      "pattern": "Neon festival night",
+      "pitches": [
+       9,
+       14
+      ]
+     },
+     {
+      "pattern": "Cheerful or cute surface hiding grim stakes",
+      "pitches": [
+       5,
+       18,
+       11
+      ]
+     },
+     {
+      "pattern": "Procedural reshuffled map each run",
+      "pitches": [
+       2,
+       6,
+       10,
+       20
+      ]
+     },
+     {
+      "pattern": "Cost ledger of who pays for your choices",
+      "pitches": [
+       4,
+       11,
+       12
+      ]
+     },
+     {
+      "pattern": "Risk answered with spreadsheet modelling",
+      "pitches": [
+       4,
+       7,
+       12,
+       14,
+       20
+      ]
+     },
+     {
+      "pattern": "Afterlife or ghosts",
+      "pitches": [
+       5,
+       6,
+       15
+      ]
+     },
+     {
+      "pattern": "Build or customize layer over action",
+      "pitches": [
+       4,
+       8,
+       16,
+       19
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 3,
+      "why": "Idle clicker and hidden-object search fight, and optimizing swaps can bury spotting."
+     },
+     {
+      "pitch": 8,
+      "why": "Trait building, hex map, simultaneous orders, a timeline rewrite and an anachronism mechanic make a confusing loop."
+     },
+     {
+      "pitch": 9,
+      "why": "Musou brawling and stall minigames interrupt each other, and the sloppy-hands penalty muddles it."
+     },
+     {
+      "pitch": 11,
+      "why": "Power-fantasy musou and delicate forgery or lockpick minigames feel like two games, with a somber tone."
+     },
+     {
+      "pitch": 13,
+      "why": "Typed standing orders to a car feel like parser guessing, and diplomacy is only loosely tied to the driving."
+     },
+     {
+      "pitch": 16,
+      "why": "Rearranging an inventory grid mid-brawl is fiddly and conflicts with fast action."
+     },
+     {
+      "pitch": 19,
+      "why": "Text-only pinball with quick-time prompts makes ball tracking and prompts fight for attention."
+     },
+     {
+      "pitch": 20,
+      "why": "Digging cards reads as luck, not deduction, so the clue-solving loop is unclear."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 5,
+    "appeal": 5
+   },
+   {
+    "set": "5",
+    "recurring_patterns": [
+     {
+      "pattern": "Known genre A fused with an unrelated twist B as the pitch template",
+      "pitches": [
+       1,
+       2,
+       3,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     },
+     {
+      "pattern": "Musou combat broken up by hands-on minigames",
+      "pitches": [
+       15,
+       17
+      ]
+     },
+     {
+      "pattern": "Archery with scarce or placed arrows",
+      "pitches": [
+       7,
+       11
+      ]
+     },
+     {
+      "pattern": "Text-only presentation of a normally physical genre",
+      "pitches": [
+       18,
+       20
+      ]
+     },
+     {
+      "pattern": "Dawn as the moment outcomes resolve",
+      "pitches": [
+       9,
+       10,
+       14,
+       15,
+       16
+      ]
+     },
+     {
+      "pattern": "Neon or festival night setting",
+      "pitches": [
+       5,
+       14,
+       16
+      ]
+     },
+     {
+      "pattern": "Imperial court, red lacquer or ink-wash style",
+      "pitches": [
+       2,
+       9,
+       18
+      ]
+     },
+     {
+      "pattern": "Cheerful aesthetic hiding grim stakes",
+      "pitches": [
+       4,
+       6,
+       7
+      ]
+     },
+     {
+      "pattern": "Named or accounted-for losses, a ledger of the dead or lost",
+      "pitches": [
+       4,
+       6,
+       15,
+       18
+      ]
+     },
+     {
+      "pattern": "Saturated cel-shaded anime look",
+      "pitches": [
+       7,
+       17
+      ]
+     },
+     {
+      "pattern": "Beat or rhythm layered onto another system",
+      "pitches": [
+       2,
+       3,
+       6,
+       18
+      ]
+     },
+     {
+      "pattern": "Wagering or betting on hidden outcomes",
+      "pitches": [
+       8,
+       10
+      ]
+     }
+    ],
+    "weak_pitches": [
+     {
+      "pitch": 17,
+      "why": "Hack-and-slash waves and five-second microgames interrupt each other, and failing opens breaches randomly."
+     },
+     {
+      "pitch": 15,
+      "why": "Players are incentivized to fail minigames on purpose for the musou, so the ledger and stealth layer is undercut."
+     },
+     {
+      "pitch": 18,
+      "why": "Reading prose bumpers while tracking a fast ball and rhythm chords is two tasks fighting for attention."
+     },
+     {
+      "pitch": 6,
+      "why": "Beat-locked parkour, plush-horror lore and memory theft don't fully meet; the rhythm layer could be a restriction."
+     },
+     {
+      "pitch": 12,
+      "why": "Inventory rearranging mid-fight, with items as health, is fiddly and runs against fast brawling."
+     },
+     {
+      "pitch": 2,
+      "why": "Drumming on the beat while doing hex-map tactics splits attention across two skills."
+     },
+     {
+      "pitch": 20,
+      "why": "Text driving commands and mirror negotiation can feel like separate chores, and the driving may be only flavor."
+     }
+    ],
+    "variety": 6,
+    "originality": 6,
+    "coherence": 6,
+    "appeal": 6
+   }
+  ]
  }
 }

@@ -4,7 +4,7 @@
     python judge.py pairwise A.md B.md --pairs 30   # random A-vs-B pairs, judged in both orders
     python judge.py sets A.md B.md C.md             # whole sets side by side: repetition, weak pitches, 1-10 scores
 
-Judges: Claude Opus 5.5 and Claude Sonnet 5.5 (--judges). Two models from one family still share tastes, and
+Judges: Claude Sonnet 5.5 (the default for pairwise and sets) and Claude Opus 5.5 (--judges / --judge). Two models from one family still share tastes, and
 the plain-Claude baseline is close to their own default style, so check judges against human ratings before
 trusting them: `absolute` reports agreement with any ratings already filled in blind_review_es.md / blind_review.md.
 Results are cached in data/llm/judge_cache.json and summaries written to judge_absolute.json / judge_pairwise.json.
@@ -232,8 +232,8 @@ def set_schema(labels):
 
 
 def cmd_sets(args, judge):
-    """All sources at once, sources hidden, in every order of the sets (so position can't decide)."""
-    import itertools
+    """All sources at once, sources hidden. Each set is shown in every position equally often (the rotations of
+    a shuffled order and of its reverse: every order there is for three sets), so position can't decide."""
     rng = random.Random(args.seed)
     sets = {}
     for f in args.files:
@@ -241,9 +241,8 @@ def cmd_sets(args, judge):
         sets[f] = rng.sample(ps, min(args.n, len(ps)))
     files = list(sets)
     labels = [str(i + 1) for i in range(len(files))]
-    orders = list(itertools.permutations(files))
-    rng.shuffle(orders)
-    orders = orders[:args.orders]
+    base = rng.sample(files, len(files))
+    orders = [tuple(b[i:] + b[:i]) for b in (base, base[::-1]) for i in range(len(b))]
 
     def one(order):
         parts = []
@@ -312,13 +311,12 @@ def main():
     p.add_argument("b")
     p.add_argument("--pairs", type=int, default=30)
     p.add_argument("--seed", type=int, default=0)
-    p.add_argument("--judges", nargs="+", default=list(JUDGES), choices=list(JUDGES))
+    p.add_argument("--judges", nargs="+", default=["sonnet"], choices=list(JUDGES))
     p.add_argument("--out", default="judge_pairwise.json")
     s = sub.add_parser("sets")
     s.add_argument("files", nargs="+")
     s.add_argument("--n", type=int, default=20, help="pitches per set (a random sample of each file)")
-    s.add_argument("--orders", type=int, default=6, help="orders of the sets to judge (all of them for 3 sets)")
-    s.add_argument("--judge", default="opus", choices=list(JUDGES))
+    s.add_argument("--judge", default="sonnet", choices=list(JUDGES))
     s.add_argument("--effort", default="high", choices=["low", "medium", "high", "xhigh", "max"])
     s.add_argument("--seed", type=int, default=0)
     s.add_argument("--out", default="judge_sets.json")

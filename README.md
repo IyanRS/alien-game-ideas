@@ -564,6 +564,41 @@ The first-shown pitch won originality 52–57% of the time, a small position bia
 
 Sets cost 251k input and 22k output tokens (about $1.40); the three pairwise runs were about $3–4 more.
 
+### Sonnet as decoder and judge, with the decoder habits banned
+
+To save cost, decoding and judging moved to Sonnet 5.5 (`decode.py --model`, `judge.py --judge`). The
+decoder prompt also gained rules against the habits Opus found:
+- the premise is the reason for the genre's verbs, not a third system, and not an arbitrary mapping
+- the mood atom is a feeling, not a beat layer
+- no rookie climbing a ladder, no keepsakes that unlock backstory, no rival racing you for the same prize
+- the look comes only from the ambience atom
+- the cheap test fits the risk
+
+Both batches were decoded again (`*_sonnet.md`). Sonnet then judged all five sets together over 10 orders,
+with each set in each position twice (`judge_sets_sonnet.json`, 722k input and 87k output tokens, about
+$2.30).
+
+| Sonnet set judge, mean of 10 orders (sd ≤ 0.9) | variety | originality | coherence | appeal |
+|---|---|---|---|---|
+| outside, Opus decoder, old prompt | 6.1 | 6.3 | 6.0 | 5.7 |
+| control, Opus decoder, old prompt | **6.5** | 6.4 | **6.2** | **6.0** |
+| plain Opus | 7.6 | 7.7 | 6.4 | 4.7 |
+| outside, Sonnet decoder, new prompt | 6.0 | 6.1 | 5.6 | 5.1 |
+| control, Sonnet decoder, new prompt | 6.4 | 6.0 | 5.7 | 5.6 |
+
+- **The fix didn't help.** The new pitches score no higher on variety, and a little lower on coherence and
+  appeal. Model and prompt changed together, so this can't say which one cost the points.
+- **The habits moved instead of going away.** The rookie, "Teo" and paper prototypes are gone. But the
+  prompt's own example ("a spreadsheet model, a one-room greybox") became the cheap test in 19 to 20 of 20
+  pitches, and hyphenated surnames appeared. The test rule now gives no examples. The main repetition
+  ("an established genre skinned with an unrelated theme", 9 to 10 of 20) comes from the atoms, so no
+  decoder prompt removes it.
+- **Sonnet is the weaker judge of a slate.** It agrees with Opus on order: plain Opus is the most original
+  and the least appealing, and the control is at least as good as the outside batch. It finds the same
+  pattern in plain Opus (13 to 14 of 20 pitches tied to a real place and year). But it still gives plain Opus
+  the highest variety (7.6, where Opus gave 5.7), so it sees repetition without scoring it. For reading
+  a set as a whole, Opus is worth the cost; Sonnet is fine for pairwise comparisons and decoding.
+
 ## Known limitations
 
 - **Seven-atom sets are sparse on a 5k-game trial.** Story-atom ideas reach only z(C) of about +1 to +2.7, and
