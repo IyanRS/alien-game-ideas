@@ -1,0 +1,93 @@
+{
+  "text": "definition",
+  "model": "text-embedding-nomic-embed-text-v1.5",
+  "k": 10,
+  "alpha": 1.0,
+  "drop_near": 0,
+  "hidden_atoms": 417,
+  "pairs": {
+    "facet mean": {
+      "all": 0.168,
+      "story-form": 0.089,
+      "story-story": 0.165,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    },
+    "knn": {
+      "all": 0.608,
+      "story-form": 0.583,
+      "story-story": 0.614,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    },
+    "ridge": {
+      "all": 0.513,
+      "story-form": 0.497,
+      "story-story": 0.514,
+      "cells": {
+        "story-form": 14447,
+        "story-story": 40744
+      }
+    }
+  },
+  "sets": {
+    "facet mean": 0.5,
+    "knn": 0.608,
+    "ridge": 0.564,
+    "full": 0.716
+  },
+  "by_similarity": [
+    {
+      "band": "least similar third",
+      "sim_from": 0.843,
+      "sim_to": 0.905,
+      "median_rho": 0.596,
+      "atoms": 114
+    },
+    {
+      "band": "middle third",
+      "sim_from": 0.905,
+      "sim_to": 0.924,
+      "median_rho": 0.644,
+      "atoms": 113
+    },
+    {
+      "band": "most similar third",
+      "sim_from": 0.925,
+      "sim_to": 0.962,
+      "median_rho": 0.556,
+      "atoms": 113
+    }
+  ],
+  "outside_examples": [
+    {
+      "text": "change-ringing church bells",
+      "max_sim": 0.865,
+      "nearest": "journey through the afterlife"
+    },
+    {
+      "text": "keeping records with knotted cords (khipu)",
+      "max_sim": 0.845,
+      "nearest": "trapped and escaping confinement"
+    },
+    {
+      "text": "running a village barbershop",
+      "max_sim": 0.859,
+      "nearest": "cozy small-town life"
+    },
+    {
+      "text": "night shift at a sleep clinic",
+      "max_sim": 0.909,
+      "nearest": "night shift horror job"
+    },
+    {
+      "text": "delivering mail to nomadic herders",
+      "max_sim": 0.86,
+      "nearest": "expedition to uncharted lands"
+    }
+  ]
+}

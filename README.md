@@ -40,7 +40,7 @@ Fit on games released before 2023 (32k), tested on 2023–2026 releases (11.6k).
 ## Run
 
 ```
-pip install pandas pyarrow anthropic
+pip install pandas pyarrow anthropic requests
 python validate.py
 python sample.py --beta 0.5 --k 25          # -> ideas_beta0.5.json
 python decode.py ideas_beta0.5.json         # -> pitches_beta0.5.md (needs credentials)
@@ -342,6 +342,58 @@ Giving each atom a sales value and adding it to F looks tempting, but the per-at
 
 So the numbers are shown next to each idea, not optimised. They describe the neighbourhood an idea lands in;
 judging it is the designer's job.
+
+## Bridging to atoms from outside games (`bridge.py`)
+
+Premise and theme atoms taken from Wikipedia, films or books would have no games, so the coherence model has
+no co-occurrence data for them. One proposed fix is to embed each atom's text and give a new atom the pair
+scores of the game atoms it resembles. `bridge.py` tests that on story atoms, where the right answer is known:
+
+1. The 417 story atoms are split into 5 folds.
+2. For each fold, the coherence model is fit on pre-2023 games as if those atoms didn't exist.
+3. Their pair scores are then predicted from embeddings alone (nomic-embed-text-v1.5, run locally in
+   LM Studio, of "name. definition").
+4. The predictions are compared with the model that did see them.
+
+`facet mean` uses no text: every hidden atom gets the average row of its facet. `knn` is a similarity-weighted
+average over the 10 most similar visible atoms. `ridge` is a linear map from embedding to row. Results are in
+`bridge.json`:
+
+| predictor | story-form pairs (Spearman) | story-story pairs | real vs swapped 2023+ sets (AUC) |
+|---|---|---|---|
+| facet mean | 0.09 | 0.17 | 0.50 |
+| ridge | 0.50 | 0.51 | 0.56 |
+| **knn** | **0.58** | **0.61** | **0.61** |
+| model that saw the atoms | 1 | 1 | 0.72 |
+
+For atoms that resemble game atoms, the bridge recovers about half of the set-level signal: 0.61 of the 0.72
+reachable, against 0.50 for chance. Without the definitions (`--text name`) the AUC falls to 0.60. kNN with
+k = 5 does a little better (0.63) and k = 20 a little worse (0.59). These weren't tuned.
+
+**Atoms from outside games will have no close relatives, and that's where the bridge fails.**
+`--drop-near n` also hides each atom's n most similar visible atoms:
+
+| hidden closest siblings | knn story-form Spearman | knn set AUC |
+|---|---|---|
+| 0 | 0.58 | 0.61 |
+| 3 | 0.43 | 0.57 |
+| 8 | 0.25 | 0.54 |
+
+Embedded the same way (names only), outside subjects Opus likes land at 0.86–0.89 similarity to their
+nearest game premise. That is about where a game premise's 4th to 9th nearest sibling sits (0.88 and 0.87),
+which is the `--drop-near 3`–`8` regime. The nearest atoms also show why: change-ringing church bells →
+"ancient evil reawakening", khipu record-keeping → "quest for legendary relics". The embedding matches
+surface mood, not how the subject would play, so the coherence it borrows is mostly beside the point. The
+exception is the subject games already have ("night shift at a sleep clinic" → "night shift horror job",
+0.945), which isn't alien.
+
+So embedding similarity alone can't carry coherence to genuinely new subjects. Other bridges can be tested in
+this same setup, since the hold-out gives ground truth: an LLM rating how well a subject would play with each
+genre and mechanic, or an LLM mapping each outside subject to the game atoms it would *play* like (bell-ringing
+→ rhythm, pattern memory) rather than the ones it sounds like.
+
+The embedding cache (`data/llm/atom_embeddings.json`, ~20 MB) is not committed; LM Studio rebuilds it in
+under a minute.
 
 ## Known limitations
 

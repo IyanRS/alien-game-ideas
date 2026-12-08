@@ -1,0 +1,256 @@
+"""Can an atom's coherence be predicted from its text alone? A rehearsal for atoms from outside games.
+
+Atoms taken from Wikipedia, films or books would have no games, so the coherence model has no co-occurrence
+for them. The plan is a bridge: embed every atom's text, and give a new atom the coherence of the game atoms
+it resembles. This tests that plan on atoms where the answer is known.
+
+  1. Split the story atoms (premise, conflict, theme, protagonist, place, mood, ambience) into 5 folds.
+  2. For each fold, fit the coherence model on pre-2023 games *as if those atoms did not exist*, then predict
+     their pair scores with every visible atom from embeddings only.
+  3. Compare with the scores the model learns when it does see them:
+     - pair level: rank correlation with the full model's pair scores, on cells the full model trusts
+       (expected co-occurrence >= 5), split into story-to-form (genre, mechanic) and story-to-story pairs
+     - set level: 2023+ games' real 5-facet sets against the same set with its hidden atom swapped for another
+       hidden atom of the same facet. AUC 0.5 = the bridge can't tell them apart.
+
+Predictors:
+  facet mean   every hidden atom gets the average row of the visible atoms in its facet (no text used)
+  knn          similarity-weighted average of the rows of the k most similar visible atoms in the facet
+  ridge        linear map from embedding to row, fit on the visible atoms of the facet
+  full         the model that saw the atoms (upper bound)
+
+Embeddings come from a local OpenAI-compatible server (LM Studio by default) and are cached.
+
+    python bridge.py
+    python bridge.py --text name        # embed atom names only, without their definitions
+    python bridge.py --drop-near 5      # also hide each atom's 5 closest siblings (closer to an outside atom)
+"""
+
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import requests
+
+from alien import LLM_DIR, Coherence, get_corpus
+from validate import auc, faceted_set_of
+
+STORY = ["premise", "conflict", "theme", "protagonist", "place", "mood", "ambience"]
+FORM = ["genre", "mechanic"]
+SET_FACETS = ["genre", "mechanic", "premise", "mood", "ambience"]
+EMB_CACHE = LLM_DIR / "atom_embeddings.json"
+
+
+# --------------------------------------------------------------------------- embeddings
+
+def atom_texts(corpus, mode):
+    """'clustering: <facet> in video games: <name>[. <definition>]' per atom."""
+    vocab = json.loads((LLM_DIR / "vocab.json").read_text(encoding="utf-8"))
+    defs = {(f, a["name"]): a.get("definition", "") for f, atoms in vocab.items() for a in atoms}
+    texts = []
+    for name, facet in zip(corpus.vocab, corpus.facet_of):
+        base = name.rsplit(" (", 1)[0] if name.endswith(f"({facet})") else name
+        d = defs.get((facet, base), "") if mode == "definition" else ""
+        texts.append(f"clustering: {facet} in video games: {base}" + (f". {d}" if d else ""))
+    return texts
+
+
+def embed(texts, url, model, batch=64):
+    cache = json.loads(EMB_CACHE.read_text()) if EMB_CACHE.exists() else {}
+    key = lambda t: hashlib.sha1(f"{model}|{t}".encode()).hexdigest()
+    todo = [t for t in dict.fromkeys(texts) if key(t) not in cache]
+    for i in range(0, len(todo), batch):
+        part = todo[i:i + batch]
+        r = requests.post(url, json={"model": model, "input": part}, timeout=300)
+        r.raise_for_status()
+        for t, d in zip(part, sorted(r.json()["data"], key=lambda d: d["index"])):
+            cache[key(t)] = d["embedding"]
+    if todo:
+        EMB_CACHE.write_text(json.dumps(cache))
+    E = np.array([cache[key(t)] for t in texts], dtype=np.float32)
+    return E / np.linalg.norm(E, axis=1, keepdims=True)
+
+
+# --------------------------------------------------------------------------- predictors
+
+def predict_rows(name, E, hid, vis_same, P_vis_rows, k=10, tau=0.05, alpha=1.0):
+    """Predicted rows (len(hid), V_vis) for hidden atoms, from visible atoms of the same facet."""
+    if name == "facet mean":
+        return np.repeat(P_vis_rows.mean(0, keepdims=True), len(hid), 0)
+    if name == "knn":
+        S = E[hid] @ E[vis_same].T
+        out = np.empty((len(hid), P_vis_rows.shape[1]), dtype=np.float32)
+        for r, s in enumerate(S):
+            top = np.argsort(-s)[:k]
+            w = np.exp((s[top] - s[top].max()) / tau)
+            out[r] = (w / w.sum()) @ P_vis_rows[top]
+        return out
+    if name == "ridge":
+        X = E[vis_same]
+        mu_x, mu_y = X.mean(0), P_vis_rows.mean(0)
+        Xc, Yc = X - mu_x, P_vis_rows - mu_y
+        # dual form: few atoms, many dimensions
+        A = Xc @ Xc.T + alpha * np.eye(len(X))
+        B = Xc.T @ np.linalg.solve(A, Yc)
+        return (E[hid] - mu_x) @ B + mu_y
+    raise ValueError(name)
+
+
+# --------------------------------------------------------------------------- main
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--cutoff", default="2023-01-01")
+    ap.add_argument("--folds", type=int, default=5)
+    ap.add_argument("--text", choices=["definition", "name"], default="definition")
+    ap.add_argument("--url", default="http://localhost:1234/v1/embeddings")
+    ap.add_argument("--model", default="text-embedding-nomic-embed-text-v1.5")
+    ap.add_argument("--k", type=int, default=10)
+    ap.add_argument("--alpha", type=float, default=1.0)
+    ap.add_argument("--drop-near", type=int, default=0,
+                    help="hide each hidden atom's n most similar visible atoms from the predictor too")
+    ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--out", default="bridge.json")
+    args = ap.parse_args()
+
+    corpus = get_corpus("llm")
+    V = len(corpus.vocab)
+    E = embed(atom_texts(corpus, args.text), args.url, args.model)
+    cut = pd.Timestamp(args.cutoff)
+    train = corpus.subset((corpus.dates < cut).to_numpy())
+    test = corpus.subset((corpus.dates >= cut).to_numpy())
+    full = Coherence(train.X)
+    Xf = train.X.astype(np.float32)
+    n = Xf.sum(0)
+    trusted = (np.outer(n, n) / len(Xf)) >= 5          # cells where the full model's pair score rests on data
+
+    rng = np.random.default_rng(args.seed)
+    story = np.flatnonzero(np.isin(corpus.facet_of, STORY))
+    fold_of = np.full(V, -1)
+    for f in STORY:                                     # stratified: every fold hides some atoms of every facet
+        ids = rng.permutation(story[corpus.facet_of[story] == f])
+        fold_of[ids] = np.arange(len(ids)) % args.folds
+
+    real = [faceted_set_of(a, corpus.facet_of, SET_FACETS) for a in test.atom_lists]
+    real = np.array([r for r in real if r is not None])
+    slot_of = {f: i for i, f in enumerate(SET_FACETS)}
+    models = ["facet mean", "knn", "ridge"]
+    pair_pred = {m: [] for m in models}
+    pair_true, pair_kind = [], []
+    per_atom = []          # (max similarity to a visible atom of its facet, knn Spearman on its story-form cells)
+    set_scores = {m: ([], []) for m in models + ["full"]}
+
+    for fold in range(args.folds):
+        hidden = np.flatnonzero(fold_of == fold)
+        visible = np.setdiff1d(np.arange(V), hidden)
+        coh = Coherence(train.X[:, visible])
+        pos = np.full(V, -1)
+        pos[visible] = np.arange(len(visible))
+
+        # P over all atoms: visible block from the model that never saw the hidden atoms, hidden rows predicted
+        P = {m: np.zeros((V, V), dtype=np.float32) for m in models}
+        for m in models:
+            P[m][np.ix_(visible, visible)] = coh.P
+        for f in STORY:
+            hid = hidden[corpus.facet_of[hidden] == f]
+            vis_same = visible[corpus.facet_of[visible] == f]
+            if len(hid) == 0:
+                continue
+            rows = coh.P[pos[vis_same]]
+            for m in models:
+                if args.drop_near:
+                    # harder: each hidden atom loses its closest visible siblings, as an outside atom would have none
+                    pred = np.vstack([
+                        predict_rows(m, E, [h], vis_same[keep], rows[keep], k=args.k, alpha=args.alpha)
+                        for h in hid
+                        for keep in [np.argsort(-(E[vis_same] @ E[h]))[args.drop_near:]]])
+                else:
+                    pred = predict_rows(m, E, hid, vis_same, rows, k=args.k, alpha=args.alpha)
+                P[m][np.ix_(hid, visible)] = pred
+                P[m][np.ix_(visible, hid)] = pred.T
+        # hidden-to-hidden pairs stay 0: the set test below only uses sets with one hidden atom
+
+        # pair level: hidden x visible cells the full model trusts
+        for h in hidden:
+            js = visible[trusted[h, visible]]
+            kind = np.where(np.isin(corpus.facet_of[js], FORM), "story-form",
+                            np.where(np.isin(corpus.facet_of[js], STORY), "story-story", "story-other"))
+            pair_true.append(full.P[h, js])
+            pair_kind.append(kind)
+            for m in models:
+                pair_pred[m].append(P[m][h, js])
+            form = kind == "story-form"
+            if form.sum() >= 8:
+                vis_same = visible[corpus.facet_of[visible] == corpus.facet_of[h]]
+                rho = pd.Series(P["knn"][h, js[form]]).corr(pd.Series(full.P[h, js[form]]), method="spearman")
+                per_atom.append((float((E[vis_same] @ E[h]).max()), float(rho)))
+
+        # set level: real sets with exactly one hidden atom vs that atom swapped for another hidden one
+        is_hidden = np.isin(real, hidden)
+        one = real[is_hidden.sum(1) == 1]
+        swapped = one.copy()
+        for r in range(len(one)):
+            slot = int(np.flatnonzero(np.isin(one[r], hidden))[0])
+            cand = hidden[(corpus.facet_of[hidden] == SET_FACETS[slot]) & (hidden != one[r, slot])]
+            swapped[r, slot] = rng.choice(cand)
+        i, j = np.triu_indices(len(SET_FACETS), 1)
+        for m in models + ["full"]:
+            PM = full.P if m == "full" else P[m]
+            # pairs only: the frequency term needs games, which an outside atom doesn't have
+            sc = lambda S: PM[S[:, i], S[:, j]].mean(1) + full.w_min * PM[S[:, i], S[:, j]].min(1)
+            set_scores[m][0].append(sc(one))
+            set_scores[m][1].append(sc(swapped))
+        print(f"fold {fold}: {len(hidden)} hidden atoms, {len(one)} test sets with one of them")
+
+    true = np.concatenate(pair_true)
+    kinds = np.concatenate(pair_kind)
+    report = {"text": args.text, "model": args.model, "k": args.k, "alpha": args.alpha, "drop_near": args.drop_near,
+              "hidden_atoms": int((fold_of >= 0).sum()), "pairs": {}, "sets": {}}
+    print(f"\npair level: Spearman with the full model's pair scores (trusted cells)")
+    print(f"{'':12s}" + "".join(f"{k:>14s}" for k in ["all", "story-form", "story-story"]))
+    for m in models:
+        pred = np.concatenate(pair_pred[m])
+        row = {}
+        for kname in ["all", "story-form", "story-story"]:
+            sel = np.ones_like(kinds, dtype=bool) if kname == "all" else kinds == kname
+            row[kname] = round(float(pd.Series(pred[sel]).corr(pd.Series(true[sel]), method="spearman")), 3)
+        row["cells"] = {k: int((kinds == k).sum()) for k in ["story-form", "story-story"]}
+        report["pairs"][m] = row
+        print(f"{m:12s}" + "".join(f"{row[k]:14.3f}" for k in ["all", "story-form", "story-story"]))
+
+    print(f"\nset level: AUC, real 2023+ sets vs hidden atom swapped ({sum(len(x) for x in set_scores['full'][0])} sets)")
+    for m in models + ["full"]:
+        a = auc(np.concatenate(set_scores[m][0]), np.concatenate(set_scores[m][1]))
+        report["sets"][m] = round(float(a), 3)
+        print(f"{m:12s} {a:.3f}")
+
+    # does the bridge get worse for atoms unlike anything visible? outside atoms will sit further out
+    pa = pd.DataFrame(per_atom, columns=["max_sim", "rho"])
+    pa["band"] = pd.qcut(pa.max_sim, 3, labels=["least similar third", "middle third", "most similar third"])
+    bands = pa.groupby("band", observed=True).agg(sim_from=("max_sim", "min"), sim_to=("max_sim", "max"),
+                                                  median_rho=("rho", "median"), atoms=("rho", "size"))
+    print("\nknn story-form Spearman per hidden atom, by similarity to its nearest visible atom")
+    print(bands.round(3).to_string())
+    report["by_similarity"] = bands.round(3).reset_index().astype({"band": str}).to_dict("records")
+
+    # where would atoms from outside games land? premise-like subjects plain Opus liked
+    outside = ["change-ringing church bells", "keeping records with knotted cords (khipu)", "running a village barbershop",
+               "night shift at a sleep clinic", "delivering mail to nomadic herders"]
+    vis_premise = np.flatnonzero(corpus.facet_of == "premise")
+    Eo = embed([f"clustering: premise in video games: {t}" for t in outside], args.url, args.model)
+    sims = (Eo @ E[vis_premise].T)
+    report["outside_examples"] = []
+    print("\noutside subjects as premises: similarity to the nearest game premise atom")
+    for t, s_ in zip(outside, sims):
+        j = int(np.argmax(s_))
+        report["outside_examples"].append({"text": t, "max_sim": round(float(s_[j]), 3),
+                                           "nearest": corpus.vocab[vis_premise[j]]})
+        print(f"  {s_[j]:.3f}  {t}  ->  {corpus.vocab[vis_premise[j]]}")
+    Path(args.out).write_text(json.dumps(report, indent=2))
+
+
+if __name__ == "__main__":
+    main()
