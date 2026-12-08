@@ -475,6 +475,49 @@ Set-level AUC, qwen → Haiku (story-form Spearman in brackets):
 The embedding cache (`data/llm/atom_embeddings.json`, ~20 MB) is not committed; LM Studio rebuilds it in
 under a minute.
 
+## Outside premises (`outside.py`)
+
+52 subjects from outside games, in `data/outside_premises.json`, written like the vocabulary's premises (name
+plus one sentence). They come from occupations, institutions, crafts, traditions, history and science, and
+were chosen because games have rarely touched them: a sleep clinic's night shift, a court interpreter, a tsunami
+warning centre, hired mourners, kabuki stagehands, a ship-breaking beach.
+
+```
+python sample.py --atoms llm --facets genre mechanic premise mood ambience --outside only    # one in every idea
+python sample.py --atoms llm --facets genre mechanic premise mood ambience --outside mixed   # compete with game premises
+```
+
+Each subject is bridged with Haiku, as in the hold-out test (two calls per subject, cached; under a cent):
+- **Coherence row:** `llm+llm-form`. The model picks the game premises it would play like, and the genres
+  and mechanics that would turn it into play. The second list is mapped to the 5 premises that go best with
+  them. The subject's row is the mean of those siblings' rows.
+- **Frequency and availability:** inherited from the same siblings. A subject with no games would otherwise
+  look maximally unexplored and win on that alone.
+- **Spread matching.** A mean over about 10 siblings is smoother than any real premise. Its worst pair is
+  milder, which helps coherence. And no developer leans toward it as hard: the closest developer's lift was
+  1.1 against 3.0 for real premises, which inflates unavailability. With the raw means, outside premises
+  took **18 of 20** ideas in mixed mode. Each prediction now keeps its direction away from the average
+  premise, but is scaled to the spread real premises have. Random sets then score the same with an outside
+  premise as with a game premise (C −2.73 vs −2.70, U −0.580 vs −0.585, equal spreads). Mixed mode then
+  gives them **10 of 20** ideas, close to their share of the pool (52 of 112).
+
+**Batch for review:** `ideas_llm_outside-only_beta0.5.json` → `pitches_llm_outside-only_beta0.5.md` (β=0.5,
+5 facets, 1,000 seeds, 20 ideas, 18 different subjects). It scores like the normal sampler (median z(C)
+1.60, z(U) 1.84). The control is a fresh normal batch with the same settings and decoder prompt, but a
+different seed so none of its ideas were in an earlier review: `ideas_llm5_control_beta0.5.json` →
+`pitches_llm5_control_beta0.5.md` (z(C) 1.83, z(U) 1.80).
+
+The question is the one the judges couldn't settle: do outside subjects buy the originality plain Opus gets
+from bell-ringing and khipu, while keeping the sampler's grounding in genres people play? Only a human reader
+can tell, so the comparison is a blind review: `blind_review_outside.md`, 15 pitches each from the outside
+batch, the control and plain Opus at volume (`pitches_baseline_batch100.md`, none of them reviewed before).
+
+```
+python blind.py pitches_llm_outside-only_beta0.5.md pitches_llm5_control_beta0.5.md pitches_baseline_batch100.md --n 15 --out blind_review_outside.md
+python translate_review.py blind_review_outside.md       # optional Spanish copy
+python blind.py --score blind_review_outside.md          # after rating (or the _es file)
+```
+
 ## Known limitations
 
 - **Seven-atom sets are sparse on a 5k-game trial.** Story-atom ideas reach only z(C) of about +1 to +2.7, and

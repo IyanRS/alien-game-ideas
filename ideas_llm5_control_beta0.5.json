@@ -1,0 +1,5829 @@
+{
+  "beta": 0.5,
+  "atoms": "llm",
+  "outside": null,
+  "facets": [
+    "genre",
+    "mechanic",
+    "premise",
+    "mood",
+    "ambience"
+  ],
+  "anchors": [],
+  "anchor_market": null,
+  "reuse_penalty": 0.1,
+  "ideas": [
+    {
+      "rank": 1,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Minigames",
+        "premise": "holding out against waves",
+        "mood": "adrenaline-fueled action",
+        "ambience": "bright anime style"
+      },
+      "F": 2.103,
+      "z_coherence": 2.366,
+      "z_unavailability": 1.84,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Fate/Samurai Remnant",
+          "shared_atoms": 4,
+          "year": 2023,
+          "reviews": 6285,
+          "positive": 0.91,
+          "price": 31.99,
+          "gross_usd": 6031714,
+          "peak_ccu": 70
+        },
+        {
+          "name": "WARRIORS OROCHI 4",
+          "shared_atoms": 4,
+          "year": 2018,
+          "reviews": 5406,
+          "positive": 0.87,
+          "price": 29.99,
+          "gross_usd": 4863778,
+          "peak_ccu": 43
+        },
+        {
+          "name": "SAMURAI WARRIORS 4-II",
+          "shared_atoms": 4,
+          "year": 2015,
+          "reviews": 1398,
+          "positive": 0.74,
+          "price": 19.99,
+          "gross_usd": 838380,
+          "peak_ccu": 8
+        },
+        {
+          "name": "DRAGON QUEST HEROES™ Slime Edition",
+          "shared_atoms": 4,
+          "year": 2015,
+          "reviews": 1312,
+          "positive": 0.68,
+          "price": 39.99,
+          "gross_usd": 1574006,
+          "peak_ccu": 2
+        },
+        {
+          "name": "One Piece Pirate Warriors 3",
+          "shared_atoms": 3,
+          "year": 2015,
+          "reviews": 10352,
+          "positive": 0.79,
+          "price": 3.99,
+          "gross_usd": 1239134,
+          "peak_ccu": 32
+        }
+      ],
+      "nearest_developers": [
+        "Tamsoft",
+        "CAVE Interactive CO.",
+        "Square Enix"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Minigames",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "atoms": {
+        "genre": "Automobile Sim",
+        "mechanic": "Diplomacy",
+        "premise": "revenge against those who wronged",
+        "mood": "cinematic high-stakes drama",
+        "ambience": "text-only imagination"
+      },
+      "F": 2.059,
+      "z_coherence": 1.05,
+      "z_unavailability": 3.067,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "TEKKEN 7",
+          "shared_atoms": 2,
+          "year": 2017,
+          "reviews": 92807,
+          "positive": 0.83,
+          "price": 9.99,
+          "gross_usd": 27814257,
+          "peak_ccu": 599
+        },
+        {
+          "name": "Yakuza Kiwami 2 (Legacy)",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 16661,
+          "positive": 0.95,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 185
+        },
+        {
+          "name": "Like a Dragon: Ishin!",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 5503,
+          "positive": 0.83,
+          "price": 11.99,
+          "gross_usd": 1979429,
+          "peak_ccu": 104
+        },
+        {
+          "name": "Prince of Persia: The Two Thrones™",
+          "shared_atoms": 2,
+          "year": 2008,
+          "reviews": 2318,
+          "positive": 0.8,
+          "price": 1.99,
+          "gross_usd": 138384,
+          "peak_ccu": 24
+        },
+        {
+          "name": "Bus World",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 1572,
+          "positive": 0.72,
+          "price": 5.99,
+          "gross_usd": 282488,
+          "peak_ccu": 6
+        }
+      ],
+      "nearest_developers": [
+        "Hosted Games",
+        "Stas Shostak",
+        "Nixxes Software"
+      ],
+      "market_base": [
+        "Automobile Sim"
+      ],
+      "ingredients": [
+        {
+          "atom": "Diplomacy",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "atoms": {
+        "genre": "Wargame",
+        "mechanic": "Character Customization",
+        "premise": "rewriting history through time travel",
+        "mood": "hyped rhythmic energy",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.969,
+      "z_coherence": 2.44,
+      "z_unavailability": 1.498,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "NOBUNAGA'S AMBITION: Souzou",
+          "shared_atoms": 4,
+          "year": 2014,
+          "reviews": 1178,
+          "positive": 0.86,
+          "price": 24.99,
+          "gross_usd": 883146,
+          "peak_ccu": 60
+        },
+        {
+          "name": "NOBUNAGA'S AMBITION: Sphere of Influence - Ascension",
+          "shared_atoms": 4,
+          "year": 2016,
+          "reviews": 1046,
+          "positive": 0.7,
+          "price": 59.99,
+          "gross_usd": 1882486,
+          "peak_ccu": 235
+        },
+        {
+          "name": "Romance of the Three Kingdoms XI with Power Up Kit",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 3594,
+          "positive": 0.92,
+          "price": 39.99,
+          "gross_usd": 4311721,
+          "peak_ccu": 1130
+        },
+        {
+          "name": "ROMANCE OF THE THREE KINGDOMS 8 REMAKE",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 3238,
+          "positive": 0.49,
+          "price": 59.99,
+          "gross_usd": 5827428,
+          "peak_ccu": 496
+        },
+        {
+          "name": "NOBUNAGA'S AMBITION: Taishi",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 964,
+          "positive": 0.49,
+          "price": 59.99,
+          "gross_usd": 1734910,
+          "peak_ccu": 133
+        }
+      ],
+      "nearest_developers": [
+        "LTD.",
+        "KOEI TECMO GAMES CO.",
+        "Byzantine Games"
+      ],
+      "market_base": [
+        "Wargame"
+      ],
+      "ingredients": [
+        {
+          "atom": "Character Customization",
+          "games": 86,
+          "recent": 23,
+          "recent_hits": 1,
+          "recent_median_reviews": 8
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "atoms": {
+        "genre": "Point & Click",
+        "mechanic": "Mining",
+        "premise": "night shift horror job",
+        "mood": "playful light tension",
+        "ambience": "historical print aesthetic"
+      },
+      "F": 1.849,
+      "z_coherence": 1.962,
+      "z_unavailability": 1.736,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Pajama Sam: No Need to Hide When It's Dark Outside",
+          "shared_atoms": 3,
+          "year": 2014,
+          "reviews": 1235,
+          "positive": 0.98,
+          "price": 4.19,
+          "gross_usd": 155239,
+          "peak_ccu": 12
+        },
+        {
+          "name": "Nancy Drew®: The Phantom of Venice",
+          "shared_atoms": 3,
+          "year": 2009,
+          "reviews": 184,
+          "positive": 0.9,
+          "price": 6.49,
+          "gross_usd": 35824,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Nancy Drew® Dossier: Resorting to Danger!",
+          "shared_atoms": 3,
+          "year": 2009,
+          "reviews": 107,
+          "positive": 0.83,
+          "price": 12.99,
+          "gross_usd": 41697,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Nancy Drew®: The Shattered Medallion",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 101,
+          "positive": 0.51,
+          "price": 12.99,
+          "gross_usd": 39359,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Nancy Drew®: Labyrinth of Lies",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 100,
+          "positive": 0.73,
+          "price": 12.99,
+          "gross_usd": 38970,
+          "peak_ccu": 3
+        }
+      ],
+      "nearest_developers": [
+        "Celery Emblem™",
+        "Byzantine Games",
+        "ARTE France"
+      ],
+      "market_base": [
+        "Point & Click"
+      ],
+      "ingredients": [
+        {
+          "atom": "Mining",
+          "games": 22,
+          "recent": 10,
+          "recent_hits": 1,
+          "recent_median_reviews": 6
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Minigames",
+        "premise": "covert ops behind enemy lines",
+        "mood": "heavy moral weight",
+        "ambience": "historical period warfare"
+      },
+      "F": 2.046,
+      "z_coherence": 2.017,
+      "z_unavailability": 2.074,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Fate/Samurai Remnant",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 6285,
+          "positive": 0.91,
+          "price": 31.99,
+          "gross_usd": 6031714,
+          "peak_ccu": 70
+        },
+        {
+          "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 99922,
+          "positive": 0.92,
+          "price": 19.99,
+          "gross_usd": 59923223,
+          "peak_ccu": 1333
+        },
+        {
+          "name": "Total War: SHOGUN 2",
+          "shared_atoms": 2,
+          "year": 2011,
+          "reviews": 64276,
+          "positive": 0.92,
+          "price": 5.99,
+          "gross_usd": 11550397,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Sniper Elite 4",
+          "shared_atoms": 2,
+          "year": 2017,
+          "reviews": 59155,
+          "positive": 0.91,
+          "price": 5.99,
+          "gross_usd": 10630153,
+          "peak_ccu": 541
+        },
+        {
+          "name": "Assassin's Creed 2",
+          "shared_atoms": 2,
+          "year": 2010,
+          "reviews": 54646,
+          "positive": 0.89,
+          "price": 4.99,
+          "gross_usd": 8180506,
+          "peak_ccu": 188
+        }
+      ],
+      "nearest_developers": [
+        "Ubisoft Montpellier",
+        "Tamsoft",
+        "Enigma Entertainment"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Minigames",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "atoms": {
+        "genre": "Racing",
+        "mechanic": "Parkour",
+        "premise": "journey through the afterlife",
+        "mood": "cute but sinister",
+        "ambience": "upbeat pop soundtrack"
+      },
+      "F": 1.833,
+      "z_coherence": 1.204,
+      "z_unavailability": 2.462,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Kao the Kangaroo: Round 2 (2003 re-release)",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 7859,
+          "positive": 0.93,
+          "price": 0.99,
+          "gross_usd": 233412,
+          "peak_ccu": 5
+        },
+        {
+          "name": "SEUM: Speedrunners from Hell",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 2961,
+          "positive": 0.95,
+          "price": 5.99,
+          "gross_usd": 532091,
+          "peak_ccu": 3
+        },
+        {
+          "name": "LEGO® 2K Drive",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 1561,
+          "positive": 0.63,
+          "price": 11.99,
+          "gross_usd": 561491,
+          "peak_ccu": 32
+        },
+        {
+          "name": "Sprint Vector",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 693,
+          "positive": 0.83,
+          "price": 4.49,
+          "gross_usd": 93347,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Car Tuning Simulator",
+          "shared_atoms": 2,
+          "year": 2021,
+          "reviews": 144,
+          "positive": 0.48,
+          "price": 0.99,
+          "gross_usd": 4276,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Visual Concepts",
+        "Darius Immanuel Guerrero",
+        "4 Fun Studio"
+      ],
+      "market_base": [
+        "Racing"
+      ],
+      "ingredients": [
+        {
+          "atom": "Parkour",
+          "games": 236,
+          "recent": 80,
+          "recent_hits": 2,
+          "recent_median_reviews": 8
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "atoms": {
+        "genre": "Shooter",
+        "mechanic": "Archery",
+        "premise": "delving into treacherous dungeons",
+        "mood": "grim desperate determination",
+        "ambience": "bright anime style"
+      },
+      "F": 1.928,
+      "z_coherence": 2.458,
+      "z_unavailability": 1.398,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Lovely Planet Arcade",
+          "shared_atoms": 4,
+          "year": 2016,
+          "reviews": 149,
+          "positive": 0.76,
+          "price": 1.19,
+          "gross_usd": 5319,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Mega Man Legacy Collection 2",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 1535,
+          "positive": 0.84,
+          "price": 4.99,
+          "gross_usd": 229789,
+          "peak_ccu": 24
+        },
+        {
+          "name": "Touhou Kanjuden ~ Legacy of Lunatic Kingdom.",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 1344,
+          "positive": 0.98,
+          "price": 14.99,
+          "gross_usd": 604396,
+          "peak_ccu": 2
+        },
+        {
+          "name": "The Light Brigade",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 1087,
+          "positive": 0.9,
+          "price": 14.99,
+          "gross_usd": 488823,
+          "peak_ccu": 3
+        },
+        {
+          "name": "Dragon Marked For Death",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 1011,
+          "positive": 0.78,
+          "price": 15.99,
+          "gross_usd": 484976,
+          "peak_ccu": 5
+        }
+      ],
+      "nearest_developers": [
+        "quicktequila",
+        "EP Games®",
+        "Deep Dive Interactive"
+      ],
+      "market_base": [
+        "Shooter"
+      ],
+      "ingredients": [
+        {
+          "atom": "Archery",
+          "games": 78,
+          "recent": 20,
+          "recent_hits": 0,
+          "recent_median_reviews": 7
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "atoms": {
+        "genre": "Clicker",
+        "mechanic": "Trading",
+        "premise": "hidden object scene search",
+        "mood": "carefree adventurous freedom",
+        "ambience": "bright cartoony colors"
+      },
+      "F": 1.817,
+      "z_coherence": 1.634,
+      "z_unavailability": 1.999,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "All You Need is Help",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 30,
+          "positive": 0.57,
+          "price": 2.99,
+          "gross_usd": 2691,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Team Fortress 2",
+          "shared_atoms": 2,
+          "year": 2007,
+          "reviews": 1161472,
+          "positive": 0.9,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 43819
+        },
+        {
+          "name": "AdVenture Capitalist",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 59166,
+          "positive": 0.88,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 1109
+        },
+        {
+          "name": "Shop Titans",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 16928,
+          "positive": 0.78,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 3279
+        },
+        {
+          "name": "Insaniquarium Deluxe",
+          "shared_atoms": 2,
+          "year": 2006,
+          "reviews": 5923,
+          "positive": 0.97,
+          "price": 0.99,
+          "gross_usd": 175913,
+          "peak_ccu": 60
+        }
+      ],
+      "nearest_developers": [
+        "Dreamlike",
+        "Q-Games Ltd.",
+        "Alkame Games"
+      ],
+      "market_base": [
+        "Clicker"
+      ],
+      "ingredients": [
+        {
+          "atom": "Trading",
+          "games": 31,
+          "recent": 15,
+          "recent_hits": 0,
+          "recent_median_reviews": 14
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "atoms": {
+        "genre": "3D Fighter",
+        "mechanic": "Inventory Management",
+        "premise": "lone fighter versus hordes",
+        "mood": "irreverent absurd humor",
+        "ambience": "retro pixel art"
+      },
+      "F": 1.816,
+      "z_coherence": 2.485,
+      "z_unavailability": 1.148,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Clone Drone in the Danger Zone",
+          "shared_atoms": 4,
+          "year": 2021,
+          "reviews": 33067,
+          "positive": 0.97,
+          "price": 6.99,
+          "gross_usd": 6934149,
+          "peak_ccu": 212
+        },
+        {
+          "name": "POSTAL: Brain Damaged",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 8470,
+          "positive": 0.96,
+          "price": 19.99,
+          "gross_usd": 5079459,
+          "peak_ccu": 29
+        },
+        {
+          "name": "Electronic Super Joy",
+          "shared_atoms": 3,
+          "year": 2013,
+          "reviews": 3296,
+          "positive": 0.9,
+          "price": 7.99,
+          "gross_usd": 790051,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Frog Fractions: Game of the Decade Edition",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 2586,
+          "positive": 0.95,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Super Trench Attack!",
+          "shared_atoms": 3,
+          "year": 2014,
+          "reviews": 1275,
+          "positive": 0.91,
+          "price": 1.24,
+          "gross_usd": 47430,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Hyperstrange",
+        "Doborog Games",
+        "ACE Team"
+      ],
+      "market_base": [
+        "3D Fighter"
+      ],
+      "ingredients": [
+        {
+          "atom": "Inventory Management",
+          "games": 6,
+          "recent": 2,
+          "recent_hits": 0,
+          "recent_median_reviews": 93
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "atoms": {
+        "genre": "Beat 'em up",
+        "mechanic": "Character Customization",
+        "premise": "supernatural hunters and exorcists",
+        "mood": "scheming political intrigue",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.966,
+      "z_coherence": 2.2,
+      "z_unavailability": 1.733,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Crusader Kings III",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 126909,
+          "positive": 0.9,
+          "price": 14.99,
+          "gross_usd": 57070977,
+          "peak_ccu": 14302
+        },
+        {
+          "name": "DYNASTY WARRIORS 8 Empires",
+          "shared_atoms": 3,
+          "year": 2015,
+          "reviews": 1573,
+          "positive": 0.67,
+          "price": 14.99,
+          "gross_usd": 707378,
+          "peak_ccu": 23
+        },
+        {
+          "name": "Hanako: Honor & Blade",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 238,
+          "positive": 0.75,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 0
+        },
+        {
+          "name": "SHINOBI NON GRATA",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 129,
+          "positive": 0.99,
+          "price": 10.49,
+          "gross_usd": 40596,
+          "peak_ccu": 0
+        },
+        {
+          "name": "NOBUNAGA'S AMBITION: Soutenroku with Power Up Kit",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 81,
+          "positive": 0.65,
+          "price": 29.99,
+          "gross_usd": 72875,
+          "peak_ccu": 8
+        }
+      ],
+      "nearest_developers": [
+        "LTD.",
+        "KOEI TECMO GAMES CO.",
+        "Hosted Games"
+      ],
+      "market_base": [
+        "Beat 'em up"
+      ],
+      "ingredients": [
+        {
+          "atom": "Character Customization",
+          "games": 137,
+          "recent": 29,
+          "recent_hits": 0,
+          "recent_median_reviews": 12
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "atoms": {
+        "genre": "Arena Shooter",
+        "mechanic": "Martial Arts",
+        "premise": "ace pilot air war",
+        "mood": "warm camaraderie",
+        "ambience": "chiptune soundtrack"
+      },
+      "F": 1.754,
+      "z_coherence": 1.515,
+      "z_unavailability": 1.994,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Like a Dragon: Infinite Wealth",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 19919,
+          "positive": 0.92,
+          "price": 20.99,
+          "gross_usd": 12542994,
+          "peak_ccu": 655
+        },
+        {
+          "name": "METAL SLUG",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 4457,
+          "positive": 0.89,
+          "price": 7.99,
+          "gross_usd": 1068342,
+          "peak_ccu": 13
+        },
+        {
+          "name": "8BitMMO",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 4329,
+          "positive": 0.6,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Sword and Fairy",
+          "shared_atoms": 2,
+          "year": 2021,
+          "reviews": 3737,
+          "positive": 0.97,
+          "price": 3.24,
+          "gross_usd": 363236,
+          "peak_ccu": 28
+        },
+        {
+          "name": "METAL SLUG XX",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 1071,
+          "positive": 0.51,
+          "price": 19.99,
+          "gross_usd": 642278,
+          "peak_ccu": 4
+        }
+      ],
+      "nearest_developers": [
+        "Bitmap Bureau",
+        "Bandai Namco Studios Inc.",
+        "3Division"
+      ],
+      "market_base": [
+        "Arena Shooter"
+      ],
+      "ingredients": [
+        {
+          "atom": "Martial Arts",
+          "games": 14,
+          "recent": 9,
+          "recent_hits": 0,
+          "recent_median_reviews": 12
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "atoms": {
+        "genre": "Immersive Sim",
+        "mechanic": "Sniper",
+        "premise": "warlords unifying a divided land",
+        "mood": "tense strategic pressure",
+        "ambience": "neon party spectacle"
+      },
+      "F": 1.712,
+      "z_coherence": 2.077,
+      "z_unavailability": 1.348,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "ROMANCE OF THE THREE KINGDOMS XIV",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 15111,
+          "positive": 0.62,
+          "price": 59.99,
+          "gross_usd": 27195266,
+          "peak_ccu": 1827
+        },
+        {
+          "name": "Romance of the Three Kingdoms XIII",
+          "shared_atoms": 3,
+          "year": 2016,
+          "reviews": 7335,
+          "positive": 0.57,
+          "price": 59.99,
+          "gross_usd": 13200799,
+          "peak_ccu": 501
+        },
+        {
+          "name": "Romance of the Three Kingdoms XI with Power Up Kit",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 3594,
+          "positive": 0.92,
+          "price": 39.99,
+          "gross_usd": 4311721,
+          "peak_ccu": 1130
+        },
+        {
+          "name": "ROMANCE OF THE THREE KINGDOMS 8 REMAKE",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 3238,
+          "positive": 0.49,
+          "price": 59.99,
+          "gross_usd": 5827428,
+          "peak_ccu": 496
+        },
+        {
+          "name": "NOBUNAGA'S AMBITION: Awakening",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 2321,
+          "positive": 0.74,
+          "price": 41.99,
+          "gross_usd": 2923763,
+          "peak_ccu": 977
+        }
+      ],
+      "nearest_developers": [
+        "Gameloft",
+        ".dat",
+        "Battle of Kings Team"
+      ],
+      "market_base": [
+        "Immersive Sim"
+      ],
+      "ingredients": [
+        {
+          "atom": "Sniper",
+          "games": 2,
+          "recent": 2,
+          "recent_hits": 0,
+          "recent_median_reviews": 70
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "atoms": {
+        "genre": "Pinball",
+        "mechanic": "Quick-Time Events",
+        "premise": "revenge against those who wronged",
+        "mood": "grand epic scale",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.9,
+      "z_coherence": 1.167,
+      "z_unavailability": 2.633,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "The Lost Heir 3: Demon War",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 36,
+          "positive": 0.58,
+          "price": 4.89,
+          "gross_usd": 5281,
+          "peak_ccu": 0
+        },
+        {
+          "name": "The Lost Heir 2: Forging a Kingdom",
+          "shared_atoms": 3,
+          "year": 2016,
+          "reviews": 36,
+          "positive": 0.78,
+          "price": 3.95,
+          "gross_usd": 4266,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Darksiders II Deathinitive Edition",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 18110,
+          "positive": 0.79,
+          "price": 7.49,
+          "gross_usd": 4069317,
+          "peak_ccu": 78
+        },
+        {
+          "name": "STAR WARS™ - The Force Unleashed™ Ultimate Sith Edition",
+          "shared_atoms": 2,
+          "year": 2009,
+          "reviews": 11015,
+          "positive": 0.76,
+          "price": 9.99,
+          "gross_usd": 3301195,
+          "peak_ccu": 197
+        },
+        {
+          "name": "Dragon Star Varnir",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 566,
+          "positive": 0.78,
+          "price": 7.99,
+          "gross_usd": 135670,
+          "peak_ccu": 3
+        }
+      ],
+      "nearest_developers": [
+        "Gunfire Games",
+        "TyberiusInSD",
+        "Reality MagiQ"
+      ],
+      "market_base": [
+        "Pinball"
+      ],
+      "ingredients": [
+        {
+          "atom": "Quick-Time Events",
+          "games": 4,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 22
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "atoms": {
+        "genre": "CRPG",
+        "mechanic": "Farming",
+        "premise": "ascending a deadly tower",
+        "mood": "whimsical wonder",
+        "ambience": "sun-baked desert expanses"
+      },
+      "F": 1.698,
+      "z_coherence": 1.517,
+      "z_unavailability": 1.878,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Sorcery Saga: Curse of the Great Curry God",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 119,
+          "positive": 0.72,
+          "price": 3.99,
+          "gross_usd": 14244,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Gujian3(古剑奇谭三)",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 47845,
+          "positive": 0.86,
+          "price": 14.99,
+          "gross_usd": 21515896,
+          "peak_ccu": 103
+        },
+        {
+          "name": "Crash Bandicoot™ N. Sane Trilogy",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 18034,
+          "positive": 0.93,
+          "price": 15.99,
+          "gross_usd": 8650909,
+          "peak_ccu": 311
+        },
+        {
+          "name": "Grow Home",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 5465,
+          "positive": 0.92,
+          "price": 1.99,
+          "gross_usd": 326260,
+          "peak_ccu": 5
+        },
+        {
+          "name": "Just Cause",
+          "shared_atoms": 2,
+          "year": 2007,
+          "reviews": 4940,
+          "positive": 0.66,
+          "price": 0.97,
+          "gross_usd": 143754,
+          "peak_ccu": 8
+        }
+      ],
+      "nearest_developers": [
+        "Whiskeybarrel Studios",
+        "Reflections",
+        "League of Geeks"
+      ],
+      "market_base": [
+        "CRPG"
+      ],
+      "ingredients": [
+        {
+          "atom": "Farming",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 29
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "atoms": {
+        "genre": "Card Game",
+        "mechanic": "Mining",
+        "premise": "hired to solve a theft",
+        "mood": "playful lighthearted fun",
+        "ambience": "sunny seaside tropics"
+      },
+      "F": 1.783,
+      "z_coherence": 1.993,
+      "z_unavailability": 1.573,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Danganronpa S: Ultimate Summer Camp",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 587,
+          "positive": 0.63,
+          "price": 19.99,
+          "gross_usd": 352023,
+          "peak_ccu": 30
+        },
+        {
+          "name": "Freddi Fish 3: The Case of the Stolen Conch Shell",
+          "shared_atoms": 3,
+          "year": 2014,
+          "reviews": 331,
+          "positive": 0.96,
+          "price": 4.19,
+          "gross_usd": 41606,
+          "peak_ccu": 17
+        },
+        {
+          "name": "Mahjong Magic Journey",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 136,
+          "positive": 0.82,
+          "price": 14.99,
+          "gross_usd": 61159,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Solitaire Beach Season",
+          "shared_atoms": 3,
+          "year": 2016,
+          "reviews": 121,
+          "positive": 0.71,
+          "price": 14.99,
+          "gross_usd": 54413,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Mystery P.I. - Lost in Los Angeles",
+          "shared_atoms": 3,
+          "year": 2009,
+          "reviews": 66,
+          "positive": 0.85,
+          "price": 4.99,
+          "gross_usd": 9880,
+          "peak_ccu": 2
+        }
+      ],
+      "nearest_developers": [
+        "Pugstorm",
+        "SpinTop Games",
+        "Orube Game Studio"
+      ],
+      "market_base": [
+        "Card Game"
+      ],
+      "ingredients": [
+        {
+          "atom": "Mining",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 4
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "atoms": {
+        "genre": "Puzzle",
+        "mechanic": "Destruction",
+        "premise": "captives in a death game",
+        "mood": "meditative serene flow",
+        "ambience": "ancient mythology settings"
+      },
+      "F": 1.681,
+      "z_coherence": 1.6,
+      "z_unavailability": 1.761,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Danganronpa V3: Killing Harmony",
+          "shared_atoms": 2,
+          "year": 2017,
+          "reviews": 19890,
+          "positive": 0.84,
+          "price": 11.99,
+          "gross_usd": 7154433,
+          "peak_ccu": 164
+        },
+        {
+          "name": "We Were Here Forever",
+          "shared_atoms": 2,
+          "year": 2022,
+          "reviews": 16207,
+          "positive": 0.91,
+          "price": 7.91,
+          "gross_usd": 3845921,
+          "peak_ccu": 183
+        },
+        {
+          "name": "Strange Brigade",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 10728,
+          "positive": 0.84,
+          "price": 4.99,
+          "gross_usd": 1605981,
+          "peak_ccu": 18
+        },
+        {
+          "name": "Zero Escape: The Nonary Games",
+          "shared_atoms": 2,
+          "year": 2017,
+          "reviews": 6206,
+          "positive": 0.93,
+          "price": 5.99,
+          "gross_usd": 1115218,
+          "peak_ccu": 81
+        },
+        {
+          "name": "The Uncertain: Last Quiet Day",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 5787,
+          "positive": 0.76,
+          "price": 0.99,
+          "gross_usd": 171873,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "Mad Head Games",
+        "David Mulder",
+        "Grounding Inc."
+      ],
+      "market_base": [
+        "Puzzle"
+      ],
+      "ingredients": [
+        {
+          "atom": "Destruction",
+          "games": 139,
+          "recent": 32,
+          "recent_hits": 2,
+          "recent_median_reviews": 13
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "atoms": {
+        "genre": "Mystery Dungeon",
+        "mechanic": "Archery",
+        "premise": "working an everyday job",
+        "mood": "curious discovery",
+        "ambience": "calm ambient music"
+      },
+      "F": 1.72,
+      "z_coherence": 1.422,
+      "z_unavailability": 2.019,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Titan Chaser",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 919,
+          "positive": 0.82,
+          "price": 1.24,
+          "gross_usd": 34186,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Whisker Waters",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 65,
+          "positive": 0.46,
+          "price": 19.99,
+          "gross_usd": 38980,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Train Simulator Classic",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 14450,
+          "positive": 0.62,
+          "price": 22.49,
+          "gross_usd": 9749415,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Ylands",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 8040,
+          "positive": 0.63,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 77
+        },
+        {
+          "name": "Jusant",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 4995,
+          "positive": 0.93,
+          "price": 11.24,
+          "gross_usd": 1684314,
+          "peak_ccu": 25
+        }
+      ],
+      "nearest_developers": [
+        "Creative Bytes Studios",
+        "DDreams Games",
+        "Underbite Games"
+      ],
+      "market_base": [
+        "Mystery Dungeon"
+      ],
+      "ingredients": [
+        {
+          "atom": "Archery",
+          "games": 6,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 2
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "atoms": {
+        "genre": "Point & Click",
+        "mechanic": "Gambling",
+        "premise": "outbreak and race for cure",
+        "mood": "investigative mystery suspense",
+        "ambience": "sweeping orchestral score"
+      },
+      "F": 1.707,
+      "z_coherence": 1.828,
+      "z_unavailability": 1.587,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "HIVESWAP: ACT 2",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 1071,
+          "positive": 0.87,
+          "price": 2.24,
+          "gross_usd": 71971,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Indiana Jones® and the Last Crusade™",
+          "shared_atoms": 3,
+          "year": 2009,
+          "reviews": 320,
+          "positive": 0.77,
+          "price": 5.99,
+          "gross_usd": 57504,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Nancy Drew®: The Phantom of Venice",
+          "shared_atoms": 3,
+          "year": 2009,
+          "reviews": 184,
+          "positive": 0.9,
+          "price": 6.49,
+          "gross_usd": 35824,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Dark Rose Valkyrie",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 174,
+          "positive": 0.46,
+          "price": 6.99,
+          "gross_usd": 36487,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Palladium: Adventure in Greece",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 20,
+          "positive": 0.9,
+          "price": 2.99,
+          "gross_usd": 1794,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Robot Gentleman",
+        "Ratloop Asia",
+        "FIVE-BN GAMES"
+      ],
+      "market_base": [
+        "Point & Click"
+      ],
+      "ingredients": [
+        {
+          "atom": "Gambling",
+          "games": 29,
+          "recent": 9,
+          "recent_hits": 0,
+          "recent_median_reviews": 11
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "atoms": {
+        "genre": "Roguevania",
+        "mechanic": "Score Attack",
+        "premise": "hunting a legendary beast",
+        "mood": "adrenaline-fueled action",
+        "ambience": "bustling urban city"
+      },
+      "F": 1.706,
+      "z_coherence": 1.825,
+      "z_unavailability": 1.587,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Like a Dragon Gaiden: The Man Who Erased His Name",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 10331,
+          "positive": 0.97,
+          "price": 14.99,
+          "gross_usd": 4645850,
+          "peak_ccu": 77
+        },
+        {
+          "name": "Double Dragon Trilogy",
+          "shared_atoms": 3,
+          "year": 2015,
+          "reviews": 1011,
+          "positive": 0.55,
+          "price": 1.19,
+          "gross_usd": 36092,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Taxi Chaos",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 57,
+          "positive": 0.4,
+          "price": 12.49,
+          "gross_usd": 21357,
+          "peak_ccu": 0
+        },
+        {
+          "name": "AaaaaAAaaaAAAaaAAAAaAAAAA!!! Remastered",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 39,
+          "positive": 0.72,
+          "price": 9.99,
+          "gross_usd": 11688,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six® Siege X",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 376548,
+          "positive": 0.83,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Team6 Game Studios",
+        "Hyperstrange",
+        "MorfeoDev"
+      ],
+      "market_base": [
+        "Roguevania"
+      ],
+      "ingredients": [
+        {
+          "atom": "Score Attack",
+          "games": 5,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 1
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "atoms": {
+        "genre": "Third-Person Shooter",
+        "mechanic": "Real-Time with Pause",
+        "premise": "trapped in a time loop",
+        "mood": "grim desperate determination",
+        "ambience": "jazzy noir mood"
+      },
+      "F": 1.687,
+      "z_coherence": 1.156,
+      "z_unavailability": 2.219,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Arma 3",
+          "shared_atoms": 2,
+          "year": 2013,
+          "reviews": 283264,
+          "positive": 0.9,
+          "price": 7.49,
+          "gross_usd": 63649420,
+          "peak_ccu": 7181
+        },
+        {
+          "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 99922,
+          "positive": 0.92,
+          "price": 19.99,
+          "gross_usd": 59923223,
+          "peak_ccu": 1333
+        },
+        {
+          "name": "Tom Clancy’s The Division™",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 93198,
+          "positive": 0.7,
+          "price": 4.49,
+          "gross_usd": 12553770,
+          "peak_ccu": 774
+        },
+        {
+          "name": "Mad Max",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 82660,
+          "positive": 0.92,
+          "price": 2.99,
+          "gross_usd": 7414602,
+          "peak_ccu": 563
+        },
+        {
+          "name": "Vigor",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 6592,
+          "positive": 0.47,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 92
+        }
+      ],
+      "nearest_developers": [
+        "Digital Sun",
+        "DeadlyCrow Games",
+        "Marvelous"
+      ],
+      "market_base": [
+        "Third-Person Shooter"
+      ],
+      "ingredients": [
+        {
+          "atom": "Real-Time with Pause",
+          "games": 4,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    }
+  ],
+  "reserve": [
+    {
+      "rank": 21,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Gambling",
+        "premise": "commanding historical war campaigns",
+        "mood": "adrenaline-fueled action",
+        "ambience": "east asian mythic"
+      },
+      "F": 2.031,
+      "z_coherence": 2.381,
+      "z_unavailability": 1.682,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "DYNASTY WARRIORS: ORIGINS",
+          "shared_atoms": 4,
+          "year": 2025,
+          "reviews": 20715,
+          "positive": 0.94,
+          "price": 52.49,
+          "gross_usd": 32619910,
+          "peak_ccu": 1314
+        },
+        {
+          "name": "DYNASTY WARRIORS 8: Xtreme Legends Complete Edition",
+          "shared_atoms": 4,
+          "year": 2014,
+          "reviews": 13497,
+          "positive": 0.84,
+          "price": 14.99,
+          "gross_usd": 6069600,
+          "peak_ccu": 242
+        },
+        {
+          "name": "DYNASTY WARRIORS 9",
+          "shared_atoms": 4,
+          "year": 2018,
+          "reviews": 10057,
+          "positive": 0.35,
+          "price": 17.99,
+          "gross_usd": 5427762,
+          "peak_ccu": 29
+        },
+        {
+          "name": "DYNASTY WARRIORS 8 Empires",
+          "shared_atoms": 4,
+          "year": 2015,
+          "reviews": 1573,
+          "positive": 0.67,
+          "price": 14.99,
+          "gross_usd": 707378,
+          "peak_ccu": 23
+        },
+        {
+          "name": "SAMURAI WARRIORS 4 DX",
+          "shared_atoms": 4,
+          "year": 2024,
+          "reviews": 401,
+          "positive": 0.87,
+          "price": 29.99,
+          "gross_usd": 360779,
+          "peak_ccu": 26
+        }
+      ],
+      "nearest_developers": [
+        "KOEI TECMO GAMES CO.",
+        "LTD.",
+        "Bandai Namco Studios Inc."
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Gambling",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Underground",
+        "premise": "commanding historical war campaigns",
+        "mood": "tense stealth suspense",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.904,
+      "z_coherence": 1.497,
+      "z_unavailability": 2.311,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "DYNASTY WARRIORS: ORIGINS",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 20715,
+          "positive": 0.94,
+          "price": 52.49,
+          "gross_usd": 32619910,
+          "peak_ccu": 1314
+        },
+        {
+          "name": "DYNASTY WARRIORS 8: Xtreme Legends Complete Edition",
+          "shared_atoms": 3,
+          "year": 2014,
+          "reviews": 13497,
+          "positive": 0.84,
+          "price": 14.99,
+          "gross_usd": 6069600,
+          "peak_ccu": 242
+        },
+        {
+          "name": "DYNASTY WARRIORS 9",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 10057,
+          "positive": 0.35,
+          "price": 17.99,
+          "gross_usd": 5427762,
+          "peak_ccu": 29
+        },
+        {
+          "name": "DYNASTY WARRIORS 8 Empires",
+          "shared_atoms": 3,
+          "year": 2015,
+          "reviews": 1573,
+          "positive": 0.67,
+          "price": 14.99,
+          "gross_usd": 707378,
+          "peak_ccu": 23
+        },
+        {
+          "name": "SAMURAI WARRIORS: Spirit of Sanada",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 697,
+          "positive": 0.85,
+          "price": 19.99,
+          "gross_usd": 417990,
+          "peak_ccu": 10
+        }
+      ],
+      "nearest_developers": [
+        "Strudio Company",
+        "Sonalysts",
+        "Tamsoft"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Underground",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "atoms": {
+        "genre": "Solitaire",
+        "mechanic": "Parkour",
+        "premise": "tournament climb to champion",
+        "mood": "scheming political intrigue",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.892,
+      "z_coherence": 1.259,
+      "z_unavailability": 2.526,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Assassin’s Creed® Brotherhood",
+          "shared_atoms": 2,
+          "year": 2011,
+          "reviews": 23136,
+          "positive": 0.89,
+          "price": 4.99,
+          "gross_usd": 3463459,
+          "peak_ccu": 169
+        },
+        {
+          "name": "Pandemic Express - Zombie Escape",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 4497,
+          "positive": 0.59,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Sprint Vector",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 693,
+          "positive": 0.83,
+          "price": 4.49,
+          "gross_usd": 93347,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Gladiator Trainer",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 273,
+          "positive": 0.71,
+          "price": 0.55,
+          "gross_usd": 4504,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Crown Champion: Legends of the Arena",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 262,
+          "positive": 0.81,
+          "price": 0.69,
+          "gross_usd": 5423,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "Ubisoft Quebec",
+        "4 Fun Studio",
+        "PopTop Software"
+      ],
+      "market_base": [
+        "Solitaire"
+      ],
+      "ingredients": [
+        {
+          "atom": "Parkour",
+          "games": 3,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Farming",
+        "premise": "defending earth from alien invasion",
+        "mood": "playful light tension",
+        "ambience": "bright anime style"
+      },
+      "F": 1.877,
+      "z_coherence": 1.657,
+      "z_unavailability": 2.098,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Attack on Titan 2 - A.O.T.2",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 7169,
+          "positive": 0.93,
+          "price": 29.99,
+          "gross_usd": 6449949,
+          "peak_ccu": 117
+        },
+        {
+          "name": "Touken Ranbu Warriors",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 201,
+          "positive": 0.87,
+          "price": 29.99,
+          "gross_usd": 180839,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Mechstermination Force",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 135,
+          "positive": 0.54,
+          "price": 4.79,
+          "gross_usd": 19399,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Tales of Arise",
+          "shared_atoms": 2,
+          "year": 2021,
+          "reviews": 34782,
+          "positive": 0.87,
+          "price": 9.99,
+          "gross_usd": 10424165,
+          "peak_ccu": 182
+        },
+        {
+          "name": "100% Orange Juice",
+          "shared_atoms": 2,
+          "year": 2014,
+          "reviews": 28236,
+          "positive": 0.92,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 158
+        }
+      ],
+      "nearest_developers": [
+        "bumblebee",
+        "Tamsoft",
+        "League of Geeks"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Farming",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Dice",
+        "premise": "defending earth from alien invasion",
+        "mood": "grim desperate determination",
+        "ambience": "bright anime style"
+      },
+      "F": 1.873,
+      "z_coherence": 1.476,
+      "z_unavailability": 2.27,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Attack on Titan 2 - A.O.T.2",
+          "shared_atoms": 4,
+          "year": 2023,
+          "reviews": 7169,
+          "positive": 0.93,
+          "price": 29.99,
+          "gross_usd": 6449949,
+          "peak_ccu": 117
+        },
+        {
+          "name": "Project MIKHAIL: A Muv-Luv War Story",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 704,
+          "positive": 0.55,
+          "price": 13.99,
+          "gross_usd": 295468,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Touken Ranbu Warriors",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 201,
+          "positive": 0.87,
+          "price": 29.99,
+          "gross_usd": 180839,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Omega Quintet",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 129,
+          "positive": 0.71,
+          "price": 29.99,
+          "gross_usd": 116061,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Iron Heart",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 29,
+          "positive": 0.59,
+          "price": 4.49,
+          "gross_usd": 3906,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Tamsoft",
+        "fuzz",
+        "aNCHOR Inc."
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Dice",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "atoms": {
+        "genre": "Solitaire",
+        "mechanic": "Martial Arts",
+        "premise": "tournament climb to champion",
+        "mood": "scheming political intrigue",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.865,
+      "z_coherence": 1.448,
+      "z_unavailability": 2.282,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "DRAGON BALL: Sparking! ZERO",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 65180,
+          "positive": 0.89,
+          "price": 34.99,
+          "gross_usd": 68419446,
+          "peak_ccu": 949
+        },
+        {
+          "name": "TEKKEN 8",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 61068,
+          "positive": 0.54,
+          "price": 23.99,
+          "gross_usd": 43950639,
+          "peak_ccu": 4409
+        },
+        {
+          "name": "Virtua Fighter 5 R.E.V.O. World Stage",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 1508,
+          "positive": 0.76,
+          "price": 13.99,
+          "gross_usd": 632907,
+          "peak_ccu": 87
+        },
+        {
+          "name": "Swords and Sandals Immortals",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 1064,
+          "positive": 0.85,
+          "price": 9.79,
+          "gross_usd": 312496,
+          "peak_ccu": 8
+        },
+        {
+          "name": "Gladiator Trainer",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 273,
+          "positive": 0.71,
+          "price": 0.55,
+          "gross_usd": 4504,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Grey Dog Software",
+        "Bandai Namco Studios Inc.",
+        "SOFTSTAR ENTERTAINMENT"
+      ],
+      "market_base": [
+        "Solitaire"
+      ],
+      "ingredients": [
+        {
+          "atom": "Martial Arts",
+          "games": 5,
+          "recent": 2,
+          "recent_hits": 1,
+          "recent_median_reviews": 3072
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "atoms": {
+        "genre": "Hero Shooter",
+        "mechanic": "Naval Combat",
+        "premise": "ruling an empire's court",
+        "mood": "heavy moral weight",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.859,
+      "z_coherence": 1.097,
+      "z_unavailability": 2.621,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "My Vow to My Liege",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 3949,
+          "positive": 0.93,
+          "price": 5.99,
+          "gross_usd": 709635,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Crusader Kings III",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 126909,
+          "positive": 0.9,
+          "price": 14.99,
+          "gross_usd": 57070977,
+          "peak_ccu": 14302
+        },
+        {
+          "name": "Total War: SHOGUN 2",
+          "shared_atoms": 2,
+          "year": 2011,
+          "reviews": 24952,
+          "positive": 0.91,
+          "price": 5.99,
+          "gross_usd": 4483874,
+          "peak_ccu": 1807
+        },
+        {
+          "name": "Fate/Samurai Remnant",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 6285,
+          "positive": 0.91,
+          "price": 31.99,
+          "gross_usd": 6031714,
+          "peak_ccu": 70
+        },
+        {
+          "name": "Rise of the Ronin",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 6253,
+          "positive": 0.59,
+          "price": 29.99,
+          "gross_usd": 5625824,
+          "peak_ccu": 385
+        }
+      ],
+      "nearest_developers": [
+        "YETU GAME",
+        "Sonalysts",
+        "DOMO Studio"
+      ],
+      "market_base": [
+        "Hero Shooter"
+      ],
+      "ingredients": [
+        {
+          "atom": "Naval Combat",
+          "games": 2,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Character Customization",
+        "premise": "expedition to uncharted lands",
+        "mood": "playful light tension",
+        "ambience": "colorful high fantasy"
+      },
+      "F": 1.856,
+      "z_coherence": 2.344,
+      "z_unavailability": 1.368,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "GreedFall",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 20102,
+          "positive": 0.77,
+          "price": 3.49,
+          "gross_usd": 2104679,
+          "peak_ccu": 69
+        },
+        {
+          "name": "WARRIORS OROCHI 4",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 5406,
+          "positive": 0.87,
+          "price": 29.99,
+          "gross_usd": 4863778,
+          "peak_ccu": 43
+        },
+        {
+          "name": "Islands of Insight",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 3007,
+          "positive": 0.71,
+          "price": 11.99,
+          "gross_usd": 1081617,
+          "peak_ccu": 38
+        },
+        {
+          "name": "My Little Universe",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 1610,
+          "positive": 0.86,
+          "price": 4.94,
+          "gross_usd": 238602,
+          "peak_ccu": 65
+        },
+        {
+          "name": "DYNASTY WARRIORS 8 Empires",
+          "shared_atoms": 3,
+          "year": 2015,
+          "reviews": 1573,
+          "positive": 0.67,
+          "price": 14.99,
+          "gross_usd": 707378,
+          "peak_ccu": 23
+        }
+      ],
+      "nearest_developers": [
+        "KOEI TECMO GAMES CO.",
+        "LTD.",
+        "Square Enix"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Character Customization",
+          "games": 10,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 401
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Trading",
+        "premise": "ace pilot air war",
+        "mood": "grand epic scale",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.856,
+      "z_coherence": 1.032,
+      "z_unavailability": 2.68,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "DYNASTY WARRIORS: ORIGINS",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 20715,
+          "positive": 0.94,
+          "price": 52.49,
+          "gross_usd": 32619910,
+          "peak_ccu": 1314
+        },
+        {
+          "name": "DYNASTY WARRIORS 8: Xtreme Legends Complete Edition",
+          "shared_atoms": 2,
+          "year": 2014,
+          "reviews": 13497,
+          "positive": 0.84,
+          "price": 14.99,
+          "gross_usd": 6069600,
+          "peak_ccu": 242
+        },
+        {
+          "name": "DYNASTY WARRIORS 9",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 10057,
+          "positive": 0.35,
+          "price": 17.99,
+          "gross_usd": 5427762,
+          "peak_ccu": 29
+        },
+        {
+          "name": "WARRIORS OROCHI 4",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 5406,
+          "positive": 0.87,
+          "price": 29.99,
+          "gross_usd": 4863778,
+          "peak_ccu": 43
+        },
+        {
+          "name": "WARRIORS OROCHI 3 Ultimate Definitive Edition",
+          "shared_atoms": 2,
+          "year": 2022,
+          "reviews": 2260,
+          "positive": 0.89,
+          "price": 27.99,
+          "gross_usd": 1897722,
+          "peak_ccu": 62
+        }
+      ],
+      "nearest_developers": [
+        "CyberStep",
+        "Tamsoft",
+        "Dreamatrix"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Trading",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "atoms": {
+        "genre": "MMORPG",
+        "mechanic": "Martial Arts",
+        "premise": "revenge against those who wronged",
+        "mood": "scheming political intrigue",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.855,
+      "z_coherence": 1.474,
+      "z_unavailability": 2.236,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "A Mage Reborn",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 103,
+          "positive": 0.89,
+          "price": 2.99,
+          "gross_usd": 9239,
+          "peak_ccu": 1
+        },
+        {
+          "name": "The Lost Heir 3: Demon War",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 36,
+          "positive": 0.58,
+          "price": 4.89,
+          "gross_usd": 5281,
+          "peak_ccu": 0
+        },
+        {
+          "name": "The Lost Heir 2: Forging a Kingdom",
+          "shared_atoms": 3,
+          "year": 2016,
+          "reviews": 36,
+          "positive": 0.78,
+          "price": 3.95,
+          "gross_usd": 4266,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Like a Dragon Gaiden: The Man Who Erased His Name",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 10331,
+          "positive": 0.97,
+          "price": 14.99,
+          "gross_usd": 4645850,
+          "peak_ccu": 77
+        },
+        {
+          "name": "Like a Dragon: Ishin!",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 5503,
+          "positive": 0.83,
+          "price": 11.99,
+          "gross_usd": 1979429,
+          "peak_ccu": 104
+        }
+      ],
+      "nearest_developers": [
+        "Hosted Games",
+        "Ion Storm",
+        "Asobimo"
+      ],
+      "market_base": [
+        "MMORPG"
+      ],
+      "ingredients": [
+        {
+          "atom": "Martial Arts",
+          "games": 4,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 87
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "atoms": {
+        "genre": "Mahjong",
+        "mechanic": "Character Customization",
+        "premise": "quest for legendary relics",
+        "mood": "heavy moral weight",
+        "ambience": "bright anime style"
+      },
+      "F": 1.849,
+      "z_coherence": 2.256,
+      "z_unavailability": 1.441,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Agarest: Generations of War",
+          "shared_atoms": 4,
+          "year": 2014,
+          "reviews": 1847,
+          "positive": 0.71,
+          "price": 2.99,
+          "gross_usd": 165675,
+          "peak_ccu": 10
+        },
+        {
+          "name": "Temtem",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 38941,
+          "positive": 0.82,
+          "price": 8.99,
+          "gross_usd": 10502387,
+          "peak_ccu": 200
+        },
+        {
+          "name": "Labyrinth of Refrain: Coven of Dusk",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 1303,
+          "positive": 0.8,
+          "price": 14.99,
+          "gross_usd": 585959,
+          "peak_ccu": 14
+        },
+        {
+          "name": "鋼鉄戦記C21",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 124,
+          "positive": 0.67,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 3
+        },
+        {
+          "name": "ZHP: Unlosing Ranger vs. Darkdeath Evilman",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 58,
+          "positive": 0.81,
+          "price": 11.99,
+          "gross_usd": 20862,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Notus Games Ltd",
+        "Spiders",
+        "QLOC"
+      ],
+      "market_base": [
+        "Mahjong"
+      ],
+      "ingredients": [
+        {
+          "atom": "Character Customization",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "atoms": {
+        "genre": "Mahjong",
+        "mechanic": "Character Customization",
+        "premise": "lone fighter versus hordes",
+        "mood": "grim desperate determination",
+        "ambience": "bright anime style"
+      },
+      "F": 1.817,
+      "z_coherence": 2.418,
+      "z_unavailability": 1.216,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 77042,
+          "positive": 0.91,
+          "price": 29.99,
+          "gross_usd": 69314687,
+          "peak_ccu": 1011
+        },
+        {
+          "name": "Tales of Arise",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 34782,
+          "positive": 0.87,
+          "price": 9.99,
+          "gross_usd": 10424165,
+          "peak_ccu": 182
+        },
+        {
+          "name": "Attack on Titan 2 - A.O.T.2",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 7169,
+          "positive": 0.93,
+          "price": 29.99,
+          "gross_usd": 6449949,
+          "peak_ccu": 117
+        },
+        {
+          "name": "WARRIORS OROCHI 4",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 5406,
+          "positive": 0.87,
+          "price": 29.99,
+          "gross_usd": 4863778,
+          "peak_ccu": 43
+        },
+        {
+          "name": "Killer Instinct",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 5237,
+          "positive": 0.87,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 40
+        }
+      ],
+      "nearest_developers": [
+        "Nawia Games",
+        "T3Entertainment",
+        "BKOM Studios"
+      ],
+      "market_base": [
+        "Mahjong"
+      ],
+      "ingredients": [
+        {
+          "atom": "Character Customization",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "atoms": {
+        "genre": "Pinball",
+        "mechanic": "Minigames",
+        "premise": "revenge against those who wronged",
+        "mood": "adrenaline-fueled action",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.816,
+      "z_coherence": 1.615,
+      "z_unavailability": 2.018,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Yakuza Kiwami (Legacy)",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 21877,
+          "positive": 0.93,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 188
+        },
+        {
+          "name": "Like a Dragon: Ishin!",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 5503,
+          "positive": 0.83,
+          "price": 11.99,
+          "gross_usd": 1979429,
+          "peak_ccu": 104
+        },
+        {
+          "name": "NINJA GAIDEN Σ [NINJA GAIDEN: Master Collection]",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 2292,
+          "positive": 0.83,
+          "price": 19.99,
+          "gross_usd": 1374512,
+          "peak_ccu": 24
+        },
+        {
+          "name": "NINJA GAIDEN 3: Razor's Edge [NINJA GAIDEN: Master Collection]",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 1433,
+          "positive": 0.68,
+          "price": 39.99,
+          "gross_usd": 1719170,
+          "peak_ccu": 38
+        },
+        {
+          "name": "Blind Fate: Edo no Yami",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 171,
+          "positive": 0.63,
+          "price": 4.99,
+          "gross_usd": 25598,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Ryu Ga Gotoku Studio",
+        "Troglobytes Games",
+        "Reality MagiQ"
+      ],
+      "market_base": [
+        "Pinball"
+      ],
+      "ingredients": [
+        {
+          "atom": "Minigames",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "atoms": {
+        "genre": "Trivia",
+        "mechanic": "Diplomacy",
+        "premise": "journey through the afterlife",
+        "mood": "heavy moral weight",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.806,
+      "z_coherence": 1.24,
+      "z_unavailability": 2.373,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Total War: SHOGUN 2",
+          "shared_atoms": 2,
+          "year": 2011,
+          "reviews": 24952,
+          "positive": 0.91,
+          "price": 5.99,
+          "gross_usd": 4483874,
+          "peak_ccu": 1807
+        },
+        {
+          "name": "河洛群俠傳 (Ho Tu Lo Shu ： The Books of Dragon)",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 10632,
+          "positive": 0.82,
+          "price": 8.99,
+          "gross_usd": 2867450,
+          "peak_ccu": 171
+        },
+        {
+          "name": "Fate/Samurai Remnant",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 6285,
+          "positive": 0.91,
+          "price": 31.99,
+          "gross_usd": 6031714,
+          "peak_ccu": 70
+        },
+        {
+          "name": "Rise of the Ronin",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 6253,
+          "positive": 0.59,
+          "price": 29.99,
+          "gross_usd": 5625824,
+          "peak_ccu": 385
+        },
+        {
+          "name": "My Vow to My Liege",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 3949,
+          "positive": 0.93,
+          "price": 5.99,
+          "gross_usd": 709635,
+          "peak_ccu": 4
+        }
+      ],
+      "nearest_developers": [
+        "DOMO Studio",
+        "香港商河洛互動娛樂股份有限公司",
+        "KOEI TECMO GAMES CO."
+      ],
+      "market_base": [
+        "Trivia"
+      ],
+      "ingredients": [
+        {
+          "atom": "Diplomacy",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "atoms": {
+        "genre": "Choose Your Own Adventure",
+        "mechanic": "Martial Arts",
+        "premise": "revenge against those who wronged",
+        "mood": "scheming political intrigue",
+        "ambience": "dusty wild west"
+      },
+      "F": 1.803,
+      "z_coherence": 1.911,
+      "z_unavailability": 1.696,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "A Mage Reborn",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 103,
+          "positive": 0.89,
+          "price": 2.99,
+          "gross_usd": 9239,
+          "peak_ccu": 1
+        },
+        {
+          "name": "The Lost Heir 3: Demon War",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 36,
+          "positive": 0.58,
+          "price": 4.89,
+          "gross_usd": 5281,
+          "peak_ccu": 0
+        },
+        {
+          "name": "The Lost Heir 2: Forging a Kingdom",
+          "shared_atoms": 3,
+          "year": 2016,
+          "reviews": 36,
+          "positive": 0.78,
+          "price": 3.95,
+          "gross_usd": 4266,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Like a Dragon Gaiden: The Man Who Erased His Name",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 10331,
+          "positive": 0.97,
+          "price": 14.99,
+          "gross_usd": 4645850,
+          "peak_ccu": 77
+        },
+        {
+          "name": "Like a Dragon: Ishin!",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 5503,
+          "positive": 0.83,
+          "price": 11.99,
+          "gross_usd": 1979429,
+          "peak_ccu": 104
+        }
+      ],
+      "nearest_developers": [
+        "Hosted Games",
+        "Pilgrim Adventures",
+        "Jordan Freeman Group"
+      ],
+      "market_base": [
+        "Choose Your Own Adventure"
+      ],
+      "ingredients": [
+        {
+          "atom": "Martial Arts",
+          "games": 19,
+          "recent": 5,
+          "recent_hits": 0,
+          "recent_median_reviews": 39
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "atoms": {
+        "genre": "JRPG",
+        "mechanic": "Archery",
+        "premise": "hunting a legendary beast",
+        "mood": "grim desperate determination",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.8,
+      "z_coherence": 2.019,
+      "z_unavailability": 1.581,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Nioh 2 – The Complete Edition",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 45496,
+          "positive": 0.88,
+          "price": 19.99,
+          "gross_usd": 27283951,
+          "peak_ccu": 1441
+        },
+        {
+          "name": "Attack on Titan 2 - A.O.T.2",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 7169,
+          "positive": 0.93,
+          "price": 29.99,
+          "gross_usd": 6449949,
+          "peak_ccu": 117
+        },
+        {
+          "name": "Toukiden 2",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 1415,
+          "positive": 0.8,
+          "price": 59.99,
+          "gross_usd": 2546575,
+          "peak_ccu": 6
+        },
+        {
+          "name": "Samurai Vandalism",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 431,
+          "positive": 0.79,
+          "price": 19.99,
+          "gross_usd": 258470,
+          "peak_ccu": 2
+        },
+        {
+          "name": "The Witcher: Enhanced Edition Director's Cut",
+          "shared_atoms": 2,
+          "year": 2008,
+          "reviews": 82704,
+          "positive": 0.89,
+          "price": 1.49,
+          "gross_usd": 3696868,
+          "peak_ccu": 616
+        }
+      ],
+      "nearest_developers": [
+        "ONEONE1",
+        "Massive Damage",
+        "RideonJapan"
+      ],
+      "market_base": [
+        "JRPG"
+      ],
+      "ingredients": [
+        {
+          "atom": "Archery",
+          "games": 2,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Quick-Time Events",
+        "premise": "ruling an empire's court",
+        "mood": "swashbuckling epic adventure",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.794,
+      "z_coherence": 1.178,
+      "z_unavailability": 2.41,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "The Lost Heir 2: Forging a Kingdom",
+          "shared_atoms": 3,
+          "year": 2016,
+          "reviews": 36,
+          "positive": 0.78,
+          "price": 3.95,
+          "gross_usd": 4266,
+          "peak_ccu": 0
+        },
+        {
+          "name": "The Great Tournament",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 27,
+          "positive": 0.93,
+          "price": 3.95,
+          "gross_usd": 3199,
+          "peak_ccu": 1
+        },
+        {
+          "name": "One Piece Pirate Warriors 3",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 10352,
+          "positive": 0.79,
+          "price": 3.99,
+          "gross_usd": 1239134,
+          "peak_ccu": 32
+        },
+        {
+          "name": "Fate/Samurai Remnant",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 6285,
+          "positive": 0.91,
+          "price": 31.99,
+          "gross_usd": 6031714,
+          "peak_ccu": 70
+        },
+        {
+          "name": "WARRIORS OROCHI 4",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 5406,
+          "positive": 0.87,
+          "price": 29.99,
+          "gross_usd": 4863778,
+          "peak_ccu": 43
+        }
+      ],
+      "nearest_developers": [
+        "Digital Leisure Inc.",
+        "TyberiusInSD",
+        "TaleWorlds Entertainment"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Quick-Time Events",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "atoms": {
+        "genre": "Mahjong",
+        "mechanic": "Character Customization",
+        "premise": "hunting a legendary beast",
+        "mood": "brutal visceral combat",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.791,
+      "z_coherence": 2.116,
+      "z_unavailability": 1.466,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Toukiden 2",
+          "shared_atoms": 4,
+          "year": 2017,
+          "reviews": 1415,
+          "positive": 0.8,
+          "price": 59.99,
+          "gross_usd": 2546575,
+          "peak_ccu": 6
+        },
+        {
+          "name": "Nioh 2 – The Complete Edition",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 45496,
+          "positive": 0.88,
+          "price": 19.99,
+          "gross_usd": 27283951,
+          "peak_ccu": 1441
+        },
+        {
+          "name": "Assassin's Creed Valhalla",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 30974,
+          "positive": 0.7,
+          "price": 5.99,
+          "gross_usd": 5566027,
+          "peak_ccu": 1379
+        },
+        {
+          "name": "Wo Long: Fallen Dynasty",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 27688,
+          "positive": 0.49,
+          "price": 23.99,
+          "gross_usd": 19927053,
+          "peak_ccu": 151
+        },
+        {
+          "name": "WILD HEARTS™",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 12190,
+          "positive": 0.47,
+          "price": 6.99,
+          "gross_usd": 2556243,
+          "peak_ccu": 26
+        }
+      ],
+      "nearest_developers": [
+        "KOEI TECMO GAMES CO.",
+        "Ubisoft Toronto",
+        "Iguana Entertainment"
+      ],
+      "market_base": [
+        "Mahjong"
+      ],
+      "ingredients": [
+        {
+          "atom": "Character Customization",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "atoms": {
+        "genre": "Hero Shooter",
+        "mechanic": "Class-Based",
+        "premise": "covert ops behind enemy lines",
+        "mood": "heavy moral weight",
+        "ambience": "sunny seaside tropics"
+      },
+      "F": 1.783,
+      "z_coherence": 1.468,
+      "z_unavailability": 2.099,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Perfect Heist 2",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 3995,
+          "positive": 0.93,
+          "price": 4.99,
+          "gross_usd": 598051,
+          "peak_ccu": 90
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six® Siege X",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 1398584,
+          "positive": 0.84,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 51847
+        },
+        {
+          "name": "Team Fortress 2",
+          "shared_atoms": 2,
+          "year": 2007,
+          "reviews": 1161472,
+          "positive": 0.9,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 43819
+        },
+        {
+          "name": "Sniper Elite 4",
+          "shared_atoms": 2,
+          "year": 2017,
+          "reviews": 59155,
+          "positive": 0.91,
+          "price": 5.99,
+          "gross_usd": 10630153,
+          "peak_ccu": 541
+        },
+        {
+          "name": "Just Cause 2",
+          "shared_atoms": 2,
+          "year": 2010,
+          "reviews": 50739,
+          "positive": 0.91,
+          "price": 1.49,
+          "gross_usd": 2268033,
+          "peak_ccu": 90
+        }
+      ],
+      "nearest_developers": [
+        "yeswecamp",
+        "Burgee Media",
+        "ClickGames"
+      ],
+      "market_base": [
+        "Hero Shooter"
+      ],
+      "ingredients": [
+        {
+          "atom": "Class-Based",
+          "games": 25,
+          "recent": 5,
+          "recent_hits": 1,
+          "recent_median_reviews": 15
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "atoms": {
+        "genre": "Beat 'em up",
+        "mechanic": "Sailing",
+        "premise": "hunting a legendary beast",
+        "mood": "adrenaline-fueled action",
+        "ambience": "roaring stadium crowd"
+      },
+      "F": 1.783,
+      "z_coherence": 2.09,
+      "z_unavailability": 1.477,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Like a Dragon Gaiden: The Man Who Erased His Name",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 10331,
+          "positive": 0.97,
+          "price": 14.99,
+          "gross_usd": 4645850,
+          "peak_ccu": 77
+        },
+        {
+          "name": "Big Rumble Boxing: Creed Champions",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 143,
+          "positive": 0.64,
+          "price": 7.99,
+          "gross_usd": 34277,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Yakuza 0",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 73481,
+          "positive": 0.96,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 550
+        },
+        {
+          "name": "TEKKEN 8",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 61068,
+          "positive": 0.54,
+          "price": 23.99,
+          "gross_usd": 43950639,
+          "peak_ccu": 4409
+        },
+        {
+          "name": "Dragon's Dogma: Dark Arisen",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 46686,
+          "positive": 0.88,
+          "price": 4.79,
+          "gross_usd": 6708778,
+          "peak_ccu": 329
+        }
+      ],
+      "nearest_developers": [
+        "Ryu Ga Gotoku Studio",
+        "Survios",
+        "Rainbow Studios"
+      ],
+      "market_base": [
+        "Beat 'em up"
+      ],
+      "ingredients": [
+        {
+          "atom": "Sailing",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 149
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "atoms": {
+        "genre": "Boomer Shooter",
+        "mechanic": "Sniper",
+        "premise": "ruling an empire's court",
+        "mood": "swashbuckling epic adventure",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.783,
+      "z_coherence": 1.155,
+      "z_unavailability": 2.41,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "The Lost Heir 2: Forging a Kingdom",
+          "shared_atoms": 3,
+          "year": 2016,
+          "reviews": 36,
+          "positive": 0.78,
+          "price": 3.95,
+          "gross_usd": 4266,
+          "peak_ccu": 0
+        },
+        {
+          "name": "The Great Tournament",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 27,
+          "positive": 0.93,
+          "price": 3.95,
+          "gross_usd": 3199,
+          "peak_ccu": 1
+        },
+        {
+          "name": "STAR WARS™ Jedi Knight - Mysteries of the Sith™",
+          "shared_atoms": 2,
+          "year": 2009,
+          "reviews": 979,
+          "positive": 0.66,
+          "price": 2.99,
+          "gross_usd": 87816,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Sorcery! Parts 1 and 2",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 707,
+          "positive": 0.89,
+          "price": 6.49,
+          "gross_usd": 137652,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Outlaws + A Handful of Missions (Classic, 1997)",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 685,
+          "positive": 0.94,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Simon Fredholm",
+        "SayGames Ltd",
+        "Acceleroto"
+      ],
+      "market_base": [
+        "Boomer Shooter"
+      ],
+      "ingredients": [
+        {
+          "atom": "Sniper",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 6
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Heist",
+        "premise": "covert ops behind enemy lines",
+        "mood": "investigative mystery suspense",
+        "ambience": "anime visual novel art"
+      },
+      "F": 1.782,
+      "z_coherence": 1.524,
+      "z_unavailability": 2.041,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Fate/Samurai Remnant",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 6285,
+          "positive": 0.91,
+          "price": 31.99,
+          "gross_usd": 6031714,
+          "peak_ccu": 70
+        },
+        {
+          "name": "The Legend of Heroes: Trails into Reverie",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 950,
+          "positive": 0.95,
+          "price": 29.99,
+          "gross_usd": 854715,
+          "peak_ccu": 42
+        },
+        {
+          "name": "Grisaia Phantom Trigger Vol.2",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 155,
+          "positive": 0.95,
+          "price": 5.99,
+          "gross_usd": 27853,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Grisaia Phantom Trigger Vol.3",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 150,
+          "positive": 0.95,
+          "price": 5.99,
+          "gross_usd": 26955,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Grisaia Phantom Trigger Vol.4",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 122,
+          "positive": 0.98,
+          "price": 7.49,
+          "gross_usd": 27413,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "yeswecamp",
+        "photographer",
+        "Tamsoft"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Heist",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "atoms": {
+        "genre": "Trivia",
+        "mechanic": "Martial Arts",
+        "premise": "cursed village disappearances",
+        "mood": "scheming political intrigue",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.781,
+      "z_coherence": 1.197,
+      "z_unavailability": 2.365,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Lux, City of Secrets",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 27,
+          "positive": 0.74,
+          "price": 4.79,
+          "gross_usd": 3879,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Lords of Infinity",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 192,
+          "positive": 0.95,
+          "price": 7.91,
+          "gross_usd": 45561,
+          "peak_ccu": 4
+        },
+        {
+          "name": "A Study in Steampunk: Choice by Gaslight",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 176,
+          "positive": 0.95,
+          "price": 4.89,
+          "gross_usd": 25819,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Wayhaven Chronicles: Book Three",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 135,
+          "positive": 0.81,
+          "price": 7.91,
+          "gross_usd": 32035,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Guns of Infinity",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 129,
+          "positive": 0.96,
+          "price": 4.79,
+          "gross_usd": 18537,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "Osmotic Studios",
+        "Hosted Games",
+        "Cloak and Dagger Games"
+      ],
+      "market_base": [
+        "Trivia"
+      ],
+      "ingredients": [
+        {
+          "atom": "Martial Arts",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "atoms": {
+        "genre": "Battle Royale",
+        "mechanic": "Diplomacy",
+        "premise": "revenge against those who wronged",
+        "mood": "heavy moral weight",
+        "ambience": "historical period warfare"
+      },
+      "F": 1.778,
+      "z_coherence": 1.713,
+      "z_unavailability": 1.843,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Hearts of Iron IV",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 342150,
+          "positive": 0.89,
+          "price": 14.99,
+          "gross_usd": 153864855,
+          "peak_ccu": 32112
+        },
+        {
+          "name": "Europa Universalis IV",
+          "shared_atoms": 2,
+          "year": 2013,
+          "reviews": 134436,
+          "positive": 0.87,
+          "price": 4.99,
+          "gross_usd": 20125069,
+          "peak_ccu": 12445
+        },
+        {
+          "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 99922,
+          "positive": 0.92,
+          "price": 19.99,
+          "gross_usd": 59923223,
+          "peak_ccu": 1333
+        },
+        {
+          "name": "Crusader Kings II",
+          "shared_atoms": 2,
+          "year": 2012,
+          "reviews": 73809,
+          "positive": 0.9,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 1373
+        },
+        {
+          "name": "Total War: SHOGUN 2",
+          "shared_atoms": 2,
+          "year": 2011,
+          "reviews": 64276,
+          "positive": 0.92,
+          "price": 5.99,
+          "gross_usd": 11550397,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "DOMO Studio",
+        "Star Vault AB",
+        "Hosted Games"
+      ],
+      "market_base": [
+        "Battle Royale"
+      ],
+      "ingredients": [
+        {
+          "atom": "Diplomacy",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "atoms": {
+        "genre": "Solitaire",
+        "mechanic": "Class-Based",
+        "premise": "tournament climb to champion",
+        "mood": "scheming political intrigue",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.77,
+      "z_coherence": 1.308,
+      "z_unavailability": 2.232,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Swords and Sandals Immortals",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 1064,
+          "positive": 0.85,
+          "price": 9.79,
+          "gross_usd": 312496,
+          "peak_ccu": 8
+        },
+        {
+          "name": "Gladiator Trainer",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 273,
+          "positive": 0.71,
+          "price": 0.55,
+          "gross_usd": 4504,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Crown Champion: Legends of the Arena",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 262,
+          "positive": 0.81,
+          "price": 0.69,
+          "gross_usd": 5423,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Mahjong World Contest (麻将)",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 209,
+          "positive": 0.87,
+          "price": 14.99,
+          "gross_usd": 93987,
+          "peak_ccu": 3
+        },
+        {
+          "name": "Lords of Infinity",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 192,
+          "positive": 0.95,
+          "price": 7.91,
+          "gross_usd": 45561,
+          "peak_ccu": 4
+        }
+      ],
+      "nearest_developers": [
+        "E McNeill",
+        "Whiskeybarrel Studios",
+        "Aleksandr Golovkin"
+      ],
+      "market_base": [
+        "Solitaire"
+      ],
+      "ingredients": [
+        {
+          "atom": "Class-Based",
+          "games": 7,
+          "recent": 4,
+          "recent_hits": 1,
+          "recent_median_reviews": 164
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Physics",
+        "premise": "covert ops behind enemy lines",
+        "mood": "adrenaline-fueled action",
+        "ambience": "dim claustrophobic corridors"
+      },
+      "F": 1.765,
+      "z_coherence": 2.165,
+      "z_unavailability": 1.364,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Tom Clancy's Rainbow Six® Siege X",
+          "shared_atoms": 3,
+          "year": 2015,
+          "reviews": 376548,
+          "positive": 0.83,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Just Cause 2",
+          "shared_atoms": 3,
+          "year": 2010,
+          "reviews": 50739,
+          "positive": 0.91,
+          "price": 1.49,
+          "gross_usd": 2268033,
+          "peak_ccu": 90
+        },
+        {
+          "name": "F.E.A.R.",
+          "shared_atoms": 3,
+          "year": 2010,
+          "reviews": 16936,
+          "positive": 0.94,
+          "price": 1.99,
+          "gross_usd": 1011079,
+          "peak_ccu": 87
+        },
+        {
+          "name": "Fate/Samurai Remnant",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 6285,
+          "positive": 0.91,
+          "price": 31.99,
+          "gross_usd": 6031714,
+          "peak_ccu": 70
+        },
+        {
+          "name": "Section 13",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 739,
+          "positive": 0.7,
+          "price": 12.99,
+          "gross_usd": 287988,
+          "peak_ccu": 69
+        }
+      ],
+      "nearest_developers": [
+        "Monolith Productions",
+        "Tamsoft",
+        "Double Eleven"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Physics",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 109
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Trading",
+        "premise": "outbreak and race for cure",
+        "mood": "swashbuckling epic adventure",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.761,
+      "z_coherence": 1.102,
+      "z_unavailability": 2.421,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "One Piece Pirate Warriors 3",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 10352,
+          "positive": 0.79,
+          "price": 3.99,
+          "gross_usd": 1239134,
+          "peak_ccu": 32
+        },
+        {
+          "name": "Fate/Samurai Remnant",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 6285,
+          "positive": 0.91,
+          "price": 31.99,
+          "gross_usd": 6031714,
+          "peak_ccu": 70
+        },
+        {
+          "name": "WARRIORS OROCHI 4",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 5406,
+          "positive": 0.87,
+          "price": 29.99,
+          "gross_usd": 4863778,
+          "peak_ccu": 43
+        },
+        {
+          "name": "BERSERK and the Band of the Hawk",
+          "shared_atoms": 2,
+          "year": 2017,
+          "reviews": 3751,
+          "positive": 0.82,
+          "price": 23.99,
+          "gross_usd": 2699594,
+          "peak_ccu": 11
+        },
+        {
+          "name": "DYNASTY WARRIORS 8 Empires",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 1573,
+          "positive": 0.67,
+          "price": 14.99,
+          "gross_usd": 707378,
+          "peak_ccu": 23
+        }
+      ],
+      "nearest_developers": [
+        "Robot Gentleman",
+        "CyberStep",
+        "Gaming Minds Studios"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Trading",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "atoms": {
+        "genre": "Beat 'em up",
+        "mechanic": "Minigames",
+        "premise": "supernatural hunters and exorcists",
+        "mood": "adrenaline-fueled action",
+        "ambience": "thunderous war battlefield"
+      },
+      "F": 1.76,
+      "z_coherence": 1.822,
+      "z_unavailability": 1.697,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Yakuza 0",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 73481,
+          "positive": 0.96,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 550
+        },
+        {
+          "name": "Yakuza Kiwami (Legacy)",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 21877,
+          "positive": 0.93,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 188
+        },
+        {
+          "name": "DYNASTY WARRIORS 8: Xtreme Legends Complete Edition",
+          "shared_atoms": 3,
+          "year": 2014,
+          "reviews": 13497,
+          "positive": 0.84,
+          "price": 14.99,
+          "gross_usd": 6069600,
+          "peak_ccu": 242
+        },
+        {
+          "name": "DYNASTY WARRIORS 9",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 10057,
+          "positive": 0.35,
+          "price": 17.99,
+          "gross_usd": 5427762,
+          "peak_ccu": 29
+        },
+        {
+          "name": "Like a Dragon: Ishin!",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 5503,
+          "positive": 0.83,
+          "price": 11.99,
+          "gross_usd": 1979429,
+          "peak_ccu": 104
+        }
+      ],
+      "nearest_developers": [
+        "Ryu Ga Gotoku Studio",
+        "EP Games®",
+        "Hexage"
+      ],
+      "market_base": [
+        "Beat 'em up"
+      ],
+      "ingredients": [
+        {
+          "atom": "Minigames",
+          "games": 13,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 9
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "atoms": {
+        "genre": "Solitaire",
+        "mechanic": "Trading",
+        "premise": "cursed village disappearances",
+        "mood": "scheming political intrigue",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.754,
+      "z_coherence": 1.226,
+      "z_unavailability": 2.282,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Lux, City of Secrets",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 27,
+          "positive": 0.74,
+          "price": 4.79,
+          "gross_usd": 3879,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Power & Revolution 2022 Edition",
+          "shared_atoms": 2,
+          "year": 2022,
+          "reviews": 943,
+          "positive": 0.59,
+          "price": 49.99,
+          "gross_usd": 1414217,
+          "peak_ccu": 17
+        },
+        {
+          "name": "Power & Revolution 2021 Edition",
+          "shared_atoms": 2,
+          "year": 2021,
+          "reviews": 818,
+          "positive": 0.57,
+          "price": 49.99,
+          "gross_usd": 1226754,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Rise of Venice",
+          "shared_atoms": 2,
+          "year": 2013,
+          "reviews": 502,
+          "positive": 0.61,
+          "price": 3.99,
+          "gross_usd": 60089,
+          "peak_ccu": 7
+        },
+        {
+          "name": "Lords of Infinity",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 192,
+          "positive": 0.95,
+          "price": 7.91,
+          "gross_usd": 45561,
+          "peak_ccu": 4
+        }
+      ],
+      "nearest_developers": [
+        "Osmotic Studios",
+        "Silver Lemur Games",
+        "Gaming Minds Studios"
+      ],
+      "market_base": [
+        "Solitaire"
+      ],
+      "ingredients": [
+        {
+          "atom": "Trading",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "atoms": {
+        "genre": "Immersive Sim",
+        "mechanic": "Vehicular Combat",
+        "premise": "ruling an empire's court",
+        "mood": "methodical tactical focus",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.751,
+      "z_coherence": 2.096,
+      "z_unavailability": 1.406,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Romance of the Three Kingdoms XI with Power Up Kit",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 3594,
+          "positive": 0.92,
+          "price": 39.99,
+          "gross_usd": 4311721,
+          "peak_ccu": 1130
+        },
+        {
+          "name": "ROMANCE OF THE THREE KINGDOMS 8 REMAKE",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 3238,
+          "positive": 0.49,
+          "price": 59.99,
+          "gross_usd": 5827428,
+          "peak_ccu": 496
+        },
+        {
+          "name": "NOBUNAGA'S AMBITION: Awakening",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 2321,
+          "positive": 0.74,
+          "price": 41.99,
+          "gross_usd": 2923763,
+          "peak_ccu": 977
+        },
+        {
+          "name": "Romance of the Three Kingdoms XII with Power Up Kit",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 409,
+          "positive": 0.74,
+          "price": 39.99,
+          "gross_usd": 490677,
+          "peak_ccu": 81
+        },
+        {
+          "name": "Bombe",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 326,
+          "positive": 0.96,
+          "price": 6.99,
+          "gross_usd": 68362,
+          "peak_ccu": 26
+        }
+      ],
+      "nearest_developers": [
+        "Charlie Brej",
+        "Solecismic Software",
+        "Storytaco"
+      ],
+      "market_base": [
+        "Immersive Sim"
+      ],
+      "ingredients": [
+        {
+          "atom": "Vehicular Combat",
+          "games": 37,
+          "recent": 9,
+          "recent_hits": 0,
+          "recent_median_reviews": 47
+        }
+      ]
+    },
+    {
+      "rank": 51,
+      "atoms": {
+        "genre": "Solitaire",
+        "mechanic": "Trading",
+        "premise": "hired to solve a theft",
+        "mood": "lighthearted couch competition",
+        "ambience": "bright cartoony colors"
+      },
+      "F": 1.749,
+      "z_coherence": 2.335,
+      "z_unavailability": 1.163,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Richman 4",
+          "shared_atoms": 4,
+          "year": 2022,
+          "reviews": 1478,
+          "positive": 0.72,
+          "price": 4.79,
+          "gross_usd": 212388,
+          "peak_ccu": 145
+        },
+        {
+          "name": "The Jackbox Party Pack 8",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 1348,
+          "positive": 0.9,
+          "price": 17.99,
+          "gross_usd": 727515,
+          "peak_ccu": 39
+        },
+        {
+          "name": "Team Fortress 2",
+          "shared_atoms": 2,
+          "year": 2007,
+          "reviews": 1161472,
+          "positive": 0.9,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 43819
+        },
+        {
+          "name": "ShellShock Live",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 29362,
+          "positive": 0.93,
+          "price": 9.99,
+          "gross_usd": 8799791,
+          "peak_ccu": 340
+        },
+        {
+          "name": "Shop Titans",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 16928,
+          "positive": 0.78,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 3279
+        }
+      ],
+      "nearest_developers": [
+        "SOFTSTAR ENTERTAINMENT",
+        "HeyNau",
+        "DeadlyCrow Games"
+      ],
+      "market_base": [
+        "Solitaire"
+      ],
+      "ingredients": [
+        {
+          "atom": "Trading",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 52,
+      "atoms": {
+        "genre": "Text-Based",
+        "mechanic": "Time Attack",
+        "premise": "warlords unifying a divided land",
+        "mood": "cinematic high-stakes drama",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.748,
+      "z_coherence": 1.925,
+      "z_unavailability": 1.572,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Samurai of Hyuga Book 4",
+          "shared_atoms": 4,
+          "year": 2019,
+          "reviews": 52,
+          "positive": 0.81,
+          "price": 4.89,
+          "gross_usd": 7628,
+          "peak_ccu": 1
+        },
+        {
+          "name": "DYNASTY WARRIORS: ORIGINS",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 20715,
+          "positive": 0.94,
+          "price": 52.49,
+          "gross_usd": 32619910,
+          "peak_ccu": 1314
+        },
+        {
+          "name": "Crusader Kings III",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 126909,
+          "positive": 0.9,
+          "price": 14.99,
+          "gross_usd": 57070977,
+          "peak_ccu": 14302
+        },
+        {
+          "name": "Total War: THREE KINGDOMS",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 103745,
+          "positive": 0.72,
+          "price": 11.99,
+          "gross_usd": 37317076,
+          "peak_ccu": 4507
+        },
+        {
+          "name": "Wo Long: Fallen Dynasty",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 27688,
+          "positive": 0.49,
+          "price": 23.99,
+          "gross_usd": 19927053,
+          "peak_ccu": 151
+        }
+      ],
+      "nearest_developers": [
+        "ONEONE1",
+        "Ubisoft Toronto",
+        "Hosted Games"
+      ],
+      "market_base": [
+        "Text-Based"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Attack",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 53,
+      "atoms": {
+        "genre": "Political Sim",
+        "mechanic": "Archery",
+        "premise": "covert ops behind enemy lines",
+        "mood": "investigative mystery suspense",
+        "ambience": "anime visual novel art"
+      },
+      "F": 1.744,
+      "z_coherence": 1.7,
+      "z_unavailability": 1.788,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Orwell: Keeping an Eye On You",
+          "shared_atoms": 3,
+          "year": 2016,
+          "reviews": 14954,
+          "positive": 0.91,
+          "price": 2.49,
+          "gross_usd": 1117063,
+          "peak_ccu": 14
+        },
+        {
+          "name": "The Legend of Heroes: Trails into Reverie",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 950,
+          "positive": 0.95,
+          "price": 29.99,
+          "gross_usd": 854715,
+          "peak_ccu": 42
+        },
+        {
+          "name": "4th Generation Warfare",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 158,
+          "positive": 0.55,
+          "price": 13.49,
+          "gross_usd": 63942,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Grisaia Phantom Trigger Vol.2",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 155,
+          "positive": 0.95,
+          "price": 5.99,
+          "gross_usd": 27853,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Nancy Drew®: The Silent Spy",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 151,
+          "positive": 0.9,
+          "price": 12.99,
+          "gross_usd": 58844,
+          "peak_ccu": 2
+        }
+      ],
+      "nearest_developers": [
+        "Osmotic Studios",
+        "FibreTigre",
+        "Mi-Clos Studio"
+      ],
+      "market_base": [
+        "Political Sim"
+      ],
+      "ingredients": [
+        {
+          "atom": "Archery",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 54,
+      "atoms": {
+        "genre": "Puzzle",
+        "mechanic": "Dice",
+        "premise": "cursed village disappearances",
+        "mood": "playful light tension",
+        "ambience": "sunlit pastoral countryside"
+      },
+      "F": 1.741,
+      "z_coherence": 1.708,
+      "z_unavailability": 1.774,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Nancy Drew®: The Haunting of Castle Malloy",
+          "shared_atoms": 4,
+          "year": 2009,
+          "reviews": 187,
+          "positive": 0.82,
+          "price": 6.49,
+          "gross_usd": 36408,
+          "peak_ccu": 7
+        },
+        {
+          "name": "Valiant Hearts: The Great War™ / Soldats Inconnus : Mémoires de la Grande Guerre™",
+          "shared_atoms": 3,
+          "year": 2014,
+          "reviews": 26043,
+          "positive": 0.96,
+          "price": 3.74,
+          "gross_usd": 2922024,
+          "peak_ccu": 25
+        },
+        {
+          "name": "Nancy Drew®: Shadow at the Water's Edge",
+          "shared_atoms": 3,
+          "year": 2011,
+          "reviews": 380,
+          "positive": 0.81,
+          "price": 12.99,
+          "gross_usd": 148086,
+          "peak_ccu": 11
+        },
+        {
+          "name": "The Wild Case",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 229,
+          "positive": 0.86,
+          "price": 3.05,
+          "gross_usd": 20953,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Nancy Drew®: Sea of Darkness",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 201,
+          "positive": 0.93,
+          "price": 12.99,
+          "gross_usd": 78329,
+          "peak_ccu": 6
+        }
+      ],
+      "nearest_developers": [
+        "HeR Interactive",
+        "Specialbit Studio",
+        "Do Games Limited"
+      ],
+      "market_base": [
+        "Puzzle"
+      ],
+      "ingredients": [
+        {
+          "atom": "Dice",
+          "games": 8,
+          "recent": 5,
+          "recent_hits": 0,
+          "recent_median_reviews": 3
+        }
+      ]
+    },
+    {
+      "rank": 55,
+      "atoms": {
+        "genre": "Solitaire",
+        "mechanic": "Flight",
+        "premise": "competitive arena matches",
+        "mood": "hyped rhythmic energy",
+        "ambience": "bright cartoony colors"
+      },
+      "F": 1.739,
+      "z_coherence": 1.942,
+      "z_unavailability": 1.536,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "POPULATION: ONE",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 2501,
+          "positive": 0.83,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 18
+        },
+        {
+          "name": "Little Inner Monsters - Card Game",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 58,
+          "positive": 0.88,
+          "price": 2.49,
+          "gross_usd": 4332,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Team Fortress 2",
+          "shared_atoms": 2,
+          "year": 2007,
+          "reviews": 1161472,
+          "positive": 0.9,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 43819
+        },
+        {
+          "name": "Bloons TD 6",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 353960,
+          "positive": 0.97,
+          "price": 4.19,
+          "gross_usd": 44492772,
+          "peak_ccu": 7489
+        },
+        {
+          "name": "ShellShock Live",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 29362,
+          "positive": 0.93,
+          "price": 9.99,
+          "gross_usd": 8799791,
+          "peak_ccu": 340
+        }
+      ],
+      "nearest_developers": [
+        "The Binary Mill",
+        "CINEMAX",
+        "FRENCH-BREAD"
+      ],
+      "market_base": [
+        "Solitaire"
+      ],
+      "ingredients": [
+        {
+          "atom": "Flight",
+          "games": 2,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 56,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Gambling",
+        "premise": "demon invasion of the realm",
+        "mood": "adrenaline-fueled action",
+        "ambience": "ancient mythology settings"
+      },
+      "F": 1.739,
+      "z_coherence": 1.715,
+      "z_unavailability": 1.763,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "WARRIORS OROCHI 4",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 5406,
+          "positive": 0.87,
+          "price": 29.99,
+          "gross_usd": 4863778,
+          "peak_ccu": 43
+        },
+        {
+          "name": "Pagan: Absent Gods",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 2781,
+          "positive": 0.5,
+          "price": 19.99,
+          "gross_usd": 1667765,
+          "peak_ccu": 1
+        },
+        {
+          "name": "DRAGON QUEST HEROES™ Slime Edition",
+          "shared_atoms": 3,
+          "year": 2015,
+          "reviews": 1312,
+          "positive": 0.68,
+          "price": 39.99,
+          "gross_usd": 1574006,
+          "peak_ccu": 2
+        },
+        {
+          "name": "BLADESTORM: Nightmare",
+          "shared_atoms": 3,
+          "year": 2015,
+          "reviews": 463,
+          "positive": 0.67,
+          "price": 14.99,
+          "gross_usd": 208211,
+          "peak_ccu": 1
+        },
+        {
+          "name": "TEKKEN 8",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 61068,
+          "positive": 0.54,
+          "price": 23.99,
+          "gross_usd": 43950639,
+          "peak_ccu": 4409
+        }
+      ],
+      "nearest_developers": [
+        "Bandai Namco Studios Inc.",
+        "Tamsoft",
+        "Mad Head Games"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Gambling",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 57,
+      "atoms": {
+        "genre": "Pinball",
+        "mechanic": "Martial Arts",
+        "premise": "ruling an empire's court",
+        "mood": "heavy moral weight",
+        "ambience": "ancient mythology settings"
+      },
+      "F": 1.738,
+      "z_coherence": 1.028,
+      "z_unavailability": 2.448,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Xuan-Yuan Sword: The Gate of Firmament",
+          "shared_atoms": 3,
+          "year": 2016,
+          "reviews": 1500,
+          "positive": 0.72,
+          "price": 2.99,
+          "gross_usd": 134550,
+          "peak_ccu": 6
+        },
+        {
+          "name": "My Vow to My Liege",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 3949,
+          "positive": 0.93,
+          "price": 5.99,
+          "gross_usd": 709635,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Lords of Infinity",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 192,
+          "positive": 0.95,
+          "price": 7.91,
+          "gross_usd": 45561,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Xuan-Yuan Sword: The Clouds Faraway",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 171,
+          "positive": 0.72,
+          "price": 3.99,
+          "gross_usd": 20468,
+          "peak_ccu": 10
+        },
+        {
+          "name": "A Mage Reborn",
+          "shared_atoms": 2,
+          "year": 2022,
+          "reviews": 103,
+          "positive": 0.89,
+          "price": 2.99,
+          "gross_usd": 9239,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "DOMO Studio",
+        "MDickie",
+        "YETU GAME"
+      ],
+      "market_base": [
+        "Pinball"
+      ],
+      "ingredients": [
+        {
+          "atom": "Martial Arts",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 58,
+      "atoms": {
+        "genre": "Character Action Game",
+        "mechanic": "Quick-Time Events",
+        "premise": "lone fighter versus hordes",
+        "mood": "brutal visceral combat",
+        "ambience": "comic book art style"
+      },
+      "F": 1.735,
+      "z_coherence": 2.372,
+      "z_unavailability": 1.098,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Resident Evil 6",
+          "shared_atoms": 3,
+          "year": 2013,
+          "reviews": 54720,
+          "positive": 0.79,
+          "price": 4.99,
+          "gross_usd": 8191584,
+          "peak_ccu": 515
+        },
+        {
+          "name": "NINJA GAIDEN 2 Black",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 2656,
+          "positive": 0.79,
+          "price": 29.99,
+          "gross_usd": 2389603,
+          "peak_ccu": 31
+        },
+        {
+          "name": "GLAD VALAKAS TOWER DEFENCE",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 160,
+          "positive": 0.92,
+          "price": 0.49,
+          "gross_usd": 2352,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Night Slashers: Remake",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 117,
+          "positive": 0.62,
+          "price": 3.39,
+          "gross_usd": 11898,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Penny Blood: Hellbound",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 98,
+          "positive": 0.89,
+          "price": 14.99,
+          "gross_usd": 44070,
+          "peak_ccu": 2
+        }
+      ],
+      "nearest_developers": [
+        "Capcom",
+        "CyberStep",
+        "TyberiusInSD"
+      ],
+      "market_base": [
+        "Character Action Game"
+      ],
+      "ingredients": [
+        {
+          "atom": "Quick-Time Events",
+          "games": 2,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 59,
+      "atoms": {
+        "genre": "Boxing",
+        "mechanic": "Gambling",
+        "premise": "detective solving murders",
+        "mood": "investigative mystery suspense",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.734,
+      "z_coherence": 2.037,
+      "z_unavailability": 1.432,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Judgment",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 9743,
+          "positive": 0.94,
+          "price": 11.99,
+          "gross_usd": 3504557,
+          "peak_ccu": 202
+        },
+        {
+          "name": "Lost Judgment",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 7666,
+          "positive": 0.94,
+          "price": 17.99,
+          "gross_usd": 4137340,
+          "peak_ccu": 233
+        },
+        {
+          "name": "A Normal Lost Phone",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 2686,
+          "positive": 0.89,
+          "price": 0.83,
+          "gross_usd": 66881,
+          "peak_ccu": 10
+        },
+        {
+          "name": "NITE Team 4 - Military Hacking Division",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 1215,
+          "positive": 0.92,
+          "price": 19.99,
+          "gross_usd": 728635,
+          "peak_ccu": 3
+        },
+        {
+          "name": "Cyrano Story",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 1065,
+          "positive": 0.67,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Alice & Smith",
+        "Accidental Queens",
+        "LizardFactory"
+      ],
+      "market_base": [
+        "Boxing"
+      ],
+      "ingredients": [
+        {
+          "atom": "Gambling",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 40
+        }
+      ]
+    },
+    {
+      "rank": 60,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Score Attack",
+        "premise": "supernatural hunters and exorcists",
+        "mood": "adrenaline-fueled action",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.729,
+      "z_coherence": 1.664,
+      "z_unavailability": 1.795,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "DYNASTY WARRIORS: ORIGINS",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 20715,
+          "positive": 0.94,
+          "price": 52.49,
+          "gross_usd": 32619910,
+          "peak_ccu": 1314
+        },
+        {
+          "name": "DYNASTY WARRIORS 8: Xtreme Legends Complete Edition",
+          "shared_atoms": 3,
+          "year": 2014,
+          "reviews": 13497,
+          "positive": 0.84,
+          "price": 14.99,
+          "gross_usd": 6069600,
+          "peak_ccu": 242
+        },
+        {
+          "name": "DYNASTY WARRIORS 9",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 10057,
+          "positive": 0.35,
+          "price": 17.99,
+          "gross_usd": 5427762,
+          "peak_ccu": 29
+        },
+        {
+          "name": "Fate/Samurai Remnant",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 6285,
+          "positive": 0.91,
+          "price": 31.99,
+          "gross_usd": 6031714,
+          "peak_ccu": 70
+        },
+        {
+          "name": "DYNASTY WARRIORS 8 Empires",
+          "shared_atoms": 3,
+          "year": 2015,
+          "reviews": 1573,
+          "positive": 0.67,
+          "price": 14.99,
+          "gross_usd": 707378,
+          "peak_ccu": 23
+        }
+      ],
+      "nearest_developers": [
+        "LTD.",
+        "Tamsoft",
+        "MorfeoDev"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Score Attack",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 61,
+      "atoms": {
+        "genre": "Wargame",
+        "mechanic": "Agriculture",
+        "premise": "hunting a legendary beast",
+        "mood": "cinematic high-stakes drama",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.729,
+      "z_coherence": 1.101,
+      "z_unavailability": 2.357,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "DYNASTY WARRIORS: ORIGINS",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 20715,
+          "positive": 0.94,
+          "price": 52.49,
+          "gross_usd": 32619910,
+          "peak_ccu": 1314
+        },
+        {
+          "name": "WILD HEARTS™",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 12190,
+          "positive": 0.47,
+          "price": 6.99,
+          "gross_usd": 2556243,
+          "peak_ccu": 26
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell Conviction™",
+          "shared_atoms": 2,
+          "year": 2010,
+          "reviews": 4440,
+          "positive": 0.72,
+          "price": 2.49,
+          "gross_usd": 331668,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Avatar: Frontiers of Pandora™",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 4056,
+          "positive": 0.69,
+          "price": 20.09,
+          "gross_usd": 2444551,
+          "peak_ccu": 272
+        },
+        {
+          "name": "Romance of the Three Kingdoms XI with Power Up Kit",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 3594,
+          "positive": 0.92,
+          "price": 39.99,
+          "gross_usd": 4311721,
+          "peak_ccu": 1130
+        }
+      ],
+      "nearest_developers": [
+        "KOEI TECMO GAMES CO.",
+        "Quantic Dream",
+        "MicroProse Software"
+      ],
+      "market_base": [
+        "Wargame"
+      ],
+      "ingredients": [
+        {
+          "atom": "Agriculture",
+          "games": 7,
+          "recent": 2,
+          "recent_hits": 0,
+          "recent_median_reviews": 10
+        }
+      ]
+    },
+    {
+      "rank": 62,
+      "atoms": {
+        "genre": "Mahjong",
+        "mechanic": "Character Customization",
+        "premise": "warlords unifying a divided land",
+        "mood": "brutal visceral combat",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.726,
+      "z_coherence": 2.287,
+      "z_unavailability": 1.166,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Wo Long: Fallen Dynasty",
+          "shared_atoms": 4,
+          "year": 2023,
+          "reviews": 27688,
+          "positive": 0.49,
+          "price": 23.99,
+          "gross_usd": 19927053,
+          "peak_ccu": 151
+        },
+        {
+          "name": "Crusader Kings III",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 126909,
+          "positive": 0.9,
+          "price": 14.99,
+          "gross_usd": 57070977,
+          "peak_ccu": 14302
+        },
+        {
+          "name": "Nioh 2 – The Complete Edition",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 45496,
+          "positive": 0.88,
+          "price": 19.99,
+          "gross_usd": 27283951,
+          "peak_ccu": 1441
+        },
+        {
+          "name": "Rise of the Ronin",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 6253,
+          "positive": 0.59,
+          "price": 29.99,
+          "gross_usd": 5625824,
+          "peak_ccu": 385
+        },
+        {
+          "name": "Romance of the Three Kingdoms XI with Power Up Kit",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 3594,
+          "positive": 0.92,
+          "price": 39.99,
+          "gross_usd": 4311721,
+          "peak_ccu": 1130
+        }
+      ],
+      "nearest_developers": [
+        "Ubisoft Toronto",
+        "KOEI TECMO GAMES CO.",
+        "E McNeill"
+      ],
+      "market_base": [
+        "Mahjong"
+      ],
+      "ingredients": [
+        {
+          "atom": "Character Customization",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 63,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Heist",
+        "premise": "commanding historical war campaigns",
+        "mood": "competitive rivalry intensity",
+        "ambience": "neon party spectacle"
+      },
+      "F": 1.726,
+      "z_coherence": 1.168,
+      "z_unavailability": 2.283,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Dota 2",
+          "shared_atoms": 2,
+          "year": 2013,
+          "reviews": 2844911,
+          "positive": 0.8,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 1088741
+        },
+        {
+          "name": "Assassin's Creed® Origins",
+          "shared_atoms": 2,
+          "year": 2017,
+          "reviews": 113496,
+          "positive": 0.86,
+          "price": 5.99,
+          "gross_usd": 20395231,
+          "peak_ccu": 1604
+        },
+        {
+          "name": "Warface: Clutch",
+          "shared_atoms": 2,
+          "year": 2014,
+          "reviews": 82197,
+          "positive": 0.66,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 270
+        },
+        {
+          "name": "Men of War: Assault Squad 2",
+          "shared_atoms": 2,
+          "year": 2014,
+          "reviews": 44401,
+          "positive": 0.91,
+          "price": 5.99,
+          "gross_usd": 7978859,
+          "peak_ccu": 711
+        },
+        {
+          "name": "DYNASTY WARRIORS: ORIGINS",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 20715,
+          "positive": 0.94,
+          "price": 52.49,
+          "gross_usd": 32619910,
+          "peak_ccu": 1314
+        }
+      ],
+      "nearest_developers": [
+        "yeswecamp",
+        "SpinTop Games",
+        "Ubisoft Montreal"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Heist",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 64,
+      "atoms": {
+        "genre": "Tabletop",
+        "mechanic": "Sailing",
+        "premise": "competitive arena matches",
+        "mood": "hyped rhythmic energy",
+        "ambience": "bright cartoony colors"
+      },
+      "F": 1.721,
+      "z_coherence": 1.925,
+      "z_unavailability": 1.517,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Maelstrom",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 2572,
+          "positive": 0.83,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 3
+        },
+        {
+          "name": "The Jackbox Survey Scramble",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 276,
+          "positive": 0.92,
+          "price": 4.99,
+          "gross_usd": 41317,
+          "peak_ccu": 19
+        },
+        {
+          "name": "Little Inner Monsters - Card Game",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 58,
+          "positive": 0.88,
+          "price": 2.49,
+          "gross_usd": 4332,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Team Fortress 2",
+          "shared_atoms": 2,
+          "year": 2007,
+          "reviews": 1161472,
+          "positive": 0.9,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 43819
+        },
+        {
+          "name": "Bloons TD 6",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 353960,
+          "positive": 0.97,
+          "price": 4.19,
+          "gross_usd": 44492772,
+          "peak_ccu": 7489
+        }
+      ],
+      "nearest_developers": [
+        "nekogameteacher",
+        "MuccyGames",
+        "Studio Amateur"
+      ],
+      "market_base": [
+        "Tabletop"
+      ],
+      "ingredients": [
+        {
+          "atom": "Sailing",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 1
+        }
+      ]
+    },
+    {
+      "rank": 65,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Dice",
+        "premise": "holding out against waves",
+        "mood": "grim desperate determination",
+        "ambience": "historical period warfare"
+      },
+      "F": 1.721,
+      "z_coherence": 1.904,
+      "z_unavailability": 1.537,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Arma Reforger",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 30623,
+          "positive": 0.76,
+          "price": 27.99,
+          "gross_usd": 25714133,
+          "peak_ccu": 11466
+        },
+        {
+          "name": "BERSERK and the Band of the Hawk",
+          "shared_atoms": 3,
+          "year": 2017,
+          "reviews": 3751,
+          "positive": 0.82,
+          "price": 23.99,
+          "gross_usd": 2699594,
+          "peak_ccu": 11
+        },
+        {
+          "name": "Cataclismo",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 3593,
+          "positive": 0.91,
+          "price": 17.99,
+          "gross_usd": 1939142,
+          "peak_ccu": 47
+        },
+        {
+          "name": "Of Orcs And Men",
+          "shared_atoms": 3,
+          "year": 2012,
+          "reviews": 1992,
+          "positive": 0.74,
+          "price": 1.49,
+          "gross_usd": 89042,
+          "peak_ccu": 5
+        },
+        {
+          "name": "Siege Survival: Gloria Victis",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 1641,
+          "positive": 0.79,
+          "price": 2.49,
+          "gross_usd": 122582,
+          "peak_ccu": 4
+        }
+      ],
+      "nearest_developers": [
+        "Black Eye Games",
+        "T3Entertainment",
+        "Digital Sun"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Dice",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 66,
+      "atoms": {
+        "genre": "Third-Person Shooter",
+        "mechanic": "Character Customization",
+        "premise": "apprentice at magic school",
+        "mood": "hyped rhythmic energy",
+        "ambience": "bright cartoony colors"
+      },
+      "F": 1.72,
+      "z_coherence": 2.027,
+      "z_unavailability": 1.414,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Sunset Overdrive",
+          "shared_atoms": 3,
+          "year": 2018,
+          "reviews": 12899,
+          "positive": 0.9,
+          "price": 4.99,
+          "gross_usd": 1930980,
+          "peak_ccu": 73
+        },
+        {
+          "name": "GOCCO OF WAR",
+          "shared_atoms": 3,
+          "year": 2015,
+          "reviews": 971,
+          "positive": 0.89,
+          "price": 19.99,
+          "gross_usd": 582308,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Neptunia Virtual Stars",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 462,
+          "positive": 0.57,
+          "price": 7.99,
+          "gross_usd": 110741,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Spells & Secrets",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 273,
+          "positive": 0.8,
+          "price": 3.74,
+          "gross_usd": 30630,
+          "peak_ccu": 3
+        },
+        {
+          "name": "Spellfarers",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 102,
+          "positive": 0.37,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 3
+        }
+      ],
+      "nearest_developers": [
+        "Alchemist Interactive",
+        "tjern",
+        "Digital Leisure Inc."
+      ],
+      "market_base": [
+        "Third-Person Shooter"
+      ],
+      "ingredients": [
+        {
+          "atom": "Character Customization",
+          "games": 210,
+          "recent": 59,
+          "recent_hits": 7,
+          "recent_median_reviews": 16
+        }
+      ]
+    },
+    {
+      "rank": 67,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Character Customization",
+        "premise": "lone ship versus invaders",
+        "mood": "grand strategic ambition",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.719,
+      "z_coherence": 1.241,
+      "z_unavailability": 2.198,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "DYNASTY WARRIORS 9 Empires",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 1826,
+          "positive": 0.49,
+          "price": 29.99,
+          "gross_usd": 1642852,
+          "peak_ccu": 11
+        },
+        {
+          "name": "DYNASTY WARRIORS 8 Empires",
+          "shared_atoms": 3,
+          "year": 2015,
+          "reviews": 1573,
+          "positive": 0.67,
+          "price": 14.99,
+          "gross_usd": 707378,
+          "peak_ccu": 23
+        },
+        {
+          "name": "An Unexpectedly Green Journey",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 37,
+          "positive": 1.0,
+          "price": 7.91,
+          "gross_usd": 8780,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Mount & Blade II: Bannerlord",
+          "shared_atoms": 2,
+          "year": 2022,
+          "reviews": 264391,
+          "positive": 0.88,
+          "price": 24.99,
+          "gross_usd": 198213932,
+          "peak_ccu": 14477
+        },
+        {
+          "name": "Stellaris",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 185433,
+          "positive": 0.86,
+          "price": 9.99,
+          "gross_usd": 55574270,
+          "peak_ccu": 13727
+        }
+      ],
+      "nearest_developers": [
+        "LTD.",
+        "Ironclad Games Corporation",
+        "taletronic"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Character Customization",
+          "games": 10,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 401
+        }
+      ]
+    },
+    {
+      "rank": 68,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Conversation",
+        "premise": "ancient evil reawakening",
+        "mood": "grim desperate determination",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.719,
+      "z_coherence": 1.816,
+      "z_unavailability": 1.623,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "DARK SOULS™ III",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 413775,
+          "positive": 0.94,
+          "price": 59.99,
+          "gross_usd": 744670867,
+          "peak_ccu": 4381
+        },
+        {
+          "name": "DARK SOULS™ II: Scholar of the First Sin",
+          "shared_atoms": 2,
+          "year": 2015,
+          "reviews": 85870,
+          "positive": 0.85,
+          "price": 39.99,
+          "gross_usd": 103018239,
+          "peak_ccu": 3455
+        },
+        {
+          "name": "The Witcher: Enhanced Edition Director's Cut",
+          "shared_atoms": 2,
+          "year": 2008,
+          "reviews": 82704,
+          "positive": 0.89,
+          "price": 1.49,
+          "gross_usd": 3696868,
+          "peak_ccu": 616
+        },
+        {
+          "name": "No Rest for the Wicked",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 50533,
+          "positive": 0.78,
+          "price": 27.99,
+          "gross_usd": 42432560,
+          "peak_ccu": 947
+        },
+        {
+          "name": "Nioh 2 – The Complete Edition",
+          "shared_atoms": 2,
+          "year": 2021,
+          "reviews": 45496,
+          "positive": 0.88,
+          "price": 19.99,
+          "gross_usd": 27283951,
+          "peak_ccu": 1441
+        }
+      ],
+      "nearest_developers": [
+        "MidBoss",
+        "Storytaco",
+        "Horizon's End"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Conversation",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 69,
+      "atoms": {
+        "genre": "Turn-Based Tactics",
+        "mechanic": "Diplomacy",
+        "premise": "revenge against those who wronged",
+        "mood": "heavy moral weight",
+        "ambience": "roaring stadium crowd"
+      },
+      "F": 1.719,
+      "z_coherence": 1.608,
+      "z_unavailability": 1.83,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Revenge of the Orcs: Flag of Conquest",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 27,
+          "positive": 0.78,
+          "price": 7.49,
+          "gross_usd": 6066,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Total War: SHOGUN 2",
+          "shared_atoms": 2,
+          "year": 2011,
+          "reviews": 64276,
+          "positive": 0.92,
+          "price": 5.99,
+          "gross_usd": 11550397,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Total War: SHOGUN 2",
+          "shared_atoms": 2,
+          "year": 2011,
+          "reviews": 24952,
+          "positive": 0.91,
+          "price": 5.99,
+          "gross_usd": 4483874,
+          "peak_ccu": 1807
+        },
+        {
+          "name": "ROMANCE OF THE THREE KINGDOMS XIV",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 15111,
+          "positive": 0.62,
+          "price": 59.99,
+          "gross_usd": 27195266,
+          "peak_ccu": 1827
+        },
+        {
+          "name": "Romance of the Three Kingdoms XIII",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 7335,
+          "positive": 0.57,
+          "price": 59.99,
+          "gross_usd": 13200799,
+          "peak_ccu": 501
+        }
+      ],
+      "nearest_developers": [
+        "Dualtail",
+        "Spearhead Games",
+        "Pilgrim Adventures"
+      ],
+      "market_base": [
+        "Turn-Based Tactics"
+      ],
+      "ingredients": [
+        {
+          "atom": "Diplomacy",
+          "games": 59,
+          "recent": 12,
+          "recent_hits": 3,
+          "recent_median_reviews": 20
+        }
+      ]
+    },
+    {
+      "rank": 70,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Gun Customization",
+        "premise": "lone ship versus invaders",
+        "mood": "cinematic high-stakes drama",
+        "ambience": "thunderous war battlefield"
+      },
+      "F": 1.718,
+      "z_coherence": 1.758,
+      "z_unavailability": 1.678,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "DYNASTY WARRIORS: ORIGINS",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 20715,
+          "positive": 0.94,
+          "price": 52.49,
+          "gross_usd": 32619910,
+          "peak_ccu": 1314
+        },
+        {
+          "name": "SAMURAI WARRIORS 4-II",
+          "shared_atoms": 3,
+          "year": 2015,
+          "reviews": 1398,
+          "positive": 0.74,
+          "price": 19.99,
+          "gross_usd": 838380,
+          "peak_ccu": 8
+        },
+        {
+          "name": "STAR WARS™: Rogue Squadron 3D",
+          "shared_atoms": 3,
+          "year": 2016,
+          "reviews": 1290,
+          "positive": 0.73,
+          "price": 4.99,
+          "gross_usd": 193113,
+          "peak_ccu": 3
+        },
+        {
+          "name": "Siege of Centauri",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 438,
+          "positive": 0.66,
+          "price": 3.74,
+          "gross_usd": 49143,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Halo: The Master Chief Collection",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 241895,
+          "positive": 0.92,
+          "price": 39.99,
+          "gross_usd": 290201431,
+          "peak_ccu": 5402
+        }
+      ],
+      "nearest_developers": [
+        "Ubisoft Paris",
+        "Red Storm Entertainment",
+        "Funktronic Labs"
+      ],
+      "market_base": [
+        "Musou"
+      ],
+      "ingredients": [
+        {
+          "atom": "Gun Customization",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    }
+  ]
+}

@@ -8,6 +8,10 @@
 
 After rating, fill in the scores in blind_review.md and run
     python blind.py --score blind_review.md
+
+--out names another review file (its key goes next to it as <name>_key.json), so earlier reviews are kept:
+    python blind.py a.md b.md --out blind_review_outside.md
+    python blind.py --score blind_review_outside.md      # or its translation, blind_review_outside_es.md
 """
 
 import argparse
@@ -73,7 +77,14 @@ def diversity(docs, dup=0.35):
 
 # --------------------------------------------------------------------------- main
 
-def build(files, n, seed):
+def key_for(review):
+    """blind_review.md and its translations share blind_key.json; any other review has <stem>_key.json."""
+    stem = Path(review).stem
+    stem = stem[:-3] if stem.endswith("_es") else stem
+    return KEY if stem == "blind_review" else Path(review).with_name(f"{stem}_key.json")
+
+
+def build(files, n, seed, review=REVIEW):
     rng = random.Random(seed)
     items = []
     print(f"{'source':45s} {'n':>3s} {'Vendi':>6s} {'near-dup':>9s} {'mean cos':>9s}")
@@ -86,19 +97,19 @@ def build(files, n, seed):
         print(f"{f:45s} {len(ps):3d} {v:6.1f} {near:9.0%} {mc:9.3f}")
         items += [(f, p) for p in ps]
     rng.shuffle(items)
-    lines = ["# Blind review\n", "Sources are hidden. Rate each pitch, then run `python blind.py --score blind_review.md`.\n"]
+    lines = ["# Blind review\n", f"Sources are hidden. Rate each pitch, then run `python blind.py --score {review}`.\n"]
     key = {}
     for i, (f, p) in enumerate(items, 1):
         pid = f"P{i:02d}"
         key[pid] = f
         lines.append(f"---\n\n## {pid}\n\n{p.replace('### ', '#### ', 1)}\n\n{RATING_LINE}\n")
-    REVIEW.write_text("\n".join(lines), encoding="utf-8")
-    KEY.write_text(json.dumps(key, indent=2))
-    print(f"{len(items)} pitches -> {REVIEW} (key in {KEY}; don't open it before rating)")
+    Path(review).write_text("\n".join(lines), encoding="utf-8")
+    key_for(review).write_text(json.dumps(key, indent=2))
+    print(f"{len(items)} pitches -> {review} (key in {key_for(review)}; don't open it before rating)")
 
 
 def score(path):
-    key = json.loads(KEY.read_text())
+    key = json.loads(key_for(path).read_text())
     text = Path(path).read_text(encoding="utf-8")
     rows = {}
     for pid, block in re.findall(r"^## (P\d+)\n(.*?)(?=^## P\d+|\Z)", text, flags=re.M | re.S):
@@ -119,11 +130,12 @@ def main():
     ap.add_argument("--n", type=int, default=15, help="pitches per source")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--score", default=None)
+    ap.add_argument("--out", default=str(REVIEW), help="review file to write")
     args = ap.parse_args()
     if args.score:
         score(args.score)
     else:
-        build(args.files, args.n, args.seed)
+        build(args.files, args.n, args.seed, args.out)
 
 
 if __name__ == "__main__":

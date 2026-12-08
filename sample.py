@@ -10,6 +10,11 @@ sets that contain the same anchors, so "coherent" and "unavailable" mean "for an
     python sample.py --anchor Fishing Cozy --k 15
     python sample.py --atoms llm --facets genre mechanic premise mood ambience --anchor "Colony Sim"
 
+Outside premises (outside.py): subjects from outside games, bridged in by a language model. "only" puts one in
+every idea's premise slot; "mixed" lets them compete with the game premises.
+
+    python sample.py --atoms llm --facets genre mechanic premise mood ambience --outside only
+
 Every idea lists its nearest games with their Steam numbers (in anchored mode, only games that have the anchors),
 and its ingredients: for each other Steam-tag atom, how games with the base (the anchors, or else the genre) and
 that atom have sold, flops included. See market.py for what the numbers mean.
@@ -48,6 +53,10 @@ def main():
                     help="unavailability z-score an idea should not fall below")
     ap.add_argument("--near", type=int, default=5, help="nearest games to list per idea")
     ap.add_argument("--no-market", action="store_true", help="skip the Steam market numbers")
+    ap.add_argument("--outside", choices=["only", "mixed"], default=None,
+                    help="add the premises from outside games (needs --atoms llm and a premise facet)")
+    ap.add_argument("--outside-file", default=None, help="default: data/outside_premises.json")
+    ap.add_argument("--llm", default="claude-haiku-5-5", help="model that bridges the outside premises")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
@@ -74,6 +83,18 @@ def main():
 
     # the trial set is small, so let developers with 2 games count as a repertoire
     coh, ava = Coherence(corpus.X), Availability(corpus, min_games=2 if args.atoms == "llm" else 3)
+    outside_info = {}
+    if args.outside:
+        if args.atoms != "llm" or "premise" not in facets:
+            raise SystemExit("--outside needs --atoms llm and a premise facet.")
+        from bridge import Picker
+        from outside import SUBJECTS, extend, load_subjects
+        picker = Picker(None, args.llm)
+        corpus, outside_info = extend(corpus, coh, ava, load_subjects(args.outside_file or SUBJECTS), picker,
+                                      facet="outside" if args.outside == "only" else "premise")
+        if args.outside == "only":
+            facets[facets.index("premise")] = "outside"
+        print(f"{len(outside_info)} outside premises bridged ({picker.calls} new model calls)")
     rng = np.random.default_rng(args.seed)
     scorer = Scorer(coh, ava, args.beta, args.floor_c, args.floor_u)
     scorer.calibrate(random_faceted_sets(corpus, facets, 20_000, rng, for_ideas=True, fixed=fixed))
@@ -103,9 +124,10 @@ def main():
         atoms = S[i].tolist()
         near = pool_idx[nearest_game_ids(corpus.subset(pool), atoms, args.near,
                                          tiebreak=None if reviews is None else reviews[pool])]
+        names = {("premise" if f == "outside" else f): corpus.vocab[a] for f, a in zip(facets, atoms)}
         idea = {
             "rank": rank,
-            "atoms": {f: corpus.vocab[a] for f, a in zip(facets, atoms)},
+            "atoms": names,
             "F": round(float(F[i]), 3),
             "z_coherence": round(float(zc[i]), 3),
             "z_unavailability": round(float(zu[i]), 3),
@@ -114,6 +136,8 @@ def main():
                                **(game_card(market, corpus.ids[g]) if market is not None else {})} for g in near],
             "nearest_developers": ava.nearest_devs(atoms),
         }
+        if names.get("premise") in outside_info:
+            idea["outside_premise"] = {"name": names["premise"], **outside_info[names["premise"]]}
         if market is not None:
             base = [corpus.vocab[atoms[s]] for s in base_slots]
             idea["market_base"] = base
@@ -131,10 +155,11 @@ def main():
         slug = re.sub(r"[^a-z0-9]+", "-", "_".join(anchors).lower()).strip("-")
         out = f"ideas_{'llm_' if args.atoms == 'llm' else ''}anchor_{slug}_beta{args.beta:.1f}.json"
     else:
-        out = f"ideas_{'llm_' if args.atoms == 'llm' else ''}beta{args.beta:.1f}.json"
+        out = f"ideas_{'llm_' if args.atoms == 'llm' else ''}{'outside-' + args.outside + '_' if args.outside else ''}beta{args.beta:.1f}.json"
     anchor_market = neighbourhood(market, anchors) if (market is not None and anchors) else None
     with open(out, "w", encoding="utf-8") as f:
-        json.dump({"beta": args.beta, "atoms": args.atoms, "facets": facets, "anchors": anchors,
+        json.dump({"beta": args.beta, "atoms": args.atoms, "outside": args.outside,
+                   "facets": ["premise" if f == "outside" else f for f in facets], "anchors": anchors,
                    "anchor_market": anchor_market, "reuse_penalty": args.reuse_penalty,
                    "ideas": ideas, "reserve": reserve}, f, indent=2, ensure_ascii=False)
 

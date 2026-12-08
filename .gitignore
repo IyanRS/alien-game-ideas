@@ -8,3 +8,4 @@ __pycache__/
 # answer key for the blind review: keep it out of sight until you've rated
 blind_key.json
 data/llm/atom_embeddings.json
+blind_review_*_key.json

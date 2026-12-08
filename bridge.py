@@ -131,15 +131,23 @@ class Picker:
         self.cache = json.loads(PICK_CACHE.read_text(encoding="utf-8")) if PICK_CACHE.exists() else {}
         self.calls = 0
         self.usage = {"input": 0, "output": 0}
-        self.client = None
-        if model.startswith("claude-"):
-            import anthropic
-            self.client = anthropic.Anthropic()
-            try:
-                self.client.models.retrieve(model)      # fail fast on missing credentials or a wrong model id
-            except anthropic.AuthenticationError:
-                raise SystemExit("No Claude API credentials. Run `ant auth login` or set ANTHROPIC_API_KEY.")
+        self.claude = model.startswith("claude-")
+        self._client = None             # connected on the first uncached question, so cached reruns need no credentials
+        if self.claude:
             self.workers = max(workers, 8)
+
+    @property
+    def client(self):
+        import anthropic
+        with _pick_lock:
+            if self._client is None:
+                try:
+                    client = anthropic.Anthropic()
+                    client.models.retrieve(self.model)      # fails fast on missing credentials or a wrong model id
+                except (anthropic.AuthenticationError, TypeError):
+                    raise SystemExit("No Claude API credentials. Run `ant auth login` or set ANTHROPIC_API_KEY.")
+                self._client = client
+        return self._client
 
     def _schema(self):
         return {"type": "object", "required": ["picks"], "additionalProperties": False,
@@ -187,7 +195,7 @@ class Picker:
                                  options="\n".join(f"{i}. {o}" for i, o in enumerate(options, 1)))
         key = hashlib.sha1(f"{self.model}|{prompt}".encode()).hexdigest()
         if key not in self.cache:
-            text = self._ask_claude(prompt) if self.client else self._ask_local(prompt)
+            text = self._ask_claude(prompt) if self.claude else self._ask_local(prompt)
             if text is None:
                 return []
             with _pick_lock:
@@ -452,7 +460,7 @@ def main():
             print(f"         genres/mechanics: " + "; ".join(report["outside_examples"][-1]["llm_form_picks"]))
     if picker:
         picker.save()
-        if picker.client:
+        if picker.claude:
             report["claude_usage"] = {**picker.usage, "new_calls": picker.calls, "effort": args.effort}
             print(f"\nClaude: {picker.calls} new calls, {picker.usage['input']:,} input and "
                   f"{picker.usage['output']:,} output tokens")
