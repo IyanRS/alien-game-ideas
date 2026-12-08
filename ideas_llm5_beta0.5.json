@@ -1,0 +1,673 @@
+{
+  "beta": 0.5,
+  "atoms": "llm",
+  "facets": [
+    "genre",
+    "mechanic",
+    "premise",
+    "mood",
+    "ambience"
+  ],
+  "ideas": [
+    {
+      "rank": 1,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Diplomacy",
+        "premise": "covert ops behind enemy lines",
+        "mood": "heavy moral weight",
+        "ambience": "historical period warfare"
+      },
+      "F": 2.148,
+      "z_coherence": 2.662,
+      "z_unavailability": 1.635,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Fate/Samurai Remnant",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Total War: SHOGUN 2",
+          "shared_atoms": 3
+        },
+        {
+          "name": "ARSLAN: THE WARRIORS OF LEGEND",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "KOEI TECMO GAMES CO.",
+        "LTD.",
+        "Playdek"
+      ]
+    },
+    {
+      "rank": 2,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Minigames",
+        "premise": "holding out against waves",
+        "mood": "adrenaline-fueled action",
+        "ambience": "dark fantasy gloom"
+      },
+      "F": 2.026,
+      "z_coherence": 2.383,
+      "z_unavailability": 1.669,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "9th Sentinel Sisters",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Strange Brigade",
+          "shared_atoms": 3
+        },
+        {
+          "name": "WARRIORS OROCHI 4",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Tamsoft",
+        "Live Wire",
+        "Square Enix"
+      ]
+    },
+    {
+      "rank": 3,
+      "atoms": {
+        "genre": "Extraction Shooter",
+        "mechanic": "Dice",
+        "premise": "delving into treacherous dungeons",
+        "mood": "adrenaline-fueled action",
+        "ambience": "bright anime style"
+      },
+      "F": 1.955,
+      "z_coherence": 1.526,
+      "z_unavailability": 2.385,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "NINJA GAIDEN 3: Razor's Edge [NINJA GAIDEN: Master Collection]",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Core Awaken ~Jilelen and LittleSnow~",
+          "shared_atoms": 3
+        },
+        {
+          "name": "UNDER NIGHT IN-BIRTH Exe:Late[cl-r]",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Wenkly Studio Sp. z o.o.",
+        "Asobimo",
+        "MoeGame"
+      ]
+    },
+    {
+      "rank": 4,
+      "atoms": {
+        "genre": "Beat 'em up",
+        "mechanic": "Character Customization",
+        "premise": "journey through the afterlife",
+        "mood": "scheming political intrigue",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.931,
+      "z_coherence": 2.362,
+      "z_unavailability": 1.5,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Hanako: Honor & Blade",
+          "shared_atoms": 3
+        },
+        {
+          "name": "NOBUNAGA'S AMBITION: Soutenroku with Power Up Kit",
+          "shared_atoms": 3
+        },
+        {
+          "name": "DYNASTY WARRIORS 8 Empires",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "KOEI TECMO GAMES CO.",
+        "LTD.",
+        "香港商河洛互動娛樂股份有限公司"
+      ]
+    },
+    {
+      "rank": 5,
+      "atoms": {
+        "genre": "Trivia",
+        "mechanic": "Martial Arts",
+        "premise": "revenge against those who wronged",
+        "mood": "cinematic high-stakes drama",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.931,
+      "z_coherence": 1.407,
+      "z_unavailability": 2.455,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Like a Dragon: Ishin!",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Community College Hero: Knowledge is Power",
+          "shared_atoms": 2
+        },
+        {
+          "name": "The Lost Heir 3: Demon War",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Ryu Ga Gotoku Studio",
+        "Bandai Namco Studios Inc.",
+        "Nixxes Software"
+      ]
+    },
+    {
+      "rank": 6,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Time Attack",
+        "premise": "commanding historical war campaigns",
+        "mood": "adrenaline-fueled action",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.923,
+      "z_coherence": 2.274,
+      "z_unavailability": 1.573,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "DYNASTY WARRIORS: ORIGINS",
+          "shared_atoms": 4
+        },
+        {
+          "name": "DYNASTY WARRIORS 8 Empires",
+          "shared_atoms": 4
+        },
+        {
+          "name": "SAMURAI WARRIORS 4 DX",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "KOEI TECMO GAMES CO.",
+        "LTD.",
+        "Tamsoft"
+      ]
+    },
+    {
+      "rank": 7,
+      "atoms": {
+        "genre": "Football (Soccer)",
+        "mechanic": "Tactical",
+        "premise": "hunting a legendary beast",
+        "mood": "brutal visceral combat",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.92,
+      "z_coherence": 1.96,
+      "z_unavailability": 1.88,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Toukiden 2",
+          "shared_atoms": 3
+        },
+        {
+          "name": "WILD HEARTS™",
+          "shared_atoms": 3
+        },
+        {
+          "name": "NINJA GAIDEN 3: Razor's Edge [NINJA GAIDEN: Master Collection]",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "KOEI TECMO GAMES CO.",
+        "Iguana Entertainment",
+        "Render System"
+      ]
+    },
+    {
+      "rank": 8,
+      "atoms": {
+        "genre": "Point & Click",
+        "mechanic": "Mining",
+        "premise": "night shift horror job",
+        "mood": "playful light tension",
+        "ambience": "historical print aesthetic"
+      },
+      "F": 1.857,
+      "z_coherence": 1.976,
+      "z_unavailability": 1.739,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Nancy Drew®: The Shattered Medallion",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Pajama Sam: No Need to Hide When It's Dark Outside",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Unusual Ghost",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Celery Emblem™",
+        "Byzantine Games",
+        "ARTE France"
+      ]
+    },
+    {
+      "rank": 9,
+      "atoms": {
+        "genre": "Political Sim",
+        "mechanic": "Trading",
+        "premise": "revenge against those who wronged",
+        "mood": "cute but sinister",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.85,
+      "z_coherence": 1.045,
+      "z_unavailability": 2.656,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Community College Hero: Knowledge is Power",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Power & Revolution 2022 Edition",
+          "shared_atoms": 2
+        },
+        {
+          "name": "The Lost Heir 3: Demon War",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Eversim",
+        "Dieselmine",
+        "Bigosaur"
+      ]
+    },
+    {
+      "rank": 10,
+      "atoms": {
+        "genre": "JRPG",
+        "mechanic": "Minigames",
+        "premise": "outbreak and race for cure",
+        "mood": "curious discovery",
+        "ambience": "colorful high fantasy"
+      },
+      "F": 1.833,
+      "z_coherence": 1.983,
+      "z_unavailability": 1.682,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "The Legacy: The Tree of Might Collector's Edition",
+          "shared_atoms": 3
+        },
+        {
+          "name": "AZURA",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Atelier Rorona ~The Alchemist of Arland~ DX",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Crystal Shard",
+        "Far Mills",
+        "Sting"
+      ]
+    },
+    {
+      "rank": 11,
+      "atoms": {
+        "genre": "Mahjong",
+        "mechanic": "Character Customization",
+        "premise": "lone fighter versus hordes",
+        "mood": "grim desperate determination",
+        "ambience": "bright anime style"
+      },
+      "F": 1.825,
+      "z_coherence": 2.434,
+      "z_unavailability": 1.216,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Hanako: Honor & Blade",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Elisa Dragon Hunter",
+          "shared_atoms": 3
+        },
+        {
+          "name": "B-17 Flying Fortress : The Mighty 8th Redux",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Nawia Games",
+        "T3Entertainment",
+        "BKOM Studios"
+      ]
+    },
+    {
+      "rank": 12,
+      "atoms": {
+        "genre": "Mahjong",
+        "mechanic": "Character Customization",
+        "premise": "delving into treacherous dungeons",
+        "mood": "playful light tension",
+        "ambience": "vast alien worlds"
+      },
+      "F": 1.821,
+      "z_coherence": 1.902,
+      "z_unavailability": 1.74,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Galaxy Squad",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Ilysia",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Treasure Drifter: Nian",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Nawia Games",
+        "Jagex Ltd",
+        "KIMIDORI SOFT"
+      ]
+    },
+    {
+      "rank": 13,
+      "atoms": {
+        "genre": "Hero Shooter",
+        "mechanic": "Real-Time with Pause",
+        "premise": "rescuing a kidnapped loved one",
+        "mood": "bittersweet melancholy",
+        "ambience": "historical period warfare"
+      },
+      "F": 1.808,
+      "z_coherence": 1.115,
+      "z_unavailability": 2.5,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Pendragon: Narrative Tactics",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Raid on Taihoku",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six® 3 Gold",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Digital Sun",
+        "3Division",
+        "Thekla"
+      ]
+    },
+    {
+      "rank": 14,
+      "atoms": {
+        "genre": "Match 3",
+        "mechanic": "Diplomacy",
+        "premise": "ruling an empire's court",
+        "mood": "bleak dystopian despair",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.807,
+      "z_coherence": 1.128,
+      "z_unavailability": 2.486,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Lords of Infinity",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Fields of Asphodel",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Romance of the Three Kingdoms VII with Power Up Kit",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Nimble Giant Entertainment",
+        "Playdek",
+        "Silver Lemur Games"
+      ]
+    },
+    {
+      "rank": 15,
+      "atoms": {
+        "genre": "Point & Click",
+        "mechanic": "Underground",
+        "premise": "transported into a fantasy world",
+        "mood": "relaxing cozy calm",
+        "ambience": "neon party spectacle"
+      },
+      "F": 1.794,
+      "z_coherence": 1.286,
+      "z_unavailability": 2.302,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Beauty and the Beast: Hidden Objects",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Alice's Patchworks 2",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Lost Lands: The Golden Curse Collector's Edition",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Cryo Interactive",
+        "Erik Asmussen",
+        "Soma Games"
+      ]
+    },
+    {
+      "rank": 16,
+      "atoms": {
+        "genre": "JRPG",
+        "mechanic": "Minigames",
+        "premise": "ascending a deadly tower",
+        "mood": "grand epic scale",
+        "ambience": "hellish fiery underworld"
+      },
+      "F": 1.786,
+      "z_coherence": 1.655,
+      "z_unavailability": 1.917,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "BLUE REFLECTION",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Yakuza: Like a Dragon",
+          "shared_atoms": 3
+        },
+        {
+          "name": "風色幻想SP:封神之刻",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Ryu Ga Gotoku Studio",
+        "Asobimo",
+        "Engine Software BV"
+      ]
+    },
+    {
+      "rank": 17,
+      "atoms": {
+        "genre": "Boomer Shooter",
+        "mechanic": "Trading",
+        "premise": "hidden object scene search",
+        "mood": "lighthearted couch competition",
+        "ambience": "cute pixel world"
+      },
+      "F": 1.772,
+      "z_coherence": 1.5,
+      "z_unavailability": 2.044,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "All You Need is Help",
+          "shared_atoms": 3
+        },
+        {
+          "name": "ACT IT OUT XL! A Charades Party Game",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Hidden Cats - Spooky",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Hidden Cats",
+        "Snap Finger Click",
+        "Crema"
+      ]
+    },
+    {
+      "rank": 18,
+      "atoms": {
+        "genre": "Character Action Game",
+        "mechanic": "Automation",
+        "premise": "journey through the afterlife",
+        "mood": "exhilarating speed rush",
+        "ambience": "upbeat pop soundtrack"
+      },
+      "F": 1.759,
+      "z_coherence": 1.04,
+      "z_unavailability": 2.479,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Skater 2D",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Impossible Stunts",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Evasion from Hell",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Fleon Games",
+        "Osaris Games",
+        "Sandbox Network"
+      ]
+    },
+    {
+      "rank": 19,
+      "atoms": {
+        "genre": "Choose Your Own Adventure",
+        "mechanic": "Martial Arts",
+        "premise": "ruling an empire's court",
+        "mood": "investigative mystery suspense",
+        "ambience": "neon party spectacle"
+      },
+      "F": 1.735,
+      "z_coherence": 1.156,
+      "z_unavailability": 2.313,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Pale Spectrum - Part Two of the Book of Gray Magic",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Wayhaven Chronicles: Book Two",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Iseshima mystery annai: Itsuwari no Kuro shinnjyu",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Hosted Games",
+        "Ithaqua Labs",
+        "Ryu Ga Gotoku Studio"
+      ]
+    },
+    {
+      "rank": 20,
+      "atoms": {
+        "genre": "Automobile Sim",
+        "mechanic": "Martial Arts",
+        "premise": "ace pilot air war",
+        "mood": "heavy moral weight",
+        "ambience": "ancient mythology settings"
+      },
+      "F": 1.73,
+      "z_coherence": 1.053,
+      "z_unavailability": 2.407,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Xuan-Yuan Sword: The Gate of Firmament",
+          "shared_atoms": 3
+        },
+        {
+          "name": "The You Testament: The 2D Coming",
+          "shared_atoms": 2
+        },
+        {
+          "name": "[TDA00] Muv-Luv Unlimited: THE DAY AFTER - Episode 00 REMASTERED",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "DOMO Studio",
+        "MDickie",
+        "Bandai Namco Studios Inc."
+      ]
+    }
+  ]
+}

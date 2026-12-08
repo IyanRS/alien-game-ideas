@@ -121,7 +121,17 @@ They differ in kind:
 - The sampler covers genre space (fighters, musou, mahjong, battle royale, tactics). Each idea can be traced
   to the games and developers nearest to it.
 
-The blind ratings in `blind_review.md` are the comparison that matters. They are not done yet.
+**Fewer facets.** Same β=0.5, 20 ideas each:
+- **5 facets** (genre, mechanic, premise, mood, ambience; `ideas_llm5_beta0.5.json`, `pitches_llm5_beta0.5.md`):
+  - The nearest real games share 3 of 5 atoms, against 2–3 of 7.
+  - The pitches are tighter and need less rescuing, with no loss of diversity (Vendi 14.7, 0% near-dup).
+  - This is the current default candidate.
+- **4 facets** (genre, premise, place, mood; `ideas_llm4_beta0.5.json`): reads like mad-libs, e.g. Hockey +
+  relic quest + fantasy overworld. With one slot for form, all the novelty comes from putting an odd genre
+  into a stock story frame, and Musou shows up 3 times. Not decoded.
+
+The blind ratings in `blind_review.md` are the comparison that matters. It now holds 60 pitches (7-facet,
+5-facet and both baselines) and is not rated yet.
 
 ## Known limitations
 
