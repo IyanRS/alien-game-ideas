@@ -132,6 +132,7 @@ def cmd_select(args):
         seen.update(new)
         if len(chosen) >= args.n:
             break
+    chosen = list(dict.fromkeys(chosen))   # the CSV repeats a few AppIDs
     TRIAL.write_text(json.dumps(chosen))
     print(f"{len(chosen)} games from {devs.index(d) + 1} developers -> {TRIAL}")
 
@@ -266,18 +267,20 @@ def cmd_tag(args):
     vocab = json.loads(VOCAB.read_text(encoding="utf-8"))
     system, schema = tag_system(vocab), tag_schema(vocab)
     done = {json.loads(l)["appid"] for l in OUT.open(encoding="utf-8")} if OUT.exists() else set()
-    ids = [g for g in trial_ids() if g not in done][: args.limit]
+    ids = [g for g in dict.fromkeys(trial_ids()) if g not in done][: args.limit]   # dedupe, keep order
     games = load_descriptions(ids)
     reqs = [Request(custom_id=str(g), params=MessageCreateParamsNonStreaming(**tag_params(system, schema, game_text(games[g]))))
             for g in ids if g in games]
     if not reqs:
         print("nothing to tag")
         return
-    batch = client().messages.batches.create(requests=reqs)
+    # every request repeats the vocabulary, so stay well under the 256 MB batch size limit
     state = json.loads(STATE.read_text()) if STATE.exists() else {"batches": []}
-    state["batches"].append(batch.id)
-    STATE.write_text(json.dumps(state, indent=2))
-    print(f"submitted batch {batch.id} with {len(reqs)} games")
+    for a in range(0, len(reqs), args.chunk):
+        batch = client().messages.batches.create(requests=reqs[a:a + args.chunk])
+        state["batches"].append(batch.id)
+        STATE.write_text(json.dumps(state, indent=2))
+        print(f"submitted batch {batch.id} with {len(reqs[a:a + args.chunk])} games")
     if args.wait:
         cmd_collect(args)
 
@@ -355,6 +358,7 @@ def main():
     s.add_argument("--seed", type=int, default=0); s.add_argument("--workers", type=int, default=8)
     s = sub.add_parser("vocab"); s.add_argument("--max-phrases", type=int, default=1500); s.add_argument("--redo", action="store_true")
     s = sub.add_parser("tag"); s.add_argument("--limit", type=int, default=None); s.add_argument("--wait", action="store_true")
+    s.add_argument("--chunk", type=int, default=1000, help="games per batch")
     s = sub.add_parser("collect"); s.add_argument("--wait", action="store_true")
     args = ap.parse_args()
     globals()[f"cmd_{args.cmd}"](args)

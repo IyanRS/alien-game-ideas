@@ -1,0 +1,1688 @@
+{
+  "premise": [
+    {
+      "name": "survivors rebuilding after collapse",
+      "definition": "Survivors of a world-ending event scavenge, craft and establish a settlement or town from ruins."
+    },
+    {
+      "name": "zombie outbreak survival",
+      "definition": "An undead or infection outbreak overruns a city, school or world and the player must escape, shelter or fight through hordes."
+    },
+    {
+      "name": "holding out against waves",
+      "definition": "Defending a base, wall, keep or power source against escalating waves of enemies, including tower defense setups."
+    },
+    {
+      "name": "lone fighter versus hordes",
+      "definition": "A single hero, gunner or creature surviving endless swarms of enemies while stacking upgrades."
+    },
+    {
+      "name": "delving into treacherous dungeons",
+      "definition": "Adventurers descending ever deeper into dungeons, mines or temples for treasure, glory or survival."
+    },
+    {
+      "name": "ascending a deadly tower",
+      "definition": "A hero climbs or is invited into a monster-filled or mysterious tower whose trials guard a secret."
+    },
+    {
+      "name": "criminal crew pulling heists",
+      "definition": "A crew plans and executes robberies, raids or prison breaks as a team."
+    },
+    {
+      "name": "gang war for the city",
+      "definition": "Rival gangs, mafias or crime families fight over turf, often after a leader's death or an assassination."
+    },
+    {
+      "name": "competitive arena matches",
+      "definition": "Session-based multiplayer shooter or team battles with ranking and no deeper story hook."
+    },
+    {
+      "name": "commanding historical war campaigns",
+      "definition": "Leading armies or squads through real or alternate-history wars across fronts and successive battles."
+    },
+    {
+      "name": "covert ops behind enemy lines",
+      "definition": "Elite agents, squads or paratroopers infiltrating hostile territory on secret missions."
+    },
+    {
+      "name": "ace pilot air war",
+      "definition": "A pilot flies sorties in historical or modern aerial combat, strike or helicopter missions."
+    },
+    {
+      "name": "lone ship versus invaders",
+      "definition": "A single spacecraft or airship blasts through stages against an alien armada or evil empire."
+    },
+    {
+      "name": "defending earth from alien invasion",
+      "definition": "Humanity or a commander resists alien invaders, reclaims an occupied world or leads a resistance."
+    },
+    {
+      "name": "haunted house investigation",
+      "definition": "Entering a haunted mansion, asylum, hospital or clinic to uncover dark secrets or banish a spirit."
+    },
+    {
+      "name": "night shift horror job",
+      "definition": "A guard, nurse or officer working a night shift watches cameras or patrols while creatures threaten."
+    },
+    {
+      "name": "detective solving murders",
+      "definition": "A detective, journalist or lawyer investigates killings, serial murders or a crime conspiracy."
+    },
+    {
+      "name": "hired to solve a theft",
+      "definition": "An investigator is hired under deadline to recover stolen items, a missing ticket or vanishing artifacts."
+    },
+    {
+      "name": "cursed village disappearances",
+      "definition": "A small town or village plagued by vanishings, yearly deaths or a spreading curse to unravel."
+    },
+    {
+      "name": "searching for missing family",
+      "definition": "A hero searches for a lost sibling, parent, spouse or friend who vanished under strange circumstances."
+    },
+    {
+      "name": "rescuing a kidnapped loved one",
+      "definition": "A princess, sibling, friend or partner is abducted and the hero mounts a rescue."
+    },
+    {
+      "name": "captives in a death game",
+      "definition": "Kidnapped strangers or students forced by a host into a lethal survival contest or game show."
+    },
+    {
+      "name": "trapped and escaping confinement",
+      "definition": "Waking locked in rooms, a mansion or a prison and solving puzzles to get out."
+    },
+    {
+      "name": "stranded far from home",
+      "definition": "An astronaut, crew or creature stranded on an alien world, station or strange land seeks a way back."
+    },
+    {
+      "name": "colonizing an alien world",
+      "definition": "Settlers found and expand a colony off-world, often competing for resources or fleeing a dying homeworld."
+    },
+    {
+      "name": "expedition to uncharted lands",
+      "definition": "Explorers voyage to mysterious islands, unknown seas or lost civilizations for fame and treasure."
+    },
+    {
+      "name": "quest for legendary relics",
+      "definition": "Heroes hunt scattered artifacts, crowns, weapons or divine relics to restore order or stop catastrophe."
+    },
+    {
+      "name": "ancient evil reawakening",
+      "definition": "A sealed demon, dark lord or forgotten god returns and a chosen or returning hero must stop it."
+    },
+    {
+      "name": "restoring a fading world",
+      "definition": "Magic, life energy or a realm is dying or corrupted and the hero journeys to heal it."
+    },
+    {
+      "name": "demon invasion of the realm",
+      "definition": "Portals or demon hordes overrun a kingdom, feudal land or town, forcing defense or vengeance."
+    },
+    {
+      "name": "warlords unifying a divided land",
+      "definition": "Rival lords, clans or nations battle for territory to conquer or unify a fractured realm."
+    },
+    {
+      "name": "ruling an empire's court",
+      "definition": "A monarch or noble house manages officials, succession, assassins and intrigue to keep power."
+    },
+    {
+      "name": "vacant throne power struggle",
+      "definition": "After a ruler or gods vanish, rivals compete to claim the throne, hell or godhood."
+    },
+    {
+      "name": "guiding a nation to dominance",
+      "definition": "Leading a country through diplomacy, industrialization, pandemics and global wars."
+    },
+    {
+      "name": "rewriting history through time travel",
+      "definition": "Travelers go back to fix past mistakes, correct distorted battles or stop a history-erasing villain."
+    },
+    {
+      "name": "trapped in a time loop",
+      "definition": "Characters relive the same day or tragedy repeatedly to break a cycle."
+    },
+    {
+      "name": "lost in dreams and nightmares",
+      "definition": "A protagonist trapped in a dream, subconscious or fairy-tale realm where dreams turn dangerous."
+    },
+    {
+      "name": "journey through the afterlife",
+      "definition": "The dead or living travel by train or trial through the beyond, seeking return or peace."
+    },
+    {
+      "name": "transported into a fantasy world",
+      "definition": "An ordinary person reincarnated, summoned or teleported into a game-like fantasy world."
+    },
+    {
+      "name": "outbreak and race for cure",
+      "definition": "A plague or virus spreads and heroes or leaders investigate its origin and seek a cure."
+    },
+    {
+      "name": "machine uprising",
+      "definition": "Robots or rogue AI take over and humans hide, resist or shut them down."
+    },
+    {
+      "name": "tournament climb to champion",
+      "definition": "Fighters, gladiators or card players rise through tournaments and arena ranks to the title."
+    },
+    {
+      "name": "sports career and club management",
+      "definition": "Building an athlete's career or managing a club, stable or promotion from underdog to glory."
+    },
+    {
+      "name": "street racing reputation",
+      "definition": "Racers rising through underground circuits, championships or extreme courses."
+    },
+    {
+      "name": "building a business from nothing",
+      "definition": "Starting from a humble stand or bedroom to grow a trading, rail, airline or service empire."
+    },
+    {
+      "name": "restoring an inherited property",
+      "definition": "Inheriting or buying a run-down ranch, cinema, venue or estate and restoring it to success."
+    },
+    {
+      "name": "working an everyday job",
+      "definition": "Day-to-day work as a driver, station attendant, salesperson, doctor or bartender under quotas."
+    },
+    {
+      "name": "struggling artist chasing success",
+      "definition": "A broke painter, idol or performer races a deadline to earn recognition and survive."
+    },
+    {
+      "name": "student life and romance",
+      "definition": "Students at school or campus navigating friendships, confessions and romance."
+    },
+    {
+      "name": "apprentice at magic school",
+      "definition": "A novice enters an academy to learn magic, cooking or a craft and is drawn into a mystery."
+    },
+    {
+      "name": "cozy small-town life",
+      "definition": "A newcomer settles into a village or town, farming, befriending neighbors and relaxing."
+    },
+    {
+      "name": "small creature's long journey",
+      "definition": "A tiny animal or critter travels across a garden, town or wilderness toward home or family."
+    },
+    {
+      "name": "animal parent protecting young",
+      "definition": "A mother animal or parent creature feeds and defends offspring against predators or monsters."
+    },
+    {
+      "name": "supernatural hunters and exorcists",
+      "definition": "Ghost hunters, priests or photographers identifying and banishing spirits or monsters."
+    },
+    {
+      "name": "hunting a legendary beast",
+      "definition": "Hunters track or flee a rumored monster through woods, cursed lands or a lair."
+    },
+    {
+      "name": "bounty hunter on the frontier",
+      "definition": "A gunslinger or mercenary takes contracts against outlaws in a wild west or war zone."
+    },
+    {
+      "name": "revenge against those who wronged",
+      "definition": "A betrayed or bereaved protagonist hunts down the people responsible."
+    },
+    {
+      "name": "friends' party game night",
+      "definition": "Friends compete in silly party, trivia, bluffing or chat-driven games together."
+    },
+    {
+      "name": "hidden object scene search",
+      "definition": "Searching painted scenes or maps for hidden objects, animals or items."
+    },
+    {
+      "name": "puzzles unlocking art rewards",
+      "definition": "Matching, jigsaw or logic puzzle progression where completion reveals pictures or story."
+    }
+  ],
+  "conflict": [
+    {
+      "name": "escalating enemy waves",
+      "definition": "Endless or intensifying waves and hordes of enemies that must be survived or defended against, including infinite modes and spawn escalation."
+    },
+    {
+      "name": "undead and zombie hordes",
+      "definition": "Swarms of zombies, infected husks, skeletons or other living dead overrunning places and survivors."
+    },
+    {
+      "name": "gauntlet of bosses",
+      "definition": "Powerful, giant or bizarre boss enemies guarding level ends, floors or worlds, culminating in a final showdown."
+    },
+    {
+      "name": "rival players online",
+      "definition": "Other human players as opponents in PvP, ranked matches, team deathmatch, arena fights or competition among friends."
+    },
+    {
+      "name": "ai opponents head to head",
+      "definition": "Computer-controlled rivals, trainers or adaptive AI opponents to outplay in matches, duels or card battles."
+    },
+    {
+      "name": "sporting and racing rivals",
+      "definition": "Rival athletes, clubs, racers, wrestlers or tournament fighters competing for titles, leagues and championships."
+    },
+    {
+      "name": "factions vying for control",
+      "definition": "Multiple rival factions, warlords, clans or empires competing for territory, resources and dominance with shifting alliances."
+    },
+    {
+      "name": "nations in total war",
+      "definition": "Opposing national or historical armies locked in large-scale warfare, fronts, sieges and attrition."
+    },
+    {
+      "name": "modern military hardware",
+      "definition": "Enemy tanks, aircraft, warships, air defenses and fortified positions in contemporary or WWII-style combat."
+    },
+    {
+      "name": "invading armies and raiders",
+      "definition": "Foreign invasion forces, orc hordes, pirates or barbarian raiders attacking villages, castles and lands."
+    },
+    {
+      "name": "bandits and wasteland gangs",
+      "definition": "Outlaws, looters, raiders and hostile desperate survivors preying on travelers and settlements."
+    },
+    {
+      "name": "court intrigue and betrayal",
+      "definition": "Political scheming, assassins, rebellious nobles, rival heirs and treachery within courts and councils."
+    },
+    {
+      "name": "oppressive regime to overthrow",
+      "definition": "Tyrannical rulers, authoritarian governments or occupying empires that the player resists or rebels against."
+    },
+    {
+      "name": "rebellion and civil unrest",
+      "definition": "Discontent citizens, uprisings, riots and social upheaval threatening a ruler or society the player manages."
+    },
+    {
+      "name": "criminal underworld and mafia",
+      "definition": "Rival gangs, crime bosses, syndicates and thugs fighting over streets, rackets and control of a city."
+    },
+    {
+      "name": "law enforcement pursuit",
+      "definition": "Police, federal agents, guards or coast guard chasing, raiding or hunting the player."
+    },
+    {
+      "name": "predatory megacorporations",
+      "definition": "Corrupt corporations, ruthless employers and greedy business rivals exploiting people for profit."
+    },
+    {
+      "name": "demonic invasion",
+      "definition": "Demons, hellspawn and underworld legions pouring into the mortal world, often led by a demon lord."
+    },
+    {
+      "name": "vengeful spirits and hauntings",
+      "definition": "Ghosts, cursed spirits and possessing entities haunting houses, manors, asylums or grounds."
+    },
+    {
+      "name": "unseen stalking presence",
+      "definition": "An invisible or relentless pursuer hunting the player, forcing hiding, fleeing and dread of being found."
+    },
+    {
+      "name": "eldritch horror and cults",
+      "definition": "Lovecraftian entities, ancient ones and cultists worshipping dark gods with sinister schemes."
+    },
+    {
+      "name": "creeping madness",
+      "definition": "Draining sanity, nightmares bleeding into reality, inner terror and blurred perception of what is real."
+    },
+    {
+      "name": "dark lord threatening world",
+      "definition": "An evil sorcerer, overlord, fallen god or warlord with minions seeking to conquer or destroy the realm."
+    },
+    {
+      "name": "looming apocalypse",
+      "definition": "World-ending catastrophes, extinction threats and cosmic forces racing toward the end of everything."
+    },
+    {
+      "name": "hostile alien species",
+      "definition": "Alien invaders, warrior races and extraterrestrial creatures attacking Earth, colonies or the player across space."
+    },
+    {
+      "name": "rogue machines and robots",
+      "definition": "Robot armies, hostile droids, rogue AI and deadly machines hunting or overrunning humans."
+    },
+    {
+      "name": "monsters and mythical beasts",
+      "definition": "Dragons, giant spiders, trolls, mutants and fantastical creatures populating dungeons and hostile lands."
+    },
+    {
+      "name": "predatory wildlife",
+      "definition": "Wild animals, predators and dangerous creatures threatening survival in nature."
+    },
+    {
+      "name": "harsh environment and disasters",
+      "definition": "Severe weather, storms, volcanoes, fires, floods, radiation and hostile planetary conditions."
+    },
+    {
+      "name": "dwindling survival supplies",
+      "definition": "Scarce food, water, oxygen, fuel, ammo or healing that must be stretched to stay alive."
+    },
+    {
+      "name": "spreading plague",
+      "definition": "Outbreaks, pandemics, mutating viruses and mysterious illnesses spreading through populations."
+    },
+    {
+      "name": "spreading curse or corruption",
+      "definition": "Creeping darkness, rot, toxins, blight or curses consuming land, people or a place over time."
+    },
+    {
+      "name": "deadly traps and hazards",
+      "definition": "Traps, pitfalls, lava, crushing walls, mines and environmental hazards in dungeons, temples and mazes."
+    },
+    {
+      "name": "precision platforming obstacles",
+      "definition": "Tricky jumps, gaps, heights, steep terrain and unruly physics that challenge movement skill."
+    },
+    {
+      "name": "escalating puzzle complexity",
+      "definition": "Puzzles, logic rules and test chambers growing harder or rewriting themselves as the player progresses."
+    },
+    {
+      "name": "race against the clock",
+      "definition": "Countdown timers, ticking deadlines and limited time per level or before disaster strikes."
+    },
+    {
+      "name": "punishing difficulty and permadeath",
+      "definition": "Brutal challenge, one-hit deaths, souls-like design, ironman runs and permanent loss on failure."
+    },
+    {
+      "name": "hidden mastermind conspiracy",
+      "definition": "Secret societies, shadow organizations or an unseen villain pulling strings behind events."
+    },
+    {
+      "name": "killer among suspects",
+      "definition": "Serial killers, murders and a hidden culprit to unmask among residents, guests or classmates."
+    },
+    {
+      "name": "deadly games by captor",
+      "definition": "A sadistic host or mastermind trapping participants in lethal trials, games or class trials."
+    },
+    {
+      "name": "kidnapped loved ones",
+      "definition": "Friends, family or royalty abducted by a villain, requiring rescue."
+    },
+    {
+      "name": "time anomalies and paradoxes",
+      "definition": "Warped timelines, altered history and time-travel consequences threatening reality."
+    },
+    {
+      "name": "vengeful nemesis returns",
+      "definition": "An old enemy, escaped villain or revenge-driven antagonist hunting the protagonist."
+    },
+    {
+      "name": "former allies turned enemies",
+      "definition": "Betrayal by mentors, apprentices, agencies, crew or companions who become foes."
+    },
+    {
+      "name": "terrorist plots and espionage",
+      "definition": "Terrorist cells, spies and foreign agents plotting attacks while the player investigates or infiltrates."
+    },
+    {
+      "name": "stealth detection threat",
+      "definition": "Guards, cameras and enemies with keen senses that the player must evade unseen."
+    },
+    {
+      "name": "bullet hell barrages",
+      "definition": "Dense bullet patterns, incoming fire and screen-filling attacks to dodge."
+    },
+    {
+      "name": "hidden impostors and bluffing",
+      "definition": "Social deduction tension where players lie, bluff and try to unmask a faker or saboteur."
+    },
+    {
+      "name": "financial pressure and debt",
+      "definition": "Tight budgets, debts, quotas, volatile markets and rising costs threatening ruin."
+    },
+    {
+      "name": "demanding bosses and deadlines",
+      "definition": "Strict superiors, workplace pressure, exams, sales targets and career expectations."
+    },
+    {
+      "name": "unruly customers and guests",
+      "definition": "Demanding, angry or clashing patrons, visitors and troublemakers disrupting a business."
+    },
+    {
+      "name": "romantic rivals and tension",
+      "definition": "Rival suitors, awkward bonds, past breakups, distance and uncertainty over whom to choose."
+    },
+    {
+      "name": "family and household strain",
+      "definition": "Abusive homes, family pressure, arguments and relationships nearing a breaking point."
+    },
+    {
+      "name": "school bullies and cliques",
+      "definition": "Bullies, rival students and dominant social groups ruling peers through fear."
+    },
+    {
+      "name": "inner demons and guilt",
+      "definition": "Personal struggles like depression, self-doubt, addiction, regret and haunting memories."
+    },
+    {
+      "name": "weighty moral choices",
+      "definition": "Risky decisions with deadly or far-reaching consequences, dilemmas and branching endings."
+    },
+    {
+      "name": "ominous unknown mystery",
+      "definition": "Unexplained events, ancient secrets and an unidentified threat whose nature slowly unfolds."
+    },
+    {
+      "name": "minimal or no opposition",
+      "definition": "Calm games with no real enemies, only mild everyday or curiosity-driven friction."
+    }
+  ],
+  "theme": [
+    {
+      "name": "cost of ambition",
+      "definition": "Pursuing power, wealth, or status and paying a personal or moral price for it."
+    },
+    {
+      "name": "corrupting nature of power",
+      "definition": "Rulers, regimes, or individuals warped by power, political manipulation, tyranny, and misused authority."
+    },
+    {
+      "name": "greed and fortune seeking",
+      "definition": "Chasing riches, treasure, or easy money, and the danger, betrayal, and ruin greed brings."
+    },
+    {
+      "name": "rise from humble beginnings",
+      "definition": "Climbing from obscurity, novice, or underdog status to fame, legend, or leadership."
+    },
+    {
+      "name": "survival against overwhelming odds",
+      "definition": "Holding out against superior enemies, extinction, or last-stand scenarios."
+    },
+    {
+      "name": "survival under scarcity",
+      "definition": "Enduring hardship with limited resources, ingenuity, and careful rationing."
+    },
+    {
+      "name": "surviving societal collapse",
+      "definition": "Living through apocalypse, decay, or a dying world, and the hope or despair that follows."
+    },
+    {
+      "name": "rebuilding after ruin",
+      "definition": "Restoring civilization, a broken world, a homeland, or something abandoned after disaster."
+    },
+    {
+      "name": "cost of war",
+      "definition": "The toll of total, modern, or attrition warfare on soldiers, civilians, and nations."
+    },
+    {
+      "name": "defending home from invasion",
+      "definition": "Protecting homeland, humanity, or the innocent against invaders and external threats."
+    },
+    {
+      "name": "strategic planning under pressure",
+      "definition": "Careful preparation, tactics, and command decisions made under time or threat."
+    },
+    {
+      "name": "risk versus reward",
+      "definition": "Weighing gambles, luck, and greed against caution and safety."
+    },
+    {
+      "name": "empire building and conquest",
+      "definition": "Expansion, colonization, nation building, and dominance over rivals and resources."
+    },
+    {
+      "name": "hard choices and consequences",
+      "definition": "Decisions that shape the world and carry moral weight, including who to save or abandon."
+    },
+    {
+      "name": "fate versus free will",
+      "definition": "Destiny, prophecy, and chosen ones set against personal choice and defiance."
+    },
+    {
+      "name": "good versus evil",
+      "definition": "Clear struggle between light and darkness, heroes against ancient or cyclical evil."
+    },
+    {
+      "name": "reluctant or unlikely hero",
+      "definition": "Ordinary or unwilling people stepping up to save the day or the world."
+    },
+    {
+      "name": "fear of the unknown",
+      "definition": "Dread, isolation, and confronting what cannot be understood or seen."
+    },
+    {
+      "name": "curiosity leading to danger",
+      "definition": "Seeking forbidden knowledge, research, or secrets that bring peril and madness."
+    },
+    {
+      "name": "uncovering hidden truths",
+      "definition": "Mysteries, conspiracies, and secrets buried beneath appearances, cities, or corporations."
+    },
+    {
+      "name": "haunted past and buried secrets",
+      "definition": "Confronting tragic history, family secrets, curses, and past horrors returning."
+    },
+    {
+      "name": "sanity and unreal perception",
+      "definition": "Losing grip on reality, dreams blurring with waking, and eroding sanity."
+    },
+    {
+      "name": "exploration and wonder",
+      "definition": "Joy of discovery, wanderlust, and awe at worlds, nature, or the cosmos."
+    },
+    {
+      "name": "friendship and loyalty",
+      "definition": "Bonds between friends and companions tested by journeys and pressure."
+    },
+    {
+      "name": "found family and belonging",
+      "definition": "Mismatched crews, outcasts, and strangers forming a caring family."
+    },
+    {
+      "name": "trust and betrayal",
+      "definition": "Alliances, deception, suspicion, and broken loyalty among allies or kin."
+    },
+    {
+      "name": "teamwork under pressure",
+      "definition": "Cooperating with friends or strangers to succeed against chaos and threats."
+    },
+    {
+      "name": "love and devotion",
+      "definition": "Romance, courtship, and steadfast devotion to a partner or loved one."
+    },
+    {
+      "name": "love versus duty",
+      "definition": "Romance or personal happiness in tension with obligation, sacrifice, or parting."
+    },
+    {
+      "name": "family bonds and reunion",
+      "definition": "Searching for, protecting, or reuniting with family members."
+    },
+    {
+      "name": "legacy and inheritance",
+      "definition": "Carrying a family, dynasty, or historical legacy and the weight of inherited duty."
+    },
+    {
+      "name": "sacrifice for others",
+      "definition": "Giving oneself up to protect companions, the many, or the common good."
+    },
+    {
+      "name": "duty and honor",
+      "definition": "Warrior codes, service to kingdom, and the burden of obligation."
+    },
+    {
+      "name": "guilt and redemption",
+      "definition": "Atoning for past wrongs, regret, and earning second chances."
+    },
+    {
+      "name": "grief and letting go",
+      "definition": "Mourning loss, seeking closure, and accepting the passing of loved ones."
+    },
+    {
+      "name": "mortality and passing time",
+      "definition": "Transience of life, aging, death, and the meaning of time."
+    },
+    {
+      "name": "revenge and its cycles",
+      "definition": "Vengeance, chains of retribution, and their emotional cost."
+    },
+    {
+      "name": "resistance against oppression",
+      "definition": "Fighting tyranny, injustice, and corrupt authority with scarce means."
+    },
+    {
+      "name": "justice and moral ambiguity",
+      "definition": "Justice versus mercy, legal loopholes, and blurred morality in pursuing right."
+    },
+    {
+      "name": "satire of power and capitalism",
+      "definition": "Mocking greed, corporate exploitation, bureaucracy, and consumerism."
+    },
+    {
+      "name": "spectacle and exploitation",
+      "definition": "Human lives as entertainment, brutal games, and fame's dark side."
+    },
+    {
+      "name": "identity and self-discovery",
+      "definition": "Finding who you are, self-acceptance, hiding one's true self, and memory loss."
+    },
+    {
+      "name": "coming of age",
+      "definition": "Growing up, fleeting youth, nostalgia for adolescence, and new beginnings."
+    },
+    {
+      "name": "overcoming fear and weakness",
+      "definition": "Courage, conquering personal limits, and finding strength in vulnerability."
+    },
+    {
+      "name": "mastery through practice",
+      "definition": "Honing precise skill through repetition, failure, and persistence."
+    },
+    {
+      "name": "growth through progression",
+      "definition": "Steadily building power through upgrades, loot, combos, and unlocks."
+    },
+    {
+      "name": "competition and rivalry",
+      "definition": "Proving oneself, earning rank and respect, and becoming the greatest."
+    },
+    {
+      "name": "time and changing history",
+      "definition": "Altering the past, cause and effect across timelines, and alternate histories."
+    },
+    {
+      "name": "coexistence across divides",
+      "definition": "Unity and acceptance between races, peoples, cultures, or former enemies."
+    },
+    {
+      "name": "cozy escape and relaxation",
+      "definition": "Calm play, routine, and unwinding from daily stress and work."
+    },
+    {
+      "name": "creativity and self-expression",
+      "definition": "Building, sharing creations, art, music, and performance as expression."
+    },
+    {
+      "name": "absurd chaotic fun",
+      "definition": "Silly, over-the-top mayhem and play valued over seriousness or purpose."
+    },
+    {
+      "name": "playful genre subversion",
+      "definition": "Parodying and subverting classic tropes, clichés, and genre conventions."
+    },
+    {
+      "name": "nostalgia for classic games",
+      "definition": "Tribute to retro, arcade, and old-school design and series legacy."
+    },
+    {
+      "name": "learning through play",
+      "definition": "Educational discovery, curiosity-driven learning, and how systems work."
+    },
+    {
+      "name": "healing and kindness",
+      "definition": "Compassion, caring for others and creatures, and bringing joy and restoration."
+    },
+    {
+      "name": "isolation and confinement",
+      "definition": "Captivity, loss of freedom, solitude, and escaping restrictive situations."
+    },
+    {
+      "name": "freedom and open movement",
+      "definition": "Freedom of choice, approach, and physical movement across open spaces."
+    },
+    {
+      "name": "hope amid despair",
+      "definition": "Holding onto fragile hope and optimism in decaying or brutal circumstances."
+    }
+  ],
+  "protagonist": [
+    {
+      "name": "faceless army commander",
+      "definition": "Unseen general or field commander directing armies and units from above in wartime or fantasy conflict."
+    },
+    {
+      "name": "hands-on squad leader",
+      "definition": "Leader embedded with a small tactical team or squadron, giving orders while fighting alongside them."
+    },
+    {
+      "name": "sovereign national ruler",
+      "definition": "Head of state, emperor, king, dictator or dynasty head governing an entire nation or realm."
+    },
+    {
+      "name": "ambitious feudal climber",
+      "definition": "Regional warlord, minor noble, house head or clan founder scheming to rise in power and status."
+    },
+    {
+      "name": "villainous dark overlord",
+      "definition": "Demon lord, archfiend, dark witch or evil monarch playing the antagonist's role."
+    },
+    {
+      "name": "colony or settlement leader",
+      "definition": "Founder or overseer of a colony, outpost, camp, base or village responsible for its people."
+    },
+    {
+      "name": "covert special agent",
+      "definition": "Spy, undercover informant, black-ops or intelligence operative working in secret missions."
+    },
+    {
+      "name": "elite lone commando",
+      "definition": "Highly trained solo soldier, sniper, heavy gunner or augmented commando taking on an army alone."
+    },
+    {
+      "name": "ace combat pilot",
+      "definition": "Fighter, helicopter or starfighter pilot flying combat missions in an armed craft."
+    },
+    {
+      "name": "mecha or tank pilot",
+      "definition": "Operator of a mech suit, tank or armored war machine."
+    },
+    {
+      "name": "stranded astronaut explorer",
+      "definition": "Lone spacefarer, rover operator or lost astronaut surviving and exploring off-world."
+    },
+    {
+      "name": "ship captain at sea or space",
+      "definition": "Captain of a sailing ship, submarine, airship or starship, including smugglers and merchants."
+    },
+    {
+      "name": "swashbuckling pirate rogue",
+      "definition": "Fortune-hunting pirate, daredevil captain or raider living outside the law for treasure."
+    },
+    {
+      "name": "career criminal or heist crew",
+      "definition": "Crime boss, gang member, bank robber, heist crew or inmate scheming an escape."
+    },
+    {
+      "name": "outlaw gunslinger avenger",
+      "definition": "Lone gun-toting drifter, outlaw or vigilante driven by revenge or a dark past."
+    },
+    {
+      "name": "bounty hunter for hire",
+      "definition": "Mercenary, bounty hunter or hired sword taking contracts for pay."
+    },
+    {
+      "name": "monster and demon slayer",
+      "definition": "Dedicated hunter of beasts, dragons, demons or undead, including exorcists and slayer bloodlines."
+    },
+    {
+      "name": "lone survivor",
+      "definition": "Sole or last survivor of a disaster, apocalypse or lost crew, often customizable."
+    },
+    {
+      "name": "rotating group of survivors",
+      "definition": "Band of survivors or roster of successors, with the player shifting among them."
+    },
+    {
+      "name": "wandering adventurer",
+      "definition": "Nameless traveler or explorer roaming the world with no fixed home or goal."
+    },
+    {
+      "name": "wandering swordsman martial artist",
+      "definition": "Samurai, ronin, swordswoman or martial artist roaming to train, seek fame or uphold honor."
+    },
+    {
+      "name": "stealthy ninja assassin",
+      "definition": "Ninja, shadow warrior or tracker assassin relying on speed and stealth."
+    },
+    {
+      "name": "customizable class-based hero",
+      "definition": "Player-built fantasy adventurer defined by chosen race, class or skills."
+    },
+    {
+      "name": "assembled adventuring party",
+      "definition": "Party of complementary heroes like warrior, thief and mage, recruited and led by the player."
+    },
+    {
+      "name": "chosen hero of destiny",
+      "definition": "Fated savior, hidden-lineage heir or reluctant everyman called to save the world."
+    },
+    {
+      "name": "young apprentice mage",
+      "definition": "Novice wizard, witch, alchemist or magic student learning their craft."
+    },
+    {
+      "name": "private detective investigator",
+      "definition": "Private eye, police detective or amateur sleuth solving crimes and mysteries."
+    },
+    {
+      "name": "paranormal investigator",
+      "definition": "Ghost hunter, paranormal vlogger or camera-wielding investigator probing the supernatural."
+    },
+    {
+      "name": "ordinary high school student",
+      "definition": "Average or new transfer student drawn into school life, romance or mysteries."
+    },
+    {
+      "name": "everyday office worker",
+      "definition": "Ordinary employee, new hire or intern facing workplace routine or upheaval."
+    },
+    {
+      "name": "aspiring sports competitor",
+      "definition": "Rookie athlete, wrestler, boxer or player climbing toward a championship."
+    },
+    {
+      "name": "sports team manager",
+      "definition": "Club manager, stable trainer, booker or strategist running a team or roster."
+    },
+    {
+      "name": "aspiring business tycoon",
+      "definition": "Small business owner, heir or entrepreneur growing a shop, company or empire."
+    },
+    {
+      "name": "working vehicle operator",
+      "definition": "Train driver, taxi driver, conductor or other worker whose job is operating a vehicle."
+    },
+    {
+      "name": "daredevil racer rider",
+      "definition": "Street racer, extreme sports rider or off-road driver chasing speed and tricks."
+    },
+    {
+      "name": "arena fighter brawler",
+      "definition": "Gladiator, street brawler or iconic fighter battling opponents in combat contests."
+    },
+    {
+      "name": "small animal hero",
+      "definition": "Tiny creature such as a frog, bird, kitten or insect on an adventure."
+    },
+    {
+      "name": "protective animal parent",
+      "definition": "Mother or father creature guarding and raising young in a hostile world."
+    },
+    {
+      "name": "lonely robot or ai",
+      "definition": "Simple robot, helper machine or artificial consciousness discovering itself."
+    },
+    {
+      "name": "captive test subject",
+      "definition": "Lab subject, kidnapped captive or prisoner trapped and trying to escape."
+    },
+    {
+      "name": "amnesiac stranger",
+      "definition": "Protagonist who awakens without memories and must rediscover who they are."
+    },
+    {
+      "name": "silent first-person explorer",
+      "definition": "Anonymous visitor or trespasser exploring a strange place like a mansion, castle or museum."
+    },
+    {
+      "name": "newcomer to a small town",
+      "definition": "New arrival, summer visitor or relocated outsider settling into an unfamiliar community."
+    },
+    {
+      "name": "searcher for a lost loved one",
+      "definition": "Sibling, spouse or child hunting for a missing family member or beloved."
+    },
+    {
+      "name": "grieving soul seeking closure",
+      "definition": "Person haunted by loss, guilt or past trauma working through it on a journey."
+    },
+    {
+      "name": "heir returning to family estate",
+      "definition": "Inheritor of a home, ranch, cinema or business confronting a family legacy."
+    },
+    {
+      "name": "night security guard",
+      "definition": "Watchman or guard on a lonely shift protecting a site from threats."
+    },
+    {
+      "name": "nurse or healer caregiver",
+      "definition": "Nurse, doctor, healer or caretaker tending to the wounded, sick or dependent."
+    },
+    {
+      "name": "homesteading farmer",
+      "definition": "Farmer, gardener or frontier homesteader working land and tending crops or animals."
+    },
+    {
+      "name": "struggling creative artist",
+      "definition": "Painter, musician, filmmaker or craftsperson pursuing their art against hardship."
+    },
+    {
+      "name": "aspiring stage performer",
+      "definition": "Idol, actor, performer or celebrity working toward stardom."
+    },
+    {
+      "name": "romantic lead",
+      "definition": "Young person dating, crushing or navigating relationships with love interests."
+    },
+    {
+      "name": "superpowered costumed hero",
+      "definition": "Superhero, magical girl or powered hero using special abilities against evil."
+    },
+    {
+      "name": "monstrous non-human protagonist",
+      "definition": "Player as an undead, demon, monster or creature usually cast as the villain."
+    },
+    {
+      "name": "gamer playing themselves",
+      "definition": "Player as a gamer, viewer, tabletop roleplayer or contestant inside a meta frame."
+    },
+    {
+      "name": "abstract shape avatar",
+      "definition": "Simple geometric symbol, ball or block standing in as the playable character."
+    },
+    {
+      "name": "card battling duelist",
+      "definition": "Competitor or adventurer fighting through collectible card or dice battles."
+    },
+    {
+      "name": "time-traveling hero",
+      "definition": "Protagonist who jumps between eras to change events or fight across history."
+    },
+    {
+      "name": "cooperative hero duo",
+      "definition": "Two linked or switchable partners, siblings or spirits sharing the adventure."
+    }
+  ],
+  "place": [
+    {
+      "name": "open war battlefield",
+      "definition": "Open-field combat zones and front lines, from WWI trenches and European countryside fronts to varied multiplayer battle maps."
+    },
+    {
+      "name": "besieged castle or city",
+      "definition": "Walled cities, castle keeps, fortresses and hometowns under siege or assault, including captured citadels and besieged towns."
+    },
+    {
+      "name": "war-torn occupied city",
+      "definition": "Bombed capitals, destroyed urban battlefields and cities or coastal towns under foreign occupation."
+    },
+    {
+      "name": "skies above battle",
+      "definition": "Aerial combat airspace, side-scrolling sky stages, fighter cockpits and open skies over war zones."
+    },
+    {
+      "name": "open sea and naval waters",
+      "definition": "Oceans, coastal waters, shipping lanes and historic seas for sailing, naval battles and ocean crossings."
+    },
+    {
+      "name": "ship deck and hull",
+      "definition": "Interiors and decks of sailing ships, cargo vessels, submarines and multi-level wooden boats."
+    },
+    {
+      "name": "derelict space station",
+      "definition": "Abandoned, orbital or surreal space stations and their sectors, corridors and interiors."
+    },
+    {
+      "name": "starship interior",
+      "definition": "Spaceships, command ships, airships and derelict vessels used as home base or explorable interior."
+    },
+    {
+      "name": "alien planet surface",
+      "definition": "Exotic, hostile or uncharted alien worlds, biomes, terrain and trap-filled planetary surfaces."
+    },
+    {
+      "name": "space colony outpost",
+      "definition": "Lunar colonies, asteroid and moon mining bases, Martian settlements and orbital research outposts."
+    },
+    {
+      "name": "galaxy-spanning star map",
+      "definition": "Multi-system galaxies, star empires and campaign maps spanning many planets and sectors of space."
+    },
+    {
+      "name": "open fantasy overworld",
+      "definition": "Vast explorable fantasy kingdoms, continents and overworlds with varied regions, biomes and fast travel."
+    },
+    {
+      "name": "royal capital and court",
+      "definition": "Royal capitals, palaces, throne rooms, parliament chambers and noble courts at the seat of power."
+    },
+    {
+      "name": "medieval village and town",
+      "definition": "Small fantasy or medieval villages, guild towns and settlements with shops serving as hubs between adventures."
+    },
+    {
+      "name": "dungeon depths",
+      "definition": "Treacherous, maze-like or procedurally generated dungeon floors, crypts and trap-filled underground corridors."
+    },
+    {
+      "name": "floor-by-floor tower",
+      "definition": "Towering vertical structures climbed floor by floor, from dungeon towers to megatowers and trial spires."
+    },
+    {
+      "name": "ancient ruins and temples",
+      "definition": "Overgrown ruins, sacred temples, tombs, pyramids and lost ancient cities to explore."
+    },
+    {
+      "name": "underground caves and mines",
+      "definition": "Cave systems, caverns, underground lakes, fungal grottos and mine depths beneath the surface."
+    },
+    {
+      "name": "sewers and urban tunnels",
+      "definition": "Dark tunnels, sewers, underground complexes and cities hidden beneath the streets."
+    },
+    {
+      "name": "post-apocalyptic wasteland",
+      "definition": "Desolate, irradiated or salted wastelands, ruined earth and open roads across a collapsed world."
+    },
+    {
+      "name": "overgrown ruined city",
+      "definition": "Abandoned metropolises, ruined skyscraper cities and sunken or crumbling cities reclaimed by nature."
+    },
+    {
+      "name": "survivor settlement",
+      "definition": "Fortified colonies, walled havens, rooftop camps and isolated communities of survivors."
+    },
+    {
+      "name": "military base and outpost",
+      "definition": "Fortified bases, encampments, rebel hideouts, secret military facilities and enemy strongholds."
+    },
+    {
+      "name": "haunted isolated mansion",
+      "definition": "Decaying, cursed or mysterious mansions, manors and remote estates full of secret rooms."
+    },
+    {
+      "name": "inherited family estate",
+      "definition": "Run-down family estates, country houses and noble manors tied to lineage and inheritance."
+    },
+    {
+      "name": "isolated forest cabin",
+      "definition": "Old cabins and secluded huts deep in woods or by lakes, cut off from help."
+    },
+    {
+      "name": "dark menacing forest",
+      "definition": "Sinister, pitch-black or haunted forests and woodland trails where danger lurks."
+    },
+    {
+      "name": "enchanted mystical forest",
+      "definition": "Misty, crystalline, overgrown or magical forests and fairy lands full of wonder."
+    },
+    {
+      "name": "remote island",
+      "definition": "Isolated, magical, treasure or volcanic islands and archipelagos, including island towns and fortresses."
+    },
+    {
+      "name": "small coastal town",
+      "definition": "Seaside villages, fishing towns, harbors, piers and lighthouses on the coast."
+    },
+    {
+      "name": "quiet small town",
+      "definition": "Sleepy rural or suburban small towns, often hiding something eerie beneath the calm."
+    },
+    {
+      "name": "countryside farm",
+      "definition": "Rural farmland, cozy farms, ranches, homesteads and pastoral countryside villages."
+    },
+    {
+      "name": "suburban neighborhood",
+      "definition": "Residential streets, parks, gas stations and houses of an everyday suburb."
+    },
+    {
+      "name": "cozy family home",
+      "definition": "Family houses, living rooms, bedrooms and apartments as intimate everyday or besieged spaces."
+    },
+    {
+      "name": "confined apartment room",
+      "definition": "Small dim rooms, quarantined or holed-up apartments and shelters where the player is trapped indoors."
+    },
+    {
+      "name": "high school campus",
+      "definition": "School classrooms, dormitories, clubs and campus grounds, including trapped or zombie-infested schools."
+    },
+    {
+      "name": "magic academy",
+      "definition": "Wizard schools, magical academies and specialized colleges for arts, cooking or archaeology."
+    },
+    {
+      "name": "neon city nightlife",
+      "definition": "Crowded urban districts, nightlife strips, casinos, entertainment quarters and rain-soaked city streets."
+    },
+    {
+      "name": "criminal underworld dens",
+      "definition": "Black markets, dive bars, gang strongholds, smuggler havens and seedy hideouts in a city."
+    },
+    {
+      "name": "urban crime scene",
+      "definition": "Crime scenes, forensic labs, banks and vaults investigated or targeted in the city."
+    },
+    {
+      "name": "sprawling open city",
+      "definition": "Large free-roam modern or future cities with many districts and landmarks."
+    },
+    {
+      "name": "dystopian future city",
+      "definition": "Controlled, robot-dominated, alien-occupied or cyberpunk metropolises of the future."
+    },
+    {
+      "name": "gothic victorian metropolis",
+      "definition": "Fog-covered, decadent or twisted nineteenth-century style cities with haunted streets."
+    },
+    {
+      "name": "wild west frontier town",
+      "definition": "Dusty western towns, outskirts, frontier settlements and badlands."
+    },
+    {
+      "name": "research lab facility",
+      "definition": "Scientific laboratories, experiment test chambers and abandoned research complexes."
+    },
+    {
+      "name": "hospital and asylum",
+      "definition": "Hospitals, psychiatric clinics and asylums, often abandoned or haunted at night."
+    },
+    {
+      "name": "prison complex",
+      "definition": "Multi-floor prisons, fort prisons, prison trains and academies turned into jails."
+    },
+    {
+      "name": "office workplace",
+      "definition": "Corporate towers, office desks, agencies and everyday workplaces and workshops."
+    },
+    {
+      "name": "local shops and cafes",
+      "definition": "Card shops, bookshops, cafes, gyms, pubs, motels and other small neighborhood businesses."
+    },
+    {
+      "name": "museum and gallery",
+      "definition": "Art galleries, museum halls and exhibitions, sometimes eerie or otherworldly."
+    },
+    {
+      "name": "fighting arena ring",
+      "definition": "Combat arenas, wrestling and boxing rings, gladiator pits and platform fighting stages."
+    },
+    {
+      "name": "sports stadium and court",
+      "definition": "Stadiums, courts, training facilities and locker rooms for team and individual sports."
+    },
+    {
+      "name": "race tracks and highways",
+      "definition": "Racing circuits, drag strips, open highways and night roads for driving."
+    },
+    {
+      "name": "railway lines and trains",
+      "definition": "Rail networks, commuter and mountain lines, stations and train carriages, including afterlife trains."
+    },
+    {
+      "name": "airport and cockpit",
+      "definition": "Airport terminals, tarmacs, hangars and aircraft cabins or cockpits."
+    },
+    {
+      "name": "festival and party venue",
+      "definition": "Carnivals, summer festivals, camps, house parties and social gathering spots."
+    },
+    {
+      "name": "escape rooms and chambers",
+      "definition": "Sealed escape rooms, interconnected puzzle chambers and locked unfamiliar facilities."
+    },
+    {
+      "name": "abstract puzzle board",
+      "definition": "Grid, hex or abstract boards and minimalist stages that serve as puzzle spaces."
+    },
+    {
+      "name": "virtual computer desktop",
+      "definition": "Simulated operating systems, desktops, chat rooms and digital spaces inside a computer."
+    },
+    {
+      "name": "hellish underworld realm",
+      "definition": "Hell, demon worlds, afterlife banks and infernal realms beneath the mortal world."
+    },
+    {
+      "name": "surreal dreamscape",
+      "definition": "Dream worlds, psychedelic voids, backrooms and incomprehensible otherworldly spaces."
+    },
+    {
+      "name": "floating sky islands",
+      "definition": "Islands, cities and castles suspended in the clouds or sky."
+    },
+    {
+      "name": "parallel and time-warped realms",
+      "definition": "Alternate dimensions, portal-linked worlds and time-shifted versions of a realm."
+    },
+    {
+      "name": "historical era lands",
+      "definition": "Recreated historical settings such as feudal Japan, ancient China, Egypt, Greece or Cold War Europe."
+    },
+    {
+      "name": "strategic world map",
+      "definition": "Global or continental campaign maps of provinces, nations and borders for grand strategy."
+    },
+    {
+      "name": "harsh frozen wilderness",
+      "definition": "Snowy mountains, icy passes, tundra and arctic wastes."
+    },
+    {
+      "name": "scorching desert badlands",
+      "definition": "Deserts, dunes, canyons and sun-scorched badlands."
+    },
+    {
+      "name": "swamp and jungle",
+      "definition": "Murky swamps, bayous, dense jungles and wetland trails."
+    }
+  ],
+  "mood": [
+    {
+      "name": "mounting dread",
+      "definition": "Slowly escalating fear and foreboding that something terrible is approaching."
+    },
+    {
+      "name": "creeping eerie unease",
+      "definition": "Quiet, unsettling wrongness and spooky atmosphere without overt terror."
+    },
+    {
+      "name": "psychological paranoia",
+      "definition": "Disturbing mental unease, suspicion and dreamlike or surreal distortion of reality."
+    },
+    {
+      "name": "visceral survival horror",
+      "definition": "Raw fear of nightmarish threats while vulnerable and under-resourced."
+    },
+    {
+      "name": "tense survival pressure",
+      "definition": "Grim scramble to stay alive against scarcity, attrition and nightly threats."
+    },
+    {
+      "name": "lonely isolated dread",
+      "definition": "Solitude and isolation that breed bleak, quiet anxiety."
+    },
+    {
+      "name": "tense stealth suspense",
+      "definition": "Holding breath while sneaking, hiding and evading detection in cat-and-mouse play."
+    },
+    {
+      "name": "investigative mystery suspense",
+      "definition": "Suspense from uncovering clues, secrets and twisting revelations."
+    },
+    {
+      "name": "scheming political intrigue",
+      "definition": "Tension of court plots, maneuvering, betrayal and high-stakes scheming."
+    },
+    {
+      "name": "tense strategic pressure",
+      "definition": "Weighing hard decisions under resource, time or enemy pressure in strategy play."
+    },
+    {
+      "name": "methodical tactical focus",
+      "definition": "Calm, deliberate absorption in planning and calculated execution."
+    },
+    {
+      "name": "grand strategic ambition",
+      "definition": "Sweeping sense of building and expanding an empire or enterprise over time."
+    },
+    {
+      "name": "frantic urgent rush",
+      "definition": "Breathless time pressure and racing against the clock or pursuers."
+    },
+    {
+      "name": "adrenaline-fueled action",
+      "definition": "Fast-paced, explosive, high-intensity combat thrills."
+    },
+    {
+      "name": "frantic arcade intensity",
+      "definition": "Reflex-driven, relentless arcade or bullet-hell pressure with quick restarts."
+    },
+    {
+      "name": "brutal visceral combat",
+      "definition": "Gritty, ferocious, bloody fighting that feels raw and punishing."
+    },
+    {
+      "name": "punishing hardcore challenge",
+      "definition": "Unforgiving difficulty where repeated failure builds toward hard-won mastery."
+    },
+    {
+      "name": "satisfying skill mastery",
+      "definition": "Rewarding payoff of precision, persistence and improving execution."
+    },
+    {
+      "name": "competitive rivalry intensity",
+      "definition": "Heated drive to outplay opponents in head-to-head or ranked competition."
+    },
+    {
+      "name": "lighthearted couch competition",
+      "definition": "Friendly, giddy rivalry and laughter among friends playing together."
+    },
+    {
+      "name": "chaotic party mayhem",
+      "definition": "Raucous, unpredictable group fun full of collisions and bickering."
+    },
+    {
+      "name": "goofy slapstick chaos",
+      "definition": "Silly, physics-driven or cartoonish pandemonium that invites laughter."
+    },
+    {
+      "name": "gleeful over-the-top carnage",
+      "definition": "Cheerfully excessive violence and destruction played for fun."
+    },
+    {
+      "name": "irreverent absurd humor",
+      "definition": "Zany, satirical, self-aware comedy that mocks conventions."
+    },
+    {
+      "name": "dark comedic tension",
+      "definition": "Gallows humor and black comedy layered over grim or dangerous situations."
+    },
+    {
+      "name": "cute but sinister",
+      "definition": "Adorable surface hiding menace, unease or cruelty."
+    },
+    {
+      "name": "playful lighthearted fun",
+      "definition": "Upbeat, cheerful, breezy enjoyment without serious stakes."
+    },
+    {
+      "name": "playful light tension",
+      "definition": "Mild, cartoonish stakes or peril that thrill without stressing."
+    },
+    {
+      "name": "playful experimentation",
+      "definition": "Freewheeling tinkering and sandbox creativity to see what happens."
+    },
+    {
+      "name": "whimsical wonder",
+      "definition": "Charming, fairy-tale delight in a strange and magical world."
+    },
+    {
+      "name": "curious discovery",
+      "definition": "Inquisitive drive to explore and uncover what lies around the next corner."
+    },
+    {
+      "name": "brain-teasing puzzle focus",
+      "definition": "Cerebral concentration and clever satisfaction of solving puzzles."
+    },
+    {
+      "name": "relaxing cozy calm",
+      "definition": "Gentle, low-pressure, comforting play for unwinding."
+    },
+    {
+      "name": "meditative serene flow",
+      "definition": "Tranquil, hypnotic drift and peaceful, poetic contemplation."
+    },
+    {
+      "name": "idle progression satisfaction",
+      "definition": "Steady, low-effort pleasure of numbers growing and upgrades accruing."
+    },
+    {
+      "name": "loot-driven reward loop",
+      "definition": "Compulsive, addictive momentum of grinding for gear and replayable progress."
+    },
+    {
+      "name": "relaxed hobbyist building",
+      "definition": "Patient, creative satisfaction of constructing, managing or tinkering at leisure."
+    },
+    {
+      "name": "swashbuckling epic adventure",
+      "definition": "Grand, heroic journey with sweeping scope and daring exploits."
+    },
+    {
+      "name": "carefree adventurous freedom",
+      "definition": "Liberating wanderlust and open-ended roaming of a vast world."
+    },
+    {
+      "name": "lighthearted heroic quest",
+      "definition": "Cheerful, upbeat adventure with an earnest hero and low-grit stakes."
+    },
+    {
+      "name": "grand epic scale",
+      "definition": "Awe at massive battles, mythic stakes and vast lore."
+    },
+    {
+      "name": "nostalgic retro charm",
+      "definition": "Warm throwback feel evoking classic old-school games."
+    },
+    {
+      "name": "bittersweet melancholy",
+      "definition": "Wistful sadness, longing and tender loss mixed with beauty."
+    },
+    {
+      "name": "heartfelt emotional drama",
+      "definition": "Earnest, touching storytelling that invites tears and reflection."
+    },
+    {
+      "name": "heavy moral weight",
+      "definition": "Burden of difficult ethical choices and their grave consequences."
+    },
+    {
+      "name": "grim desperate determination",
+      "definition": "Bleak struggle and resolve to push on despite hopeless odds."
+    },
+    {
+      "name": "hopeful perseverance",
+      "definition": "Uplifting resolve and optimism in the face of hardship."
+    },
+    {
+      "name": "bleak dystopian despair",
+      "definition": "Oppressive, mournful atmosphere of decay, war or dark fantasy."
+    },
+    {
+      "name": "warm camaraderie",
+      "definition": "Friendly bonds, banter and togetherness with companions or co-op partners."
+    },
+    {
+      "name": "flirtatious romantic warmth",
+      "definition": "Sweet, teasing or tender romantic charm and longing."
+    },
+    {
+      "name": "cinematic high-stakes drama",
+      "definition": "Gritty, dramatic intensity with grounded stakes and set-piece tension."
+    },
+    {
+      "name": "serene to frenetic shifts",
+      "definition": "Mood swings between calm phases and intense danger, like day versus night."
+    },
+    {
+      "name": "exhilarating speed rush",
+      "definition": "Kinetic thrill of high-speed movement, flight or racing."
+    },
+    {
+      "name": "hyped rhythmic energy",
+      "definition": "Pumping, beat-driven intensity and flashy stylish spectacle."
+    }
+  ],
+  "ambience": [
+    {
+      "name": "bright cartoony colors",
+      "definition": "Saturated, cheerful cartoon-style visuals with bold flat colors and playful shapes."
+    },
+    {
+      "name": "retro pixel art",
+      "definition": "8-bit/16-bit style pixel graphics evoking classic consoles and 90s games."
+    },
+    {
+      "name": "cute pixel world",
+      "definition": "Charming, soft or pastel pixel art with adorable characters and cozy scenes."
+    },
+    {
+      "name": "chiptune soundtrack",
+      "definition": "Retro bleepy NES/arcade-style electronic music and sound effects."
+    },
+    {
+      "name": "bright anime style",
+      "definition": "Colorful anime/manga-inspired character art and illustrated scenes."
+    },
+    {
+      "name": "anime visual novel art",
+      "definition": "Static illustrated anime backgrounds and character portraits for story-driven presentation."
+    },
+    {
+      "name": "hand-drawn cartoon animation",
+      "definition": "Fluid hand-drawn 2D animation and illustrated cartoon scenes."
+    },
+    {
+      "name": "storybook watercolor illustration",
+      "definition": "Hand-painted, watercolor, ink-wash or fairy-tale storybook art styles."
+    },
+    {
+      "name": "comic book art style",
+      "definition": "Bold-lined graphic novel, Franco-Belgian or comic-panel inspired visuals."
+    },
+    {
+      "name": "historical print aesthetic",
+      "definition": "Art mimicking woodcuts, engravings, ukiyo-e or antique period illustration."
+    },
+    {
+      "name": "minimalist abstract visuals",
+      "definition": "Sparse, flat, geometric or low-color visuals with clean abstraction."
+    },
+    {
+      "name": "surreal psychedelic dreamscape",
+      "definition": "Trippy, dreamlike, hypnotic imagery with warped saturated colors."
+    },
+    {
+      "name": "colorful high fantasy",
+      "definition": "Bright magical kingdoms, lush enchanted landscapes and whimsical fantasy realms."
+    },
+    {
+      "name": "dark fantasy gloom",
+      "definition": "Grim, shadowy medieval fantasy with ruins, castles, and menacing atmosphere."
+    },
+    {
+      "name": "gothic horror interiors",
+      "definition": "Cobwebbed mansions, crypts, candlelit halls and decaying gothic architecture."
+    },
+    {
+      "name": "eerie unsettling soundscape",
+      "definition": "Creaks, whispers, drones and directional audio cues building dread."
+    },
+    {
+      "name": "dim claustrophobic corridors",
+      "definition": "Murky, cramped, poorly lit passageways, dungeons and industrial halls."
+    },
+    {
+      "name": "flashlight in darkness",
+      "definition": "Limited visibility with isolated pools of light, glows, or flickering sources."
+    },
+    {
+      "name": "found footage grain",
+      "definition": "VHS static, grainy FMV, CRT glow, security cams and night-vision filters."
+    },
+    {
+      "name": "post-apocalyptic wasteland",
+      "definition": "Dusty ruined landscapes, toxic haze and decayed cities after collapse."
+    },
+    {
+      "name": "overgrown ruins",
+      "definition": "Nature reclaiming abandoned structures, jungles swallowing ancient or modern ruins."
+    },
+    {
+      "name": "neon cyberpunk nights",
+      "definition": "Neon-lit rainy streets, futuristic metropolises and synthwave glow."
+    },
+    {
+      "name": "sterile sci-fi facility",
+      "definition": "Clean clinical labs, metallic corridors and futuristic test chambers."
+    },
+    {
+      "name": "vast alien worlds",
+      "definition": "Strange alien terrain, harsh otherworldly weather and exotic planet vistas."
+    },
+    {
+      "name": "silent starfield space",
+      "definition": "Cold vast cosmos, orbital views and quiet outer-space emptiness."
+    },
+    {
+      "name": "retro sci-fi futurism",
+      "definition": "Space-age, 1980s or pulp-styled vintage science-fiction aesthetics."
+    },
+    {
+      "name": "steampunk machinery",
+      "definition": "Victorian brass-and-steam machines, industrial decay and clanking contraptions."
+    },
+    {
+      "name": "thunderous war battlefield",
+      "definition": "Explosions, artillery, war cries and smoke over large-scale combat."
+    },
+    {
+      "name": "historical period warfare",
+      "definition": "Authentic medieval, Napoleonic or world-war era armies, camps and pageantry."
+    },
+    {
+      "name": "military map aesthetic",
+      "definition": "Muted strategic maps, hex grids and tabletop command displays."
+    },
+    {
+      "name": "sunlit pastoral countryside",
+      "definition": "Bright rolling fields, villages, gardens and gentle rural landscapes."
+    },
+    {
+      "name": "sunny seaside tropics",
+      "definition": "Beaches, harbors, reefs, islands and sun-bleached coastal waters."
+    },
+    {
+      "name": "sun-baked desert expanses",
+      "definition": "Arid sandy vistas, sandstorms and sun-bleached frontier towns."
+    },
+    {
+      "name": "snowy winter landscapes",
+      "definition": "Falling snow, icy peaks, frozen vistas and festive winter nights."
+    },
+    {
+      "name": "misty forest wilds",
+      "definition": "Dense, foggy or haunted woodlands, jungles and wildlife-filled forests."
+    },
+    {
+      "name": "dusty wild west",
+      "definition": "Frontier towns, gunfights and western or weird-west landscapes."
+    },
+    {
+      "name": "east asian mythic",
+      "definition": "Feudal Japan, wuxia, Chinese folklore and ink-styled eastern fantasy."
+    },
+    {
+      "name": "ancient mythology settings",
+      "definition": "Greek, Norse or other ancient-world monuments, temples and mythic lands."
+    },
+    {
+      "name": "hellish fiery underworld",
+      "definition": "Infernal abysses, demonic battlefields and blood-red hellscapes."
+    },
+    {
+      "name": "bloody gore splatter",
+      "definition": "Graphic or stylized blood, dismemberment and visceral violence."
+    },
+    {
+      "name": "dynamic day-night weather",
+      "definition": "Shifting time of day, storms, rain and seasonal weather systems."
+    },
+    {
+      "name": "rain-soaked melancholy",
+      "definition": "Constant rainfall, gray skies and wistful, rainy mood."
+    },
+    {
+      "name": "cozy slice-of-life",
+      "definition": "Warm everyday school, town, bakery or domestic scenes with gentle mood."
+    },
+    {
+      "name": "nostalgic summer days",
+      "definition": "Cicadas, heat haze, festivals and sunlit small-town afternoons."
+    },
+    {
+      "name": "bustling urban city",
+      "definition": "Lively modern streets, shopping districts, traffic and city life."
+    },
+    {
+      "name": "neon party spectacle",
+      "definition": "Casinos, carnivals, festivals, stage lights and glitzy celebrations."
+    },
+    {
+      "name": "roaring stadium crowd",
+      "definition": "Arena and sports atmosphere with cheering crowds and broadcast flair."
+    },
+    {
+      "name": "arcade bullet spectacle",
+      "definition": "Flashy colorful shmup/arcade chaos with dense projectiles and effects."
+    },
+    {
+      "name": "sweeping orchestral score",
+      "definition": "Epic, rich or cinematic orchestral soundtracks."
+    },
+    {
+      "name": "calm ambient music",
+      "definition": "Soft, relaxing, lofi or gentle background soundtrack."
+    },
+    {
+      "name": "upbeat pop soundtrack",
+      "definition": "Cheerful, bouncy pop, j-pop or singer-songwriter music."
+    },
+    {
+      "name": "driving electronic beats",
+      "definition": "Techno, synthwave, dance, phonk or electro soundtracks."
+    },
+    {
+      "name": "heavy rock metal",
+      "definition": "Loud guitar-driven rock or metal soundtracks for action."
+    },
+    {
+      "name": "jazzy noir mood",
+      "definition": "Jazz, hip-hop or noir-tinged music and smoky nighttime scenes."
+    },
+    {
+      "name": "miniature tabletop diorama",
+      "definition": "Toy-like worlds, board-game boards, dice and miniature models."
+    },
+    {
+      "name": "realistic detailed 3d",
+      "definition": "Photorealistic, high-resolution graphics with lifelike detail and physics."
+    },
+    {
+      "name": "cockpit vehicle immersion",
+      "definition": "First-person cockpits, roaring engines and detailed vehicle sounds."
+    },
+    {
+      "name": "text-only imagination",
+      "definition": "Minimal or no graphics/sound, atmosphere carried by text and symbols."
+    },
+    {
+      "name": "clean interface workspace",
+      "definition": "Tidy desktop, management or simulation UI as the main visual space."
+    },
+    {
+      "name": "whimsical comedic absurdity",
+      "definition": "Playful, silly, slapstick or quirky humorous tone and visuals."
+    }
+  ]
+}
