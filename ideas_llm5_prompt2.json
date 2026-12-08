@@ -1,0 +1,1003 @@
+{
+  "beta": 0.5,
+  "atoms": "llm",
+  "facets": [
+    "genre",
+    "mechanic",
+    "premise",
+    "mood",
+    "ambience"
+  ],
+  "ideas": [
+    {
+      "rank": 1,
+      "atoms": {
+        "genre": "Trivia",
+        "mechanic": "Diplomacy",
+        "premise": "revenge against those who wronged",
+        "mood": "cinematic high-stakes drama",
+        "ambience": "text-only imagination"
+      },
+      "F": 2.19,
+      "z_coherence": 1.027,
+      "z_unavailability": 3.353,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Community College Hero: Knowledge is Power",
+          "shared_atoms": 2
+        },
+        {
+          "name": "The Lost Heir 3: Demon War",
+          "shared_atoms": 2
+        },
+        {
+          "name": "TEKKEN 7",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Hosted Games",
+        "Nixxes Software",
+        "Snap Finger Click"
+      ]
+    },
+    {
+      "rank": 2,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Diplomacy",
+        "premise": "covert ops behind enemy lines",
+        "mood": "heavy moral weight",
+        "ambience": "historical period warfare"
+      },
+      "F": 2.148,
+      "z_coherence": 2.662,
+      "z_unavailability": 1.635,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Fate/Samurai Remnant",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Total War: SHOGUN 2",
+          "shared_atoms": 3
+        },
+        {
+          "name": "ARSLAN: THE WARRIORS OF LEGEND",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "KOEI TECMO GAMES CO.",
+        "LTD.",
+        "Playdek"
+      ]
+    },
+    {
+      "rank": 3,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Gambling",
+        "premise": "commanding historical war campaigns",
+        "mood": "adrenaline-fueled action",
+        "ambience": "east asian mythic"
+      },
+      "F": 2.04,
+      "z_coherence": 2.397,
+      "z_unavailability": 1.684,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "DYNASTY WARRIORS: ORIGINS",
+          "shared_atoms": 4
+        },
+        {
+          "name": "DYNASTY WARRIORS 8 Empires",
+          "shared_atoms": 4
+        },
+        {
+          "name": "SAMURAI WARRIORS 4 DX",
+          "shared_atoms": 4
+        }
+      ],
+      "nearest_developers": [
+        "KOEI TECMO GAMES CO.",
+        "LTD.",
+        "Bandai Namco Studios Inc."
+      ]
+    },
+    {
+      "rank": 4,
+      "atoms": {
+        "genre": "Musou",
+        "mechanic": "Quick-Time Events",
+        "premise": "revenge against those who wronged",
+        "mood": "grand epic scale",
+        "ambience": "text-only imagination"
+      },
+      "F": 2.028,
+      "z_coherence": 1.414,
+      "z_unavailability": 2.641,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "The Lost Heir 3: Demon War",
+          "shared_atoms": 3
+        },
+        {
+          "name": "The Lost Heir 2: Forging a Kingdom",
+          "shared_atoms": 3
+        },
+        {
+          "name": "ARSLAN: THE WARRIORS OF LEGEND",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Gunfire Games",
+        "TyberiusInSD",
+        "Tamsoft"
+      ]
+    },
+    {
+      "rank": 5,
+      "atoms": {
+        "genre": "Real Time Tactics",
+        "mechanic": "Character Customization",
+        "premise": "supernatural hunters and exorcists",
+        "mood": "brutal visceral combat",
+        "ambience": "east asian mythic"
+      },
+      "F": 2.025,
+      "z_coherence": 2.456,
+      "z_unavailability": 1.595,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Nioh 2 – The Complete Edition",
+          "shared_atoms": 3
+        },
+        {
+          "name": "NOBUNAGA'S AMBITION: Taishi",
+          "shared_atoms": 3
+        },
+        {
+          "name": "NOBUNAGA'S AMBITION: Sphere of Influence - Ascension",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "LTD.",
+        "E McNeill",
+        "KOEI TECMO GAMES CO."
+      ]
+    },
+    {
+      "rank": 6,
+      "atoms": {
+        "genre": "Boxing",
+        "mechanic": "Character Customization",
+        "premise": "survivors rebuilding after collapse",
+        "mood": "relaxing cozy calm",
+        "ambience": "bright anime style"
+      },
+      "F": 2.008,
+      "z_coherence": 2.198,
+      "z_unavailability": 1.817,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "CRYMACHINA",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Nelke & the Legendary Alchemists ~Ateliers of the New World~",
+          "shared_atoms": 3
+        },
+        {
+          "name": "GOD EATER 3",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "MDickie",
+        "Innervoid Interactive",
+        "Abbey Games"
+      ]
+    },
+    {
+      "rank": 7,
+      "atoms": {
+        "genre": "Wargame",
+        "mechanic": "Character Customization",
+        "premise": "rewriting history through time travel",
+        "mood": "hyped rhythmic energy",
+        "ambience": "east asian mythic"
+      },
+      "F": 1.978,
+      "z_coherence": 2.456,
+      "z_unavailability": 1.5,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "NOBUNAGA'S AMBITION: Sphere of Influence - Ascension",
+          "shared_atoms": 4
+        },
+        {
+          "name": "NOBUNAGA'S AMBITION: Souzou",
+          "shared_atoms": 4
+        },
+        {
+          "name": "Romance of the Three Kingdoms VII with Power Up Kit",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "LTD.",
+        "KOEI TECMO GAMES CO.",
+        "Byzantine Games"
+      ]
+    },
+    {
+      "rank": 8,
+      "atoms": {
+        "genre": "Creature Collector",
+        "mechanic": "Trading",
+        "premise": "hidden object scene search",
+        "mood": "playful light tension",
+        "ambience": "overgrown ruins"
+      },
+      "F": 1.92,
+      "z_coherence": 1.159,
+      "z_unavailability": 2.68,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Amazing Adventures The Lost Tomb™",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Wax Museum - Seek and Find - Mystery Hidden Object Adventure",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Detective Holmes: Hidden Objects",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Crisp App Studio",
+        "Hidden Cats",
+        "Kwing works"
+      ]
+    },
+    {
+      "rank": 9,
+      "atoms": {
+        "genre": "Strategy RPG",
+        "mechanic": "Diplomacy",
+        "premise": "sports career and club management",
+        "mood": "bleak dystopian despair",
+        "ambience": "snowy winter landscapes"
+      },
+      "F": 1.908,
+      "z_coherence": 1.062,
+      "z_unavailability": 2.753,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "We Are The Caretakers",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Tortuga - A Pirate's Tale",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Mary Skelter 2",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Massive Damage",
+        "Heart Shaped Games LLC",
+        "The Game Kitchen"
+      ]
+    },
+    {
+      "rank": 10,
+      "atoms": {
+        "genre": "Tabletop",
+        "mechanic": "Trading",
+        "premise": "revenge against those who wronged",
+        "mood": "carefree adventurous freedom",
+        "ambience": "text-only imagination"
+      },
+      "F": 1.903,
+      "z_coherence": 1.088,
+      "z_unavailability": 2.718,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Community College Hero: Knowledge is Power",
+          "shared_atoms": 2
+        },
+        {
+          "name": "The Lost Heir 3: Demon War",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Uncharted Waters",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Epyx",
+        "Akella",
+        "bluffman"
+      ]
+    },
+    {
+      "rank": 11,
+      "atoms": {
+        "genre": "Hero Shooter",
+        "mechanic": "Trading",
+        "premise": "rescuing a kidnapped loved one",
+        "mood": "heavy moral weight",
+        "ambience": "sun-baked desert expanses"
+      },
+      "F": 1.865,
+      "z_coherence": 1.194,
+      "z_unavailability": 2.537,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Desert Special Forces",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Team Fortress 2",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Heavy Rain",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Triskell Interactive",
+        "P.+",
+        "Sierra On-Line"
+      ]
+    },
+    {
+      "rank": 12,
+      "atoms": {
+        "genre": "JRPG",
+        "mechanic": "Agriculture",
+        "premise": "ascending a deadly tower",
+        "mood": "grand epic scale",
+        "ambience": "hellish fiery underworld"
+      },
+      "F": 1.823,
+      "z_coherence": 1.558,
+      "z_unavailability": 2.088,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "BLUE REFLECTION",
+          "shared_atoms": 3
+        },
+        {
+          "name": "風色幻想SP:封神之刻",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Arelite Core",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Asobimo",
+        "Engine Software BV",
+        "Carlos Coronado"
+      ]
+    },
+    {
+      "rank": 13,
+      "atoms": {
+        "genre": "Boomer Shooter",
+        "mechanic": "Martial Arts",
+        "premise": "outbreak and race for cure",
+        "mood": "warm camaraderie",
+        "ambience": "chiptune soundtrack"
+      },
+      "F": 1.812,
+      "z_coherence": 1.346,
+      "z_unavailability": 2.278,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Son of a Witch",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Chex Quest HD",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Ikki Unite",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Ratloop Asia",
+        "Apogee Software",
+        "Crema"
+      ]
+    },
+    {
+      "rank": 14,
+      "atoms": {
+        "genre": "Trivia",
+        "mechanic": "Sailing",
+        "premise": "competitive arena matches",
+        "mood": "hyped rhythmic energy",
+        "ambience": "bright cartoony colors"
+      },
+      "F": 1.809,
+      "z_coherence": 2.045,
+      "z_unavailability": 1.574,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "The Jackbox Party Starter",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Maelstrom",
+          "shared_atoms": 3
+        },
+        {
+          "name": "The Jackbox Survey Scramble",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "HeyNau",
+        "MuccyGames",
+        "Snap Finger Click"
+      ]
+    },
+    {
+      "rank": 15,
+      "atoms": {
+        "genre": "Hidden Object",
+        "mechanic": "Time Attack",
+        "premise": "transported into a fantasy world",
+        "mood": "playful lighthearted fun",
+        "ambience": "calm ambient music"
+      },
+      "F": 1.809,
+      "z_coherence": 2.384,
+      "z_unavailability": 1.234,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Violett Remastered",
+          "shared_atoms": 3
+        },
+        {
+          "name": "The Christmas Spirit: Grimm Tales Collector's Edition",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Beauty and the Beast: Hidden Objects",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Breakfall",
+        "Snkl Studio",
+        "Four Circle Interactive"
+      ]
+    },
+    {
+      "rank": 16,
+      "atoms": {
+        "genre": "Hero Shooter",
+        "mechanic": "Real-Time with Pause",
+        "premise": "rescuing a kidnapped loved one",
+        "mood": "bittersweet melancholy",
+        "ambience": "historical period warfare"
+      },
+      "F": 1.808,
+      "z_coherence": 1.115,
+      "z_unavailability": 2.5,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Pendragon: Narrative Tactics",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Raid on Taihoku",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six® 3 Gold",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Digital Sun",
+        "3Division",
+        "Thekla"
+      ]
+    },
+    {
+      "rank": 17,
+      "atoms": {
+        "genre": "Clicker",
+        "mechanic": "Martial Arts",
+        "premise": "hidden object scene search",
+        "mood": "carefree adventurous freedom",
+        "ambience": "bright cartoony colors"
+      },
+      "F": 1.804,
+      "z_coherence": 1.604,
+      "z_unavailability": 2.004,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Pet Lands",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Detective Holmes: Hidden Objects",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Flock",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "SOFTSTAR TECHNOLOGY(SHANGHAI)",
+        "香港商河洛互動娛樂股份有限公司",
+        "Dreamlike"
+      ]
+    },
+    {
+      "rank": 18,
+      "atoms": {
+        "genre": "Extraction Shooter",
+        "mechanic": "Gambling",
+        "premise": "restoring a fading world",
+        "mood": "adrenaline-fueled action",
+        "ambience": "bright anime style"
+      },
+      "F": 1.796,
+      "z_coherence": 1.677,
+      "z_unavailability": 1.914,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "CRYMACHINA",
+          "shared_atoms": 3
+        },
+        {
+          "name": "东方十昊狱 ～ Hella Dazzling Hell!!",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Lys and Ruka's Magical Bag",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Bandai Namco Studios Inc.",
+        "Polyarc",
+        "Wenkly Studio Sp. z o.o."
+      ]
+    },
+    {
+      "rank": 19,
+      "atoms": {
+        "genre": "Trivia",
+        "mechanic": "Time Attack",
+        "premise": "tournament climb to champion",
+        "mood": "carefree adventurous freedom",
+        "ambience": "bright cartoony colors"
+      },
+      "F": 1.791,
+      "z_coherence": 1.919,
+      "z_unavailability": 1.664,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Trackmania² Lagoon",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Trackmania® Turbo",
+          "shared_atoms": 3
+        },
+        {
+          "name": "The Jackbox Party Pack 10",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Nadeo",
+        "Breakfall",
+        "Snap Finger Click"
+      ]
+    },
+    {
+      "rank": 20,
+      "atoms": {
+        "genre": "2D Platformer",
+        "mechanic": "Time Management",
+        "premise": "stranded far from home",
+        "mood": "playful light tension",
+        "ambience": "heavy rock metal"
+      },
+      "F": 1.791,
+      "z_coherence": 1.849,
+      "z_unavailability": 1.733,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Rescue Team 8",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Fly Fly Tuk Tuk",
+          "shared_atoms": 3
+        },
+        {
+          "name": "DOLPHIN HUSTLE",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Big Blue Studios",
+        "GameOn Production",
+        "Misc Games"
+      ]
+    },
+    {
+      "rank": 21,
+      "atoms": {
+        "genre": "Tactical RPG",
+        "mechanic": "Destruction",
+        "premise": "trapped in a time loop",
+        "mood": "punishing hardcore challenge",
+        "ambience": "retro pixel art"
+      },
+      "F": 1.789,
+      "z_coherence": 2.256,
+      "z_unavailability": 1.321,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "COGEN: Sword of Rewind / COGEN: 大鳥こはくと刻の剣",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Dungeon Deathball",
+          "shared_atoms": 3
+        },
+        {
+          "name": "The Last Spell",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Doborog Games",
+        "Matt Glanville",
+        "王韋"
+      ]
+    },
+    {
+      "rank": 22,
+      "atoms": {
+        "genre": "Hero Shooter",
+        "mechanic": "Conversation",
+        "premise": "ruling an empire's court",
+        "mood": "meditative serene flow",
+        "ambience": "colorful high fantasy"
+      },
+      "F": 1.78,
+      "z_coherence": 1.068,
+      "z_unavailability": 2.492,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Mesmer",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Miguelshroom: First day at school",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Oblivious Garden ~Carmina Burana",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Rain Games",
+        "DON'T NOD",
+        "Crystal Shard"
+      ]
+    },
+    {
+      "rank": 23,
+      "atoms": {
+        "genre": "FPS",
+        "mechanic": "Time Attack",
+        "premise": "delving into treacherous dungeons",
+        "mood": "punishing hardcore challenge",
+        "ambience": "bright anime style"
+      },
+      "F": 1.775,
+      "z_coherence": 2.397,
+      "z_unavailability": 1.153,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Lovely Planet Arcade",
+          "shared_atoms": 4
+        },
+        {
+          "name": "NINJA GAIDEN 3: Razor's Edge [NINJA GAIDEN: Master Collection]",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Ambrosia",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "quicktequila",
+        "Nadeo",
+        "Shimobashira Workshop"
+      ]
+    },
+    {
+      "rank": 24,
+      "atoms": {
+        "genre": "Creature Collector",
+        "mechanic": "Martial Arts",
+        "premise": "cursed village disappearances",
+        "mood": "cute but sinister",
+        "ambience": "comic book art style"
+      },
+      "F": 1.769,
+      "z_coherence": 1.084,
+      "z_unavailability": 2.455,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "I commissioned some bees 12 Days",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Cyber West: Hidden Object Games - Western",
+          "shared_atoms": 2
+        },
+        {
+          "name": "I commissioned some bees 10",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Igor Migun",
+        "The-Mark Entertainment",
+        "Cloak and Dagger Games"
+      ]
+    },
+    {
+      "rank": 25,
+      "atoms": {
+        "genre": "Choose Your Own Adventure",
+        "mechanic": "Programming",
+        "premise": "detective solving murders",
+        "mood": "tense stealth suspense",
+        "ambience": "bustling urban city"
+      },
+      "F": 1.762,
+      "z_coherence": 2.305,
+      "z_unavailability": 1.219,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Overboard!",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell Double Agent®",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Evertree Inn",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Kwing works",
+        "IzanagiGames",
+        "DeadlyCrow Games"
+      ]
+    },
+    {
+      "rank": 26,
+      "atoms": {
+        "genre": "Match 3",
+        "mechanic": "Fishing",
+        "premise": "struggling artist chasing success",
+        "mood": "playful lighthearted fun",
+        "ambience": "storybook watercolor illustration"
+      },
+      "F": 1.761,
+      "z_coherence": 2.381,
+      "z_unavailability": 1.141,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "TSUNDERE MILFIN",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Hero of the Kingdom: The Lost Tales 2",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Tidalis",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "CUTE ANIME GIRLS",
+        "PixQuake",
+        "Capybara Games"
+      ]
+    },
+    {
+      "rank": 27,
+      "atoms": {
+        "genre": "Dating Sim",
+        "mechanic": "Mining",
+        "premise": "ascending a deadly tower",
+        "mood": "playful lighthearted fun",
+        "ambience": "sunny seaside tropics"
+      },
+      "F": 1.761,
+      "z_coherence": 2.302,
+      "z_unavailability": 1.219,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Momoiro Closet",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Danganronpa S: Ultimate Summer Camp",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Sakura Beach",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Pugstorm",
+        "Psyop",
+        "Unison Shift: Blossom"
+      ]
+    },
+    {
+      "rank": 28,
+      "atoms": {
+        "genre": "Character Action Game",
+        "mechanic": "Automation",
+        "premise": "journey through the afterlife",
+        "mood": "exhilarating speed rush",
+        "ambience": "upbeat pop soundtrack"
+      },
+      "F": 1.759,
+      "z_coherence": 1.04,
+      "z_unavailability": 2.479,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Skater 2D",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Impossible Stunts",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Evasion from Hell",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "Fleon Games",
+        "Osaris Games",
+        "Sandbox Network"
+      ]
+    },
+    {
+      "rank": 29,
+      "atoms": {
+        "genre": "Immersive Sim",
+        "mechanic": "Real-Time with Pause",
+        "premise": "ruling an empire's court",
+        "mood": "exhilarating speed rush",
+        "ambience": "upbeat pop soundtrack"
+      },
+      "F": 1.755,
+      "z_coherence": 1.062,
+      "z_unavailability": 2.447,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Car Tuning Simulator",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Skater 2D",
+          "shared_atoms": 2
+        },
+        {
+          "name": "Romance of the Three Kingdoms VII with Power Up Kit",
+          "shared_atoms": 2
+        }
+      ],
+      "nearest_developers": [
+        "HFRK.",
+        "Paradox Development Studio",
+        "Northway Games"
+      ]
+    },
+    {
+      "rank": 30,
+      "atoms": {
+        "genre": "Political Sim",
+        "mechanic": "Archery",
+        "premise": "covert ops behind enemy lines",
+        "mood": "investigative mystery suspense",
+        "ambience": "anime visual novel art"
+      },
+      "F": 1.753,
+      "z_coherence": 1.714,
+      "z_unavailability": 1.791,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Grisaia Phantom Trigger Vol.6",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Orwell: Keeping an Eye On You",
+          "shared_atoms": 3
+        },
+        {
+          "name": "Grisaia Phantom Trigger Vol.4",
+          "shared_atoms": 3
+        }
+      ],
+      "nearest_developers": [
+        "Osmotic Studios",
+        "FibreTigre",
+        "Mi-Clos Studio"
+      ]
+    }
+  ]
+}

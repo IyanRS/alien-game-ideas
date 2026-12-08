@@ -185,8 +185,28 @@ reports, for each facet, how often the sampled atom survives in its pitch and wh
 | mood | 59% | bittersweet melancholy (26), tense strategic pressure (25) |
 | ambience | 87% | eerie unsettling soundscape (26), storybook watercolor (16) |
 
-`decode.py`'s prompt now makes the atoms the whole spine and names these defaults to avoid. The prompt change
-has **not been re-measured yet**: re-decode some ideas and rerun `coverage.py --ideas` to check it.
+`decode.py`'s prompt now makes the atoms the whole spine and names these defaults to avoid.
+
+**Measured on the first 30 ideas, old prompt vs new** (`pitches_llm5_prompt2.md`,
+`coverage_drift_before.json`, `coverage_drift_after.json`):
+
+| | old prompt | new prompt |
+|---|---|---|
+| sampled premise kept | 93% | 97% |
+| sampled mood kept | 50% | **77%** |
+| sampled ambience kept | 87% | **100%** |
+| "survivors rebuilding" added unasked | 5 | 1 |
+| "bittersweet melancholy" added unasked | 5 | 1 |
+| "lone fighter versus hordes" added unasked | 8 | 6 |
+| "eerie soundscape" added unasked | 3 | 4 |
+| text diversity (Vendi, 30 pitches) | 29.0 | 29.2 |
+
+Pitches now keep the sampled mood and look much more often. Two of the named defaults mostly went away. The
+other two didn't: several sampled genres (Musou, beat 'em up) invite "lone fighter versus hordes" anyway. At
+30 pitches, differences of one or two are noise.
+
+The tagger fills nearly every facet slot on a rich pitch (about 22–23 atoms per pitch), so "atoms added" mostly
+reflects the tagger, not drift. "Sampled atom kept" is the reliable measure.
 
 **Soft reuse limit.** A hard cap throws away strong ideas: it fills an atom's 3 slots early, then has to skip
 better candidates later. `select_diverse` now subtracts `--reuse-penalty` (default 0.1) per earlier use of

@@ -1,0 +1,269 @@
+{
+ "n": 30,
+ "facets": {
+  "premise": {
+   "vocab_size": 60,
+   "pitches_llm5_prompt2.md": {
+    "distinct": 49,
+    "effective": 43.2,
+    "top3_share": 0.14,
+    "top": [
+     [
+      "lone fighter versus hordes",
+      6
+     ],
+     [
+      "gang war for the city",
+      4
+     ],
+     [
+      "searching for missing family",
+      4
+     ],
+     [
+      "warlords unifying a divided land",
+      3
+     ],
+     [
+      "hunting a legendary beast",
+      3
+     ]
+    ]
+   }
+  },
+  "conflict": {
+   "vocab_size": 58,
+   "pitches_llm5_prompt2.md": {
+    "distinct": 42,
+    "effective": 34.6,
+    "top3_share": 0.17,
+    "top": [
+     [
+      "race against the clock",
+      7
+     ],
+     [
+      "factions vying for control",
+      6
+     ],
+     [
+      "ai opponents head to head",
+      6
+     ],
+     [
+      "rival players online",
+      6
+     ],
+     [
+      "nations in total war",
+      5
+     ]
+    ]
+   }
+  },
+  "theme": {
+   "vocab_size": 59,
+   "pitches_llm5_prompt2.md": {
+    "distinct": 44,
+    "effective": 36.4,
+    "top3_share": 0.17,
+    "top": [
+     [
+      "cost of war",
+      7
+     ],
+     [
+      "hard choices and consequences",
+      7
+     ],
+     [
+      "growth through progression",
+      7
+     ],
+     [
+      "competition and rivalry",
+      6
+     ],
+     [
+      "mastery through practice",
+      6
+     ]
+    ]
+   }
+  },
+  "protagonist": {
+   "vocab_size": 59,
+   "pitches_llm5_prompt2.md": {
+    "distinct": 33,
+    "effective": 27.4,
+    "top3_share": 0.25,
+    "top": [
+     [
+      "assembled adventuring party",
+      7
+     ],
+     [
+      "customizable class-based hero",
+      5
+     ],
+     [
+      "small animal hero",
+      4
+     ],
+     [
+      "hands-on squad leader",
+      3
+     ],
+     [
+      "aspiring sports competitor",
+      3
+     ]
+    ]
+   }
+  },
+  "place": {
+   "vocab_size": 68,
+   "pitches_llm5_prompt2.md": {
+    "distinct": 36,
+    "effective": 30.8,
+    "top3_share": 0.19,
+    "top": [
+     [
+      "open war battlefield",
+      6
+     ],
+     [
+      "besieged castle or city",
+      6
+     ],
+     [
+      "medieval village and town",
+      4
+     ],
+     [
+      "remote island",
+      4
+     ],
+     [
+      "floor-by-floor tower",
+      4
+     ]
+    ]
+   }
+  },
+  "mood": {
+   "vocab_size": 54,
+   "pitches_llm5_prompt2.md": {
+    "distinct": 38,
+    "effective": 29.4,
+    "top3_share": 0.22,
+    "top": [
+     [
+      "playful lighthearted fun",
+      10
+     ],
+     [
+      "frantic urgent rush",
+      7
+     ],
+     [
+      "tense strategic pressure",
+      7
+     ],
+     [
+      "grim desperate determination",
+      7
+     ],
+     [
+      "heavy moral weight",
+      6
+     ]
+    ]
+   }
+  },
+  "ambience": {
+   "vocab_size": 60,
+   "pitches_llm5_prompt2.md": {
+    "distinct": 41,
+    "effective": 33.1,
+    "top3_share": 0.19,
+    "top": [
+     [
+      "storybook watercolor illustration",
+      7
+     ],
+     [
+      "bright cartoony colors",
+      7
+     ],
+     [
+      "bright anime style",
+      6
+     ],
+     [
+      "upbeat pop soundtrack",
+      6
+     ],
+     [
+      "historical print aesthetic",
+      5
+     ]
+    ]
+   }
+  }
+ },
+ "drift_n": 30,
+ "drift": {
+  "premise": {
+   "kept": 0.97,
+   "added": [
+    [
+     "lone fighter versus hordes",
+     6
+    ],
+    [
+     "gang war for the city",
+     4
+    ],
+    [
+     "searching for missing family",
+     4
+    ]
+   ]
+  },
+  "mood": {
+   "kept": 0.77,
+   "added": [
+    [
+     "frantic urgent rush",
+     7
+    ],
+    [
+     "tense strategic pressure",
+     7
+    ],
+    [
+     "grim desperate determination",
+     7
+    ]
+   ]
+  },
+  "ambience": {
+   "kept": 1.0,
+   "added": [
+    [
+     "storybook watercolor illustration",
+     6
+    ],
+    [
+     "historical print aesthetic",
+     5
+    ],
+    [
+     "thunderous war battlefield",
+     5
+    ]
+   ]
+  }
+ }
+}

@@ -77,10 +77,12 @@ def main():
     if args.ideas:
         ideas = json.loads(Path(args.ideas).read_text(encoding="utf-8"))["ideas"]
         t0 = tags[args.files[0]]
-        if len(ideas) != len(t0):
+        if len(ideas) != len(t0):   # decode.py keeps rank order, so pitches pair with ideas only if none were skipped
             raise SystemExit(f"{args.ideas} has {len(ideas)} ideas but {args.files[0]} has {len(t0)} pitches")
+        ideas, t0 = ideas[:n], t0[:n]
+        report["drift_n"] = n
         report["drift"] = {}
-        print(f"\ndecoder drift in {args.files[0]}: sampled atom kept / atoms most often added on its own")
+        print(f"\ndecoder drift in the first {n} of {args.files[0]}: sampled atom kept / atoms most often added on its own")
         for facet in vocab:
             pairs = [(i["atoms"][facet], t.get(facet, [])) for i, t in zip(ideas, t0) if facet in i["atoms"]]
             if not pairs:
