@@ -25,12 +25,14 @@ Predictors:
   llm+llm-form the average of llm and llm-form
   full         the model that saw the atoms (upper bound)
 
-Embeddings and chat answers come from a local OpenAI-compatible server (LM Studio by default) and are cached.
+Embeddings come from a local OpenAI-compatible server (LM Studio by default); chat answers from the same server,
+or from the Claude API for a model named claude-*. Both are cached.
 
     python bridge.py
     python bridge.py --text name        # embed atom names only, without their definitions
     python bridge.py --drop-near 5      # also hide each atom's 5 closest siblings (closer to an outside atom)
     python bridge.py --llm qwen3.5-9b   # add the language-model bridge (one call per hidden atom, cached)
+    python bridge.py --llm claude-haiku-5-5  # the same through the Claude API (`ant auth login` first)
 """
 
 import argparse
@@ -119,12 +121,65 @@ _pick_lock = threading.Lock()
 
 
 class Picker:
-    """Asks a local chat model which visible atoms a new atom would play like. Answers are cached on disk."""
+    """Asks a chat model which options fit a new atom. Answers are cached on disk.
 
-    def __init__(self, url, model, n=5, workers=4):
-        self.url, self.model, self.n, self.workers = url, model, n, workers
+    A model whose name starts with "claude-" goes to the Claude API through the anthropic SDK (credentials from
+    `ant auth login` or ANTHROPIC_API_KEY); any other name goes to the local OpenAI-compatible server at url."""
+
+    def __init__(self, url, model, n=5, workers=4, effort="medium"):
+        self.url, self.model, self.n, self.workers, self.effort = url, model, n, workers, effort
         self.cache = json.loads(PICK_CACHE.read_text(encoding="utf-8")) if PICK_CACHE.exists() else {}
         self.calls = 0
+        self.usage = {"input": 0, "output": 0}
+        self.client = None
+        if model.startswith("claude-"):
+            import anthropic
+            self.client = anthropic.Anthropic()
+            try:
+                self.client.models.retrieve(model)      # fail fast on missing credentials or a wrong model id
+            except anthropic.AuthenticationError:
+                raise SystemExit("No Claude API credentials. Run `ant auth login` or set ANTHROPIC_API_KEY.")
+            self.workers = max(workers, 8)
+
+    def _schema(self):
+        return {"type": "object", "required": ["picks"], "additionalProperties": False,
+                "properties": {"picks": {"type": "array", "items": {"type": "integer"}}}}
+
+    def _ask_claude(self, prompt):
+        """-> the JSON text, or None if the request was declined (not cached, so a rerun asks again)."""
+        import anthropic
+        req = dict(model=self.model, max_tokens=16000,
+                   output_config={"effort": self.effort, "format": {"type": "json_schema", "schema": self._schema()}},
+                   messages=[{"role": "user", "content": prompt}])
+        try:
+            if "haiku" in self.model:      # Haiku has no server-side fallback; a refusal just leaves no picks
+                resp = self.client.messages.create(**req)
+            else:   # if the model declines on a safety classifier, let the API rerun the request on a suitable model
+                resp = self.client.beta.messages.create(**req, betas=["server-side-fallback-2026-07-01"],
+                                                        fallbacks="default")
+        except anthropic.APIStatusError as e:
+            raise RuntimeError(f"{e.status_code} from the Claude API: {e.message}") from e
+        with _pick_lock:
+            self.usage["input"] += resp.usage.input_tokens
+            self.usage["output"] += resp.usage.output_tokens
+        if resp.stop_reason == "refusal":
+            return None
+        return "".join(b.text for b in resp.content if b.type == "text")
+
+    def _ask_local(self, prompt):
+        for attempt in range(3):      # LM Studio occasionally answers 400 to a request it accepts on retry
+            r = requests.post(self.url, timeout=600, json={
+                "model": self.model, "temperature": 0, "max_tokens": 200, "reasoning_effort": "none",
+                "messages": [{"role": "user", "content": prompt}],
+                "response_format": {"type": "json_schema", "json_schema": {"name": "picks", "strict": True, "schema": {
+                    **self._schema(), "properties": {"picks": {"type": "array", "items": {"type": "integer"},
+                                                               "maxItems": self.n}}}}},
+            })
+            if r.status_code == 200:
+                break
+        if r.status_code != 200:
+            raise RuntimeError(f"{r.status_code} from {self.url}: {r.text[:500]}")
+        return r.json()["choices"][0]["message"].get("content") or ""
 
     def pick(self, facet, target, options, template=PICK_PROMPT):
         """-> indices into options."""
@@ -132,19 +187,9 @@ class Picker:
                                  options="\n".join(f"{i}. {o}" for i, o in enumerate(options, 1)))
         key = hashlib.sha1(f"{self.model}|{prompt}".encode()).hexdigest()
         if key not in self.cache:
-            for attempt in range(3):      # LM Studio occasionally answers 400 to a request it accepts on retry
-                r = requests.post(self.url, timeout=600, json={
-                    "model": self.model, "temperature": 0, "max_tokens": 200, "reasoning_effort": "none",
-                    "messages": [{"role": "user", "content": prompt}],
-                    "response_format": {"type": "json_schema", "json_schema": {"name": "picks", "strict": True, "schema": {
-                        "type": "object", "required": ["picks"], "additionalProperties": False,
-                        "properties": {"picks": {"type": "array", "items": {"type": "integer"}, "maxItems": self.n}}}}},
-                })
-                if r.status_code == 200:
-                    break
-            if r.status_code != 200:
-                raise RuntimeError(f"{r.status_code} from {self.url}: {r.text[:500]}")
-            text = r.json()["choices"][0]["message"].get("content") or ""
+            text = self._ask_claude(prompt) if self.client else self._ask_local(prompt)
+            if text is None:
+                return []
             with _pick_lock:
                 self.cache[key] = text
                 self.calls += 1
@@ -199,12 +244,15 @@ def main():
     ap.add_argument("--alpha", type=float, default=1.0)
     ap.add_argument("--drop-near", type=int, default=0,
                     help="hide each hidden atom's n most similar visible atoms from the predictor too")
-    ap.add_argument("--llm", default=None, help="chat model for the language-model bridge, e.g. qwen3.5-9b")
+    ap.add_argument("--llm", default=None,
+                    help="chat model for the language-model bridge: a local one (qwen3.5-9b) or claude-haiku-5-5")
+    ap.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"],
+                    help="effort for a Claude --llm")
     ap.add_argument("--chat-url", default="http://localhost:1234/v1/chat/completions")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--out", default="bridge.json")
     args = ap.parse_args()
-    picker = Picker(args.chat_url, args.llm) if args.llm else None
+    picker = Picker(args.chat_url, args.llm, effort=args.effort) if args.llm else None
 
     corpus = get_corpus("llm")
     V = len(corpus.vocab)
@@ -404,6 +452,10 @@ def main():
             print(f"         genres/mechanics: " + "; ".join(report["outside_examples"][-1]["llm_form_picks"]))
     if picker:
         picker.save()
+        if picker.client:
+            report["claude_usage"] = {**picker.usage, "new_calls": picker.calls, "effort": args.effort}
+            print(f"\nClaude: {picker.calls} new calls, {picker.usage['input']:,} input and "
+                  f"{picker.usage['output']:,} output tokens")
     Path(args.out).write_text(json.dumps(report, indent=2))
 
 

@@ -445,6 +445,11 @@ it into play. At about 40% of the signal in the hard setting, a 9B model still i
 The next step is a stronger picker (Claude) on the same harness. The 74th-percentile check is a cheap first
 read on any new picker, before the full run.
 
+`--llm claude-haiku-5-5` (or any `claude-*` model) runs both pickers through the Claude API (`ant auth login` or `ANTHROPIC_API_KEY`
+first; `--effort` sets thinking depth, default medium). Answers go into the same cache under the model's
+name, and the run reports the tokens it used. A run with no siblings hidden is about 830 calls of 1–2k
+input tokens each. The drop-3 and drop-8 runs reuse the genre/mechanic picks and add about 420 calls each.
+
 The embedding cache (`data/llm/atom_embeddings.json`, ~20 MB) is not committed; LM Studio rebuilds it in
 under a minute.
 
