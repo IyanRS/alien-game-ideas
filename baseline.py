@@ -24,12 +24,13 @@ SYSTEM_BASE = ("You are a senior game designer. Pitch original video game ideas 
 
 
 def ask(client, user, effort):
-    resp = client.beta.messages.create(
+    with client.beta.messages.stream(   # long outputs (15 pitches) need streaming
         model=MODEL, max_tokens=32000, system=SYSTEM_BASE,
         output_config={"effort": effort},
         betas=["server-side-fallback-2026-07-01"], fallbacks="default",
         messages=[{"role": "user", "content": user}],
-    )
+    ) as stream:
+        resp = stream.get_final_message()
     if resp.stop_reason == "refusal":
         return ""
     return "".join(b.text for b in resp.content if b.type == "text").strip()

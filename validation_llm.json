@@ -1,0 +1,83 @@
+{
+  "atoms": "llm",
+  "facets": [
+    "genre",
+    "mechanic",
+    "place",
+    "premise",
+    "theme",
+    "mood",
+    "ambience"
+  ],
+  "cutoff": "2023-01-01",
+  "train_games": 3996,
+  "test_games": 1012,
+  "auc_real_vs_random": 0.986,
+  "auc_real_vs_one_swapped": 0.714,
+  "targets": 6537,
+  "unseen_triples": 18754966,
+  "beta0_all_unseen": {
+    "top_fraction": 0.01,
+    "recall": 0.3092,
+    "lift_over_chance": 30.92
+  },
+  "beta_sweep_sample": {
+    "sample": 300000,
+    "targets_in_sample": 105,
+    "rows": [
+      {
+        "beta": 0.0,
+        "recall": 0.3714,
+        "lift": 37.14,
+        "mean_zU_of_top": -1.1
+      },
+      {
+        "beta": 0.2,
+        "recall": 0.2857,
+        "lift": 28.57,
+        "mean_zU_of_top": -0.66
+      },
+      {
+        "beta": 0.4,
+        "recall": 0.181,
+        "lift": 18.1,
+        "mean_zU_of_top": 0.09
+      },
+      {
+        "beta": 0.5,
+        "recall": 0.1238,
+        "lift": 12.38,
+        "mean_zU_of_top": 0.74
+      },
+      {
+        "beta": 0.6,
+        "recall": 0.0381,
+        "lift": 3.81,
+        "mean_zU_of_top": 1.55
+      },
+      {
+        "beta": 0.7,
+        "recall": 0.0095,
+        "lift": 0.95,
+        "mean_zU_of_top": 2.05
+      }
+    ]
+  },
+  "top_recovered_examples": [
+    "Real Time Tactics + Turn-Based Strategy + Wargame",
+    "Top-Down Shooter + arcade bullet spectacle + defending home from invasion",
+    "Stealth + Survival Horror + tense survival pressure",
+    "Hidden Object + fear of the unknown + sanity and unreal perception",
+    "cursed village disappearances + fear of the unknown + sanity and unreal perception",
+    "RTS + Tactical RPG + Turn-Based Strategy",
+    "Clicker + cute pixel world + cozy escape and relaxation",
+    "Turn-Based Combat + east asian mythic + warlords unifying a divided land",
+    "psychological paranoia + dark menacing forest + cursed village disappearances",
+    "Real Time Tactics + Turn-Based Strategy + defending earth from alien invasion",
+    "Investigation + dim claustrophobic corridors + haunted house investigation",
+    "Investigation + Survival Horror + mounting dread",
+    "Real Time Tactics + Turn-Based Tactics + Wargame",
+    "Card Game + Rogue-like + Turn-Based Tactics",
+    "Action-Adventure + dark fantasy gloom + fate versus free will"
+  ]
+}

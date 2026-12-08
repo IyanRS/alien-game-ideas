@@ -96,14 +96,40 @@ python blind.py pitches_llm_beta0.5.md pitches_baseline_independent.md --n 15
 writes `blind_review.md`: the pitches shuffled, sources hidden, with a rating line under each. Rate them, then
 run `python blind.py --score blind_review.md`.
 
+### Trial results (5,008 games, December 2026)
+
+Tagging gave about 2 atoms per facet per game from a 418-atom vocabulary, across 793 atoms once Steam tags
+are included.
+
+**Validation** (`validation_llm.json`, train before 2023, test 2023 on):
+- Coherence AUC is 0.986 vs random sets and 0.714 vs one atom swapped.
+- The top 1% of unseen combinations holds **31×** chance of the future triples. Steam tags on 44k games gave 21×.
+- The β trade-off has the same shape as with tags. Lift is 37× at β=0, 12× at β=0.5, and about 1× at β=0.7.
+
+**Diversity**, 15 pitches each (`blind.py`):
+
+| source | Vendi | near-dup | mean cos |
+|---|---|---|---|
+| this sampler (`pitches_llm_beta0.5.md`) | 14.7 | 0% | 0.052 |
+| plain Opus, 15 independent calls | 13.6 | 13% | 0.115 |
+| plain Opus, one call asking for 15 | 14.8 | 0% | 0.044 |
+
+Independent calls mode-collapse: 6 of 15 were titled "Plain Hunt" and most were about bell-ringing.
+Asking for 15 at once is as lexically diverse as the sampler, so text diversity can't tell them apart.
+They differ in kind:
+- The single call settles into one house style (quiet rural craft: "Furrow", "Glean", "Sower").
+- The sampler covers genre space (fighters, musou, mahjong, battle royale, tactics). Each idea can be traced
+  to the games and developers nearest to it.
+
+The blind ratings in `blind_review.md` are the comparison that matters. They are not done yet.
+
 ## Known limitations
 
-- **Steam tags are thin for story and ambience.** "Mystery" or "Atmospheric" are coarse. The next step is the paper's
-  own: have Claude extract richer atoms (story premise, themes, mood, art direction) from each game's
-  description and cluster them.
+- **Seven-atom sets are sparse on a 5k-game trial.** Story-atom ideas reach only z(C) of about +1 to +2.7, and
+  the nearest real games share just 2–3 of the 7 atoms. Some combinations are noise that Opus has to rescue.
+  Tagging all 44k games would cost about $25–40 at batch prices. Sampling 4–5 facets instead of 7 also helps.
 - **The coherence model is pairwise.** It can't learn three-way interactions; a small set transformer as in the
   paper would.
 - **Availability is limited to Steam developers** with ≥ 3 qualifying games (3.5k). Individual designer credits
   (MobyGames) would be a better repertoire.
 - **Tags measure co-occurrence, not fun.** Treat the output as prompts for a designer, not a green light.
-- `decode.py`'s live API path has not been run here (no credentials in this session); `--dry-run` has.

@@ -166,7 +166,7 @@ class Coherence:
         prior = (V[:, top] * w[top]) @ V[:, top].T if rank else np.zeros_like(pmi)
         self.P = (trust * pmi + (1 - trust) * prior).astype(np.float32)
         np.fill_diagonal(self.P, 0.0)
-        self.logp = np.log(n / N).astype(np.float32)
+        self.logp = np.log((n + 0.5) / (N + 1.0)).astype(np.float32)
         self.w_min, self.w_freq = w_min, w_freq
 
     def score(self, S):
@@ -194,7 +194,7 @@ class Availability:
                 by_dev.setdefault(d, []).append(g)
         self.dev_names = [d for d, gs in by_dev.items() if len(gs) >= min_games]
         X = corpus.X.astype(np.float32)
-        p = X.mean(0)
+        p = (X.sum(0) + 0.5) / (len(X) + 1.0)   # smoothed: an atom absent from this subset must not give log(0)
         L = np.empty((len(self.dev_names), X.shape[1]), dtype=np.float32)
         for r, d in enumerate(self.dev_names):
             gs = by_dev[d]
