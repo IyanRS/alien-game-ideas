@@ -254,21 +254,26 @@ class Scorer:
         return F, zc, zu
 
 
-def random_faceted_sets(corpus, facets, n, rng, for_ideas=False):
+def random_faceted_sets(corpus, facets, n, rng, for_ideas=False, fixed=None):
+    """fixed: {slot: atom id} kept in every set (anchored sampling)."""
+    fixed = fixed or {}
     groups = [corpus.atoms_in(f, for_ideas) for f in facets]
-    return np.stack([rng.choice(g, n) for g in groups], axis=1)
+    return np.stack([np.full(n, fixed[s]) if s in fixed else rng.choice(g, n) for s, g in enumerate(groups)], axis=1)
 
 
-def local_search(scorer: Scorer, corpus, facets, n_seeds=600, sweeps=4, temp=0.6, seed=0):
+def local_search(scorer: Scorer, corpus, facets, n_seeds=600, sweeps=4, temp=0.6, seed=0, fixed=None):
     """Start from random faceted sets; for each facet in turn, try every atom of
     that facet in its slot. Early sweeps sample from a softmax over F (keeps
-    diversity), the last sweep is greedy."""
+    diversity), the last sweep is greedy. Slots in `fixed` ({slot: atom id}) never change."""
+    fixed = fixed or {}
     rng = np.random.default_rng(seed)
     groups = [corpus.atoms_in(f, for_ideas=True) for f in facets]
-    S = random_faceted_sets(corpus, facets, n_seeds, rng, for_ideas=True)
+    S = random_faceted_sets(corpus, facets, n_seeds, rng, for_ideas=True, fixed=fixed)
     for sweep in range(sweeps):
         greedy = sweep == sweeps - 1
         for slot in rng.permutation(len(facets)):
+            if slot in fixed:
+                continue
             g = groups[slot]
             for b in range(n_seeds):
                 cand = np.repeat(S[b:b + 1], len(g), axis=0)
@@ -310,10 +315,31 @@ def select_diverse(S, F, k=30, max_shared=2, reuse_penalty=0.1, max_atom_uses=6)
     return chosen, reserve
 
 
-def nearest_games(corpus, atoms, n=3):
-    overlap = corpus.X[:, atoms].sum(1)
-    top = np.argsort(-overlap, kind="stable")[:n]
-    return [(corpus.names[g], int(overlap[g])) for g in top]
+def nearest_game_ids(corpus, atoms, n=3, tiebreak=None):
+    """Indices of the games sharing the most atoms; ties go to the higher `tiebreak` (e.g. review count)."""
+    overlap = corpus.X[:, atoms].sum(1).astype(np.float64)
+    if tiebreak is not None:
+        t = np.log1p(np.asarray(tiebreak, dtype=np.float64))
+        overlap = overlap + 0.5 * t / (t.max() + 1e-9)
+    return np.argsort(-overlap, kind="stable")[:n]
+
+
+def nearest_games(corpus, atoms, n=3, tiebreak=None):
+    return [(corpus.names[g], int(corpus.X[g, atoms].sum())) for g in nearest_game_ids(corpus, atoms, n, tiebreak)]
+
+
+def find_atom(corpus, name):
+    """Atom id from a name: exact (case-insensitive) match first, then a unique substring match."""
+    low = [v.lower() for v in corpus.vocab]
+    q = name.lower().strip()
+    if q in low:
+        return low.index(q)
+    hits = [i for i, v in enumerate(low) if q in v]
+    if len(hits) == 1:
+        return hits[0]
+    if not hits:
+        raise SystemExit(f"No atom matches {name!r}. Facet lists are in facets.py and data/llm/vocab.json.")
+    raise SystemExit(f"{name!r} matches several atoms: " + "; ".join(f"{corpus.vocab[i]} ({corpus.facet_of[i]})" for i in hits[:15]))
 
 
 def exact_matches(corpus, atoms):
@@ -322,5 +348,5 @@ def exact_matches(corpus, atoms):
 
 __all__ = [
     "Corpus", "load_corpus", "load_llm_corpus", "get_corpus", "Coherence", "Availability", "Scorer", "random_faceted_sets",
-    "local_search", "select_diverse", "nearest_games", "exact_matches", "DEFAULT_IDEA_FACETS",
+    "local_search", "select_diverse", "nearest_games", "nearest_game_ids", "find_atom", "exact_matches", "DEFAULT_IDEA_FACETS",
 ]

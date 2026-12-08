@@ -1,0 +1,7333 @@
+{
+  "beta": 0.4,
+  "atoms": "tags",
+  "facets": [
+    "genre",
+    "mechanic",
+    "setting",
+    "narrative",
+    "tone",
+    "aesthetic"
+  ],
+  "anchors": [
+    "Roguelike Deckbuilder"
+  ],
+  "anchor_market": {
+    "atoms": [
+      "Roguelike Deckbuilder"
+    ],
+    "games_all_time": 443,
+    "games_recent": 240,
+    "trend": 2.31,
+    "recent": {
+      "games": 240,
+      "median_reviews": 53,
+      "hit_rate": 0.092,
+      "flop_rate": 0.204,
+      "median_gross_usd": 9588,
+      "still_played": 0.537
+    },
+    "top_recent": [
+      {
+        "name": "Balatro",
+        "year": 2024,
+        "reviews": 153566
+      },
+      {
+        "name": "Backpack Battles",
+        "year": 2025,
+        "reviews": 14780
+      },
+      {
+        "name": "Chrono Ark",
+        "year": 2024,
+        "reviews": 12267
+      }
+    ]
+  },
+  "reuse_penalty": 0.1,
+  "ideas": [
+    {
+      "rank": 1,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Character Customization",
+        "setting": "Pirates",
+        "narrative": "Lore-Rich",
+        "tone": "Relaxing",
+        "aesthetic": "Anime"
+      },
+      "F": 2.095,
+      "z_coherence": 2.701,
+      "z_unavailability": 1.187,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Yohane the Parhelion - NUMAZU in the MIRAGE -",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 523,
+          "positive": 0.92,
+          "price": 8.99,
+          "gross_usd": 141053,
+          "peak_ccu": 3
+        },
+        {
+          "name": "Sunset Routes",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 495,
+          "positive": 0.96,
+          "price": 0.99,
+          "gross_usd": 14701,
+          "peak_ccu": 3
+        },
+        {
+          "name": "White Night Dream",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 237,
+          "positive": 0.89,
+          "price": 0.99,
+          "gross_usd": 7038,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Yamafuda! 2nd station",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 227,
+          "positive": 0.97,
+          "price": 6.49,
+          "gross_usd": 44196,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Takara Cards",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 117,
+          "positive": 0.87,
+          "price": 5.99,
+          "gross_usd": 21024,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "KDream",
+        "Planescape Game Studio",
+        "Renka"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Character Customization",
+          "games": 13,
+          "recent": 6,
+          "recent_hits": 0,
+          "recent_median_reviews": 41
+        },
+        {
+          "atom": "Pirates",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 62
+        },
+        {
+          "atom": "Lore-Rich",
+          "games": 10,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 486
+        },
+        {
+          "atom": "Relaxing",
+          "games": 39,
+          "recent": 27,
+          "recent_hits": 1,
+          "recent_median_reviews": 21
+        },
+        {
+          "atom": "Anime",
+          "games": 52,
+          "recent": 28,
+          "recent_hits": 3,
+          "recent_median_reviews": 113
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Underground",
+        "setting": "Western",
+        "narrative": "Villain Protagonist",
+        "tone": "Difficult",
+        "aesthetic": "Ambient"
+      },
+      "F": 2.083,
+      "z_coherence": 1.874,
+      "z_unavailability": 2.397,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Sweep",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 20,
+          "positive": 0.8,
+          "price": 3.49,
+          "gross_usd": 2094,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Slay the Spire",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 182277,
+          "positive": 0.98,
+          "price": 2.49,
+          "gross_usd": 13616091,
+          "peak_ccu": 15038
+        },
+        {
+          "name": "Balatro",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "Monster Train",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 21868,
+          "positive": 0.96,
+          "price": 7.49,
+          "gross_usd": 4913739,
+          "peak_ccu": 595
+        },
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        }
+      ],
+      "nearest_developers": [
+        "Megapop",
+        "Pinokl Games",
+        "Finite Reflection Studios"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Underground",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 20
+        },
+        {
+          "atom": "Western",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 5
+        },
+        {
+          "atom": "Villain Protagonist",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 6
+        },
+        {
+          "atom": "Difficult",
+          "games": 102,
+          "recent": 52,
+          "recent_hits": 10,
+          "recent_median_reviews": 70
+        },
+        {
+          "atom": "Ambient",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Typing",
+        "setting": "Snow",
+        "narrative": "Faith",
+        "tone": "Cute",
+        "aesthetic": "Hand-drawn"
+      },
+      "F": 2.047,
+      "z_coherence": 2.412,
+      "z_unavailability": 1.5,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Backpack Battles",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 14780,
+          "positive": 0.91,
+          "price": 11.99,
+          "gross_usd": 5316366,
+          "peak_ccu": 1806
+        },
+        {
+          "name": "Touhou: Lost Branch of Legend",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 1650,
+          "positive": 0.93,
+          "price": 23.99,
+          "gross_usd": 1187505,
+          "peak_ccu": 94
+        },
+        {
+          "name": "Ruff Ghanor",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 747,
+          "positive": 0.91,
+          "price": 19.99,
+          "gross_usd": 447975,
+          "peak_ccu": 2
+        },
+        {
+          "name": "我的人生",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 418,
+          "positive": 0.63,
+          "price": 5.59,
+          "gross_usd": 70098,
+          "peak_ccu": 9
+        },
+        {
+          "name": "Monster Battles",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 210,
+          "positive": 0.77,
+          "price": 8.99,
+          "gross_usd": 56637,
+          "peak_ccu": 311
+        }
+      ],
+      "nearest_developers": [
+        "Gray Boss",
+        "Baba Yaga Games",
+        "LEAP Game Studios"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Typing",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 94
+        },
+        {
+          "atom": "Snow",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Faith",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 747
+        },
+        {
+          "atom": "Cute",
+          "games": 68,
+          "recent": 40,
+          "recent_hits": 5,
+          "recent_median_reviews": 48
+        },
+        {
+          "atom": "Hand-drawn",
+          "games": 48,
+          "recent": 26,
+          "recent_hits": 2,
+          "recent_median_reviews": 75
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Bullet Time",
+        "setting": "Superhero",
+        "narrative": "Female Protagonist",
+        "tone": "Dark",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 2.038,
+      "z_coherence": 2.629,
+      "z_unavailability": 1.152,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Alina of the Arena",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 3722,
+          "positive": 0.91,
+          "price": 8.24,
+          "gross_usd": 920078,
+          "peak_ccu": 64
+        },
+        {
+          "name": "White Night Dream",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 237,
+          "positive": 0.89,
+          "price": 0.99,
+          "gross_usd": 7038,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Trust Your Gut",
+          "shared_atoms": 3,
+          "year": 2026,
+          "reviews": 190,
+          "positive": 0.94,
+          "price": 7.99,
+          "gross_usd": 45543,
+          "peak_ccu": 0
+        },
+        {
+          "name": "ダンジョンアーティファクト",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 135,
+          "positive": 0.95,
+          "price": 9.99,
+          "gross_usd": 40459,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Metal Queen Dungeon",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 31,
+          "positive": 0.87,
+          "price": 3.99,
+          "gross_usd": 3710,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Mixed Realms Pte Ltd",
+        "Succubella Games",
+        "Vona Soft"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Bullet Time",
+          "games": 2,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Superhero",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 4
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Dark",
+          "games": 22,
+          "recent": 10,
+          "recent_hits": 1,
+          "recent_median_reviews": 170
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Mining",
+        "setting": "Magic",
+        "narrative": "Nonlinear",
+        "tone": "Wholesome",
+        "aesthetic": "Minimalist"
+      },
+      "F": 2.036,
+      "z_coherence": 2.473,
+      "z_unavailability": 1.381,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Bowerwhelm",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 25,
+          "positive": 0.72,
+          "price": 1.99,
+          "gross_usd": 1492,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Alchemia: Creatio Ex Nihilo",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 23,
+          "positive": 0.91,
+          "price": 13.99,
+          "gross_usd": 9653,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Monster Train",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 21868,
+          "positive": 0.96,
+          "price": 7.49,
+          "gross_usd": 4913739,
+          "peak_ccu": 595
+        },
+        {
+          "name": "Seraph's Last Stand",
+          "shared_atoms": 2,
+          "year": 2022,
+          "reviews": 4118,
+          "positive": 0.94,
+          "price": 0.99,
+          "gross_usd": 122304,
+          "peak_ccu": 22
+        },
+        {
+          "name": "Roguebook",
+          "shared_atoms": 2,
+          "year": 2021,
+          "reviews": 3856,
+          "positive": 0.84,
+          "price": 2.49,
+          "gross_usd": 288043,
+          "peak_ccu": 43
+        }
+      ],
+      "nearest_developers": [
+        "Nukearts Studio",
+        "Minicactus Games",
+        "Crystal Shard"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Mining",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 20
+        },
+        {
+          "atom": "Magic",
+          "games": 52,
+          "recent": 31,
+          "recent_hits": 3,
+          "recent_median_reviews": 51
+        },
+        {
+          "atom": "Nonlinear",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 23
+        },
+        {
+          "atom": "Wholesome",
+          "games": 4,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 27
+        },
+        {
+          "atom": "Minimalist",
+          "games": 30,
+          "recent": 18,
+          "recent_hits": 1,
+          "recent_median_reviews": 53
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Time Manipulation",
+        "setting": "Post-apocalyptic",
+        "narrative": "Transhumanism",
+        "tone": "Difficult",
+        "aesthetic": "Instrumental Music"
+      },
+      "F": 2.001,
+      "z_coherence": 1.854,
+      "z_unavailability": 2.222,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Slay the Spire",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 182277,
+          "positive": 0.98,
+          "price": 2.49,
+          "gross_usd": 13616091,
+          "peak_ccu": 15038
+        },
+        {
+          "name": "Balatro",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "Monster Train",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 21868,
+          "positive": 0.96,
+          "price": 7.49,
+          "gross_usd": 4913739,
+          "peak_ccu": 595
+        },
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "Across the Obelisk",
+          "shared_atoms": 2,
+          "year": 2022,
+          "reviews": 11866,
+          "positive": 0.82,
+          "price": 9.99,
+          "gross_usd": 3556240,
+          "peak_ccu": 531
+        }
+      ],
+      "nearest_developers": [
+        "SUPERHOT Team",
+        "Morningstar Game Studio",
+        "Smartmelon Games"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Manipulation",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 61
+        },
+        {
+          "atom": "Post-apocalyptic",
+          "games": 14,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 60
+        },
+        {
+          "atom": "Transhumanism",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Difficult",
+          "games": 102,
+          "recent": 52,
+          "recent_hits": 10,
+          "recent_median_reviews": 70
+        },
+        {
+          "atom": "Instrumental Music",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Logic",
+        "setting": "Werewolves",
+        "narrative": "Choices Matter",
+        "tone": "Immersive",
+        "aesthetic": "Comic Book"
+      },
+      "F": 1.835,
+      "z_coherence": 1.98,
+      "z_unavailability": 1.617,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Griftlands",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 13950,
+          "positive": 0.94,
+          "price": 6.79,
+          "gross_usd": 2841615,
+          "peak_ccu": 74
+        },
+        {
+          "name": "Super Algebrawl",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 169,
+          "positive": 0.92,
+          "price": 3.89,
+          "gross_usd": 19722,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Heat Death",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 65,
+          "positive": 0.97,
+          "price": 5.99,
+          "gross_usd": 11680,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Balatro",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "Monster Train",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 21868,
+          "positive": 0.96,
+          "price": 7.49,
+          "gross_usd": 4913739,
+          "peak_ccu": 595
+        }
+      ],
+      "nearest_developers": [
+        "Celeritas Games",
+        "Uruca Game Studio",
+        "Five Mind Creations"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Logic",
+          "games": 14,
+          "recent": 9,
+          "recent_hits": 0,
+          "recent_median_reviews": 15
+        },
+        {
+          "atom": "Werewolves",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Choices Matter",
+          "games": 78,
+          "recent": 46,
+          "recent_hits": 5,
+          "recent_median_reviews": 71
+        },
+        {
+          "atom": "Immersive",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Comic Book",
+          "games": 11,
+          "recent": 9,
+          "recent_hits": 2,
+          "recent_median_reviews": 51
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Turn-Based Combat",
+        "setting": "Lovecraftian",
+        "narrative": "Conspiracy",
+        "tone": "Epic",
+        "aesthetic": "Anime"
+      },
+      "F": 1.908,
+      "z_coherence": 2.407,
+      "z_unavailability": 1.161,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "StarVaders",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 1955,
+          "positive": 0.98,
+          "price": 18.74,
+          "gross_usd": 1099101,
+          "peak_ccu": 201
+        },
+        {
+          "name": "Anomaly Collapse",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 585,
+          "positive": 0.86,
+          "price": 14.59,
+          "gross_usd": 256054,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Theseus Protocol",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 370,
+          "positive": 0.7,
+          "price": 9.99,
+          "gross_usd": 110889,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Starless Abyss",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 232,
+          "positive": 0.87,
+          "price": 10.99,
+          "gross_usd": 76490,
+          "peak_ccu": 11
+        }
+      ],
+      "nearest_developers": [
+        "Matt Roszak",
+        "Octeto Studios",
+        "Zeboyd Digital Entertainment LLC"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Turn-Based Combat",
+          "games": 165,
+          "recent": 88,
+          "recent_hits": 10,
+          "recent_median_reviews": 51
+        },
+        {
+          "atom": "Lovecraftian",
+          "games": 10,
+          "recent": 5,
+          "recent_hits": 1,
+          "recent_median_reviews": 232
+        },
+        {
+          "atom": "Conspiracy",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Epic",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Anime",
+          "games": 52,
+          "recent": 28,
+          "recent_hits": 3,
+          "recent_median_reviews": 113
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Base-Building",
+        "setting": "Underwater",
+        "narrative": "Nonlinear",
+        "tone": "Wholesome",
+        "aesthetic": "Cartoony"
+      },
+      "F": 1.968,
+      "z_coherence": 2.274,
+      "z_unavailability": 1.51,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Nif Nif",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 35,
+          "positive": 0.94,
+          "price": 11.99,
+          "gross_usd": 12589,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Wildfrost",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 8176,
+          "positive": 0.82,
+          "price": 11.99,
+          "gross_usd": 2940907,
+          "peak_ccu": 114
+        },
+        {
+          "name": "Meme Mayhem",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 6064,
+          "positive": 0.8,
+          "price": 12.74,
+          "gross_usd": 2317660,
+          "peak_ccu": 225
+        },
+        {
+          "name": "Yao-Guai Hunter",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 1930,
+          "positive": 0.84,
+          "price": 12.74,
+          "gross_usd": 737646,
+          "peak_ccu": 55
+        },
+        {
+          "name": "Cardboard Town",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 1824,
+          "positive": 0.82,
+          "price": 3.99,
+          "gross_usd": 218332,
+          "peak_ccu": 12
+        }
+      ],
+      "nearest_developers": [
+        "9FingerGames",
+        "Nukearts Studio",
+        "EverCats"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Base-Building",
+          "games": 17,
+          "recent": 12,
+          "recent_hits": 1,
+          "recent_median_reviews": 234
+        },
+        {
+          "atom": "Underwater",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Nonlinear",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 23
+        },
+        {
+          "atom": "Wholesome",
+          "games": 4,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 27
+        },
+        {
+          "atom": "Cartoony",
+          "games": 37,
+          "recent": 25,
+          "recent_hits": 2,
+          "recent_median_reviews": 76
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Swordplay",
+        "setting": "Fantasy",
+        "narrative": "Satire",
+        "tone": "Funny",
+        "aesthetic": "Instrumental Music"
+      },
+      "F": 1.786,
+      "z_coherence": 1.839,
+      "z_unavailability": 1.707,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Guild of Dungeoneering Ultimate Edition",
+          "shared_atoms": 3,
+          "year": 2015,
+          "reviews": 2570,
+          "positive": 0.77,
+          "price": 9.99,
+          "gross_usd": 770229,
+          "peak_ccu": 8
+        },
+        {
+          "name": "Choice of Life: Middle Ages",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 1573,
+          "positive": 0.89,
+          "price": 1.49,
+          "gross_usd": 70313,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Choice of Life: Middle Ages 2",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 854,
+          "positive": 0.95,
+          "price": 2.09,
+          "gross_usd": 53545,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Solitairica",
+          "shared_atoms": 3,
+          "year": 2016,
+          "reviews": 539,
+          "positive": 0.77,
+          "price": 4.99,
+          "gross_usd": 80688,
+          "peak_ccu": 5
+        },
+        {
+          "name": "Choice of Life: Wild Islands",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 282,
+          "positive": 0.95,
+          "price": 2.79,
+          "gross_usd": 23603,
+          "peak_ccu": 3
+        }
+      ],
+      "nearest_developers": [
+        "Free Lives",
+        "Enchant Games",
+        "Spectral Illusions"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Swordplay",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 212
+        },
+        {
+          "atom": "Fantasy",
+          "games": 168,
+          "recent": 88,
+          "recent_hits": 7,
+          "recent_median_reviews": 39
+        },
+        {
+          "atom": "Satire",
+          "games": 2,
+          "recent": 2,
+          "recent_hits": 0,
+          "recent_median_reviews": 138
+        },
+        {
+          "atom": "Funny",
+          "games": 26,
+          "recent": 15,
+          "recent_hits": 1,
+          "recent_median_reviews": 96
+        },
+        {
+          "atom": "Instrumental Music",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Programming",
+        "setting": "Snow",
+        "narrative": "Choices Matter",
+        "tone": "Dark Humor",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.969,
+      "z_coherence": 2.531,
+      "z_unavailability": 1.126,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "IT Startup: Tech Fodder",
+          "shared_atoms": 4,
+          "year": 2024,
+          "reviews": 27,
+          "positive": 1.0,
+          "price": 4.99,
+          "gross_usd": 4041,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Balatro",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "Griftlands",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 13950,
+          "positive": 0.94,
+          "price": 6.79,
+          "gross_usd": 2841615,
+          "peak_ccu": 74
+        },
+        {
+          "name": "Die in the Dungeon",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 1897,
+          "positive": 0.91,
+          "price": 11.24,
+          "gross_usd": 639668,
+          "peak_ccu": 166
+        },
+        {
+          "name": "RUNGORE",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 889,
+          "positive": 0.89,
+          "price": 14.99,
+          "gross_usd": 399783,
+          "peak_ccu": 3
+        }
+      ],
+      "nearest_developers": [
+        "Post Mortem Pixels",
+        "Shiny Shoe",
+        "Renka"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Programming",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 27
+        },
+        {
+          "atom": "Snow",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Choices Matter",
+          "games": 78,
+          "recent": 46,
+          "recent_hits": 5,
+          "recent_median_reviews": 71
+        },
+        {
+          "atom": "Dark Humor",
+          "games": 12,
+          "recent": 8,
+          "recent_hits": 1,
+          "recent_median_reviews": 108
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Time Manipulation",
+        "setting": "Sci-fi",
+        "narrative": "Female Protagonist",
+        "tone": "Immersive",
+        "aesthetic": "Hand-drawn"
+      },
+      "F": 2.022,
+      "z_coherence": 2.599,
+      "z_unavailability": 1.156,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Beneath Oresa",
+          "shared_atoms": 4,
+          "year": 2023,
+          "reviews": 1437,
+          "positive": 0.78,
+          "price": 24.99,
+          "gross_usd": 1077318,
+          "peak_ccu": 6
+        },
+        {
+          "name": "Backpack Battles",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 14780,
+          "positive": 0.91,
+          "price": 11.99,
+          "gross_usd": 5316366,
+          "peak_ccu": 1806
+        },
+        {
+          "name": "Griftlands",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 13950,
+          "positive": 0.94,
+          "price": 6.79,
+          "gross_usd": 2841615,
+          "peak_ccu": 74
+        },
+        {
+          "name": "Zoeti",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 403,
+          "positive": 0.66,
+          "price": 12.99,
+          "gross_usd": 157049,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Theseus Protocol",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 370,
+          "positive": 0.7,
+          "price": 9.99,
+          "gross_usd": 110889,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Animalle Studio",
+        "Revolution Software Ltd",
+        "Fiction Factory Games"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Manipulation",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 61
+        },
+        {
+          "atom": "Sci-fi",
+          "games": 44,
+          "recent": 18,
+          "recent_hits": 0,
+          "recent_median_reviews": 19
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Immersive",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Hand-drawn",
+          "games": 48,
+          "recent": 26,
+          "recent_hits": 2,
+          "recent_median_reviews": 75
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Swordplay",
+        "setting": "Aliens",
+        "narrative": "Parody",
+        "tone": "Unforgiving",
+        "aesthetic": "2.5D"
+      },
+      "F": 1.678,
+      "z_coherence": 1.55,
+      "z_unavailability": 1.87,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Corrupted: Dawn of Havoc",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 106,
+          "positive": 0.78,
+          "price": 14.99,
+          "gross_usd": 47668,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Wildfrost",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 8176,
+          "positive": 0.82,
+          "price": 11.99,
+          "gross_usd": 2940907,
+          "peak_ccu": 114
+        },
+        {
+          "name": "Meme Mayhem",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 6064,
+          "positive": 0.8,
+          "price": 12.74,
+          "gross_usd": 2317660,
+          "peak_ccu": 225
+        },
+        {
+          "name": "For The Warp",
+          "shared_atoms": 2,
+          "year": 2022,
+          "reviews": 442,
+          "positive": 0.72,
+          "price": 3.74,
+          "gross_usd": 49592,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Draft of Darkness",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 309,
+          "positive": 0.94,
+          "price": 5.99,
+          "gross_usd": 55527,
+          "peak_ccu": 5
+        }
+      ],
+      "nearest_developers": [
+        "Puny Human",
+        "Hoochoo Game Studios",
+        "Spectral Illusions"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Swordplay",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 212
+        },
+        {
+          "atom": "Aliens",
+          "games": 9,
+          "recent": 5,
+          "recent_hits": 0,
+          "recent_median_reviews": 106
+        },
+        {
+          "atom": "Parody",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 1,
+          "recent_median_reviews": 16
+        },
+        {
+          "atom": "Unforgiving",
+          "games": 4,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 232
+        },
+        {
+          "atom": "2.5D",
+          "games": 7,
+          "recent": 5,
+          "recent_hits": 0,
+          "recent_median_reviews": 10
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Score Attack",
+        "setting": "Dark Fantasy",
+        "narrative": "Artificial Intelligence",
+        "tone": "Surreal",
+        "aesthetic": "1990's"
+      },
+      "F": 1.537,
+      "z_coherence": 1.832,
+      "z_unavailability": 1.094,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Seraph's Last Stand",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 4118,
+          "positive": 0.94,
+          "price": 0.99,
+          "gross_usd": 122304,
+          "peak_ccu": 22
+        },
+        {
+          "name": "Trust Your Gut",
+          "shared_atoms": 3,
+          "year": 2026,
+          "reviews": 190,
+          "positive": 0.94,
+          "price": 7.99,
+          "gross_usd": 45543,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Dice With Death",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 110,
+          "positive": 0.92,
+          "price": 6.99,
+          "gross_usd": 23067,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Book of Demons",
+          "shared_atoms": 2,
+          "year": 2018,
+          "reviews": 11952,
+          "positive": 0.8,
+          "price": 6.24,
+          "gross_usd": 2237414,
+          "peak_ccu": 12
+        },
+        {
+          "name": "9 Kings",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 5252,
+          "positive": 0.93,
+          "price": 9.99,
+          "gross_usd": 1574024,
+          "peak_ccu": 6920
+        }
+      ],
+      "nearest_developers": [
+        "Sad Socket",
+        "Onion Games",
+        "Erlend Kirkeboe"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Score Attack",
+          "games": 17,
+          "recent": 10,
+          "recent_hits": 0,
+          "recent_median_reviews": 49
+        },
+        {
+          "atom": "Dark Fantasy",
+          "games": 45,
+          "recent": 22,
+          "recent_hits": 3,
+          "recent_median_reviews": 32
+        },
+        {
+          "atom": "Artificial Intelligence",
+          "games": 2,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Surreal",
+          "games": 11,
+          "recent": 7,
+          "recent_hits": 0,
+          "recent_median_reviews": 52
+        },
+        {
+          "atom": "1990's",
+          "games": 8,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 32
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Gambling",
+        "setting": "Alternate History",
+        "narrative": "Silent Protagonist",
+        "tone": "Dark",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.826,
+      "z_coherence": 2.139,
+      "z_unavailability": 1.356,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Trust Your Gut",
+          "shared_atoms": 4,
+          "year": 2026,
+          "reviews": 190,
+          "positive": 0.94,
+          "price": 7.99,
+          "gross_usd": 45543,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Poker Dungeon : Joker's Madness",
+          "shared_atoms": 4,
+          "year": 2024,
+          "reviews": 27,
+          "positive": 0.89,
+          "price": 4.49,
+          "gross_usd": 3636,
+          "peak_ccu": 3
+        },
+        {
+          "name": "Dungeons & Degenerate Gamblers",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 2691,
+          "positive": 0.81,
+          "price": 14.99,
+          "gross_usd": 1210142,
+          "peak_ccu": 60
+        },
+        {
+          "name": "Spin Hero",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 534,
+          "positive": 0.79,
+          "price": 4.79,
+          "gross_usd": 76735,
+          "peak_ccu": 19
+        },
+        {
+          "name": "Fhtagn Simulator",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 524,
+          "positive": 0.9,
+          "price": 7.99,
+          "gross_usd": 125602,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "Moonroof Studios",
+        "Bandai Namco Studios Inc.",
+        "Studio Pixel"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Gambling",
+          "games": 19,
+          "recent": 14,
+          "recent_hits": 2,
+          "recent_median_reviews": 33
+        },
+        {
+          "atom": "Alternate History",
+          "games": 5,
+          "recent": 4,
+          "recent_hits": 1,
+          "recent_median_reviews": 110
+        },
+        {
+          "atom": "Silent Protagonist",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 45
+        },
+        {
+          "atom": "Dark",
+          "games": 22,
+          "recent": 10,
+          "recent_hits": 1,
+          "recent_median_reviews": 170
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    }
+  ],
+  "reserve": [
+    {
+      "rank": 16,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Time Manipulation",
+        "setting": "Snow",
+        "narrative": "Lore-Rich",
+        "tone": "Wholesome",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 2.062,
+      "z_coherence": 2.005,
+      "z_unavailability": 2.148,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Hero of Fate",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 536,
+          "positive": 0.81,
+          "price": 0.89,
+          "gross_usd": 14311,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Balatro",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "Luck be a Landlord",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 10630,
+          "positive": 0.93,
+          "price": 4.99,
+          "gross_usd": 1591311,
+          "peak_ccu": 149
+        },
+        {
+          "name": "9 Kings",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 5252,
+          "positive": 0.93,
+          "price": 9.99,
+          "gross_usd": 1574024,
+          "peak_ccu": 6920
+        },
+        {
+          "name": "Shogun Showdown",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 4904,
+          "positive": 0.96,
+          "price": 7.49,
+          "gross_usd": 1101928,
+          "peak_ccu": 162
+        }
+      ],
+      "nearest_developers": [
+        "Planescape Game Studio",
+        "SKY HOUR WORKS",
+        "Tiny Roar"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Manipulation",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 61
+        },
+        {
+          "atom": "Snow",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Lore-Rich",
+          "games": 10,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 486
+        },
+        {
+          "atom": "Wholesome",
+          "games": 4,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 27
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Time Manipulation",
+        "setting": "Steampunk",
+        "narrative": "Female Protagonist",
+        "tone": "Wholesome",
+        "aesthetic": "Ambient"
+      },
+      "F": 1.996,
+      "z_coherence": 1.547,
+      "z_unavailability": 2.67,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Backpack Battles",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 14780,
+          "positive": 0.91,
+          "price": 11.99,
+          "gross_usd": 5316366,
+          "peak_ccu": 1806
+        },
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "月圆之夜 (Night of Full Moon)",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 10432,
+          "positive": 0.83,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 487
+        },
+        {
+          "name": "Backpack Hero",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 7692,
+          "positive": 0.88,
+          "price": 9.99,
+          "gross_usd": 2305292,
+          "peak_ccu": 248
+        },
+        {
+          "name": "Hand of Fate 2",
+          "shared_atoms": 2,
+          "year": 2017,
+          "reviews": 5680,
+          "positive": 0.84,
+          "price": 29.99,
+          "gross_usd": 5110296,
+          "peak_ccu": 15
+        }
+      ],
+      "nearest_developers": [
+        "Double Stallion",
+        "Tiny Roar",
+        "Hoochoo Game Studios"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Manipulation",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 61
+        },
+        {
+          "atom": "Steampunk",
+          "games": 3,
+          "recent": 2,
+          "recent_hits": 0,
+          "recent_median_reviews": 34
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Wholesome",
+          "games": 4,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 27
+        },
+        {
+          "atom": "Ambient",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Archery",
+        "setting": "Snow",
+        "narrative": "Lore-Rich",
+        "tone": "Wholesome",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.994,
+      "z_coherence": 1.869,
+      "z_unavailability": 2.181,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Hero of Fate",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 536,
+          "positive": 0.81,
+          "price": 0.89,
+          "gross_usd": 14311,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Balatro",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "Luck be a Landlord",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 10630,
+          "positive": 0.93,
+          "price": 4.99,
+          "gross_usd": 1591311,
+          "peak_ccu": 149
+        },
+        {
+          "name": "9 Kings",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 5252,
+          "positive": 0.93,
+          "price": 9.99,
+          "gross_usd": 1574024,
+          "peak_ccu": 6920
+        },
+        {
+          "name": "Shogun Showdown",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 4904,
+          "positive": 0.96,
+          "price": 7.49,
+          "gross_usd": 1101928,
+          "peak_ccu": 162
+        }
+      ],
+      "nearest_developers": [
+        "Old School Vibes",
+        "Planescape Game Studio",
+        "KDream"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Archery",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Snow",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Lore-Rich",
+          "games": 10,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 486
+        },
+        {
+          "atom": "Wholesome",
+          "games": 4,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 27
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Time Manipulation",
+        "setting": "Steampunk",
+        "narrative": "Female Protagonist",
+        "tone": "Wholesome",
+        "aesthetic": "Electronic Music"
+      },
+      "F": 1.993,
+      "z_coherence": 1.532,
+      "z_unavailability": 2.685,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Backpack Battles",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 14780,
+          "positive": 0.91,
+          "price": 11.99,
+          "gross_usd": 5316366,
+          "peak_ccu": 1806
+        },
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "月圆之夜 (Night of Full Moon)",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 10432,
+          "positive": 0.83,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 487
+        },
+        {
+          "name": "Backpack Hero",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 7692,
+          "positive": 0.88,
+          "price": 9.99,
+          "gross_usd": 2305292,
+          "peak_ccu": 248
+        },
+        {
+          "name": "Hand of Fate 2",
+          "shared_atoms": 2,
+          "year": 2017,
+          "reviews": 5680,
+          "positive": 0.84,
+          "price": 29.99,
+          "gross_usd": 5110296,
+          "peak_ccu": 15
+        }
+      ],
+      "nearest_developers": [
+        "Double Stallion",
+        "Tiny Roar",
+        "Hoochoo Game Studios"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Manipulation",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 61
+        },
+        {
+          "atom": "Steampunk",
+          "games": 3,
+          "recent": 2,
+          "recent_hits": 0,
+          "recent_median_reviews": 34
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Wholesome",
+          "games": 4,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 27
+        },
+        {
+          "atom": "Electronic Music",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Time Manipulation",
+        "setting": "Sci-fi",
+        "narrative": "Transhumanism",
+        "tone": "Dark",
+        "aesthetic": "Anime"
+      },
+      "F": 1.975,
+      "z_coherence": 2.442,
+      "z_unavailability": 1.274,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Zet Zillions",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 614,
+          "positive": 0.89,
+          "price": 3.99,
+          "gross_usd": 73495,
+          "peak_ccu": 23
+        },
+        {
+          "name": "Anomaly Collapse",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 585,
+          "positive": 0.86,
+          "price": 14.59,
+          "gross_usd": 256054,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Theseus Protocol",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 370,
+          "positive": 0.7,
+          "price": 9.99,
+          "gross_usd": 110889,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Zero Division",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 266,
+          "positive": 0.87,
+          "price": 6.49,
+          "gross_usd": 51790,
+          "peak_ccu": 1
+        },
+        {
+          "name": "DIMENSION REIGN - ROGUELIKE DECKBUILDER",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 227,
+          "positive": 0.7,
+          "price": 17.99,
+          "gross_usd": 122511,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "SUPERHOT Team",
+        "Yakiniku Banzai",
+        "7DOTS"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Manipulation",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 61
+        },
+        {
+          "atom": "Sci-fi",
+          "games": 44,
+          "recent": 18,
+          "recent_hits": 0,
+          "recent_median_reviews": 19
+        },
+        {
+          "atom": "Transhumanism",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Dark",
+          "games": 22,
+          "recent": 10,
+          "recent_hits": 1,
+          "recent_median_reviews": 170
+        },
+        {
+          "atom": "Anime",
+          "games": 52,
+          "recent": 28,
+          "recent_hits": 3,
+          "recent_median_reviews": 113
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Time Manipulation",
+        "setting": "Lovecraftian",
+        "narrative": "Female Protagonist",
+        "tone": "Difficult",
+        "aesthetic": "Ambient"
+      },
+      "F": 1.968,
+      "z_coherence": 2.192,
+      "z_unavailability": 1.634,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "Alina of the Arena",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 3722,
+          "positive": 0.91,
+          "price": 8.24,
+          "gross_usd": 920078,
+          "peak_ccu": 64
+        },
+        {
+          "name": "StarVaders",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 1955,
+          "positive": 0.98,
+          "price": 18.74,
+          "gross_usd": 1099101,
+          "peak_ccu": 201
+        },
+        {
+          "name": "Phantom Rose 2 Sapphire",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 346,
+          "positive": 0.92,
+          "price": 11.99,
+          "gross_usd": 124456,
+          "peak_ccu": 3
+        },
+        {
+          "name": "Railroads & Catacombs",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 324,
+          "positive": 0.81,
+          "price": 19.99,
+          "gross_usd": 194302,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "Awoker Games",
+        "Thunder Lotus",
+        "Gamedust"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Manipulation",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 61
+        },
+        {
+          "atom": "Lovecraftian",
+          "games": 10,
+          "recent": 5,
+          "recent_hits": 1,
+          "recent_median_reviews": 232
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Difficult",
+          "games": 102,
+          "recent": 52,
+          "recent_hits": 10,
+          "recent_median_reviews": 70
+        },
+        {
+          "atom": "Ambient",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Time Manipulation",
+        "setting": "Pirates",
+        "narrative": "Female Protagonist",
+        "tone": "Cute",
+        "aesthetic": "Electronic Music"
+      },
+      "F": 1.939,
+      "z_coherence": 2.155,
+      "z_unavailability": 1.615,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Backpack Battles",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 14780,
+          "positive": 0.91,
+          "price": 11.99,
+          "gross_usd": 5316366,
+          "peak_ccu": 1806
+        },
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "StarVaders",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 1955,
+          "positive": 0.98,
+          "price": 18.74,
+          "gross_usd": 1099101,
+          "peak_ccu": 201
+        },
+        {
+          "name": "Phantom Rose",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 803,
+          "positive": 0.78,
+          "price": 14.99,
+          "gross_usd": 361109,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Yohane the Parhelion - NUMAZU in the MIRAGE -",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 523,
+          "positive": 0.92,
+          "price": 8.99,
+          "gross_usd": 141053,
+          "peak_ccu": 3
+        }
+      ],
+      "nearest_developers": [
+        "Application Systems Heidelberg",
+        "Jon Nielsen",
+        "Aleksandr Golovkin"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Manipulation",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 61
+        },
+        {
+          "atom": "Pirates",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 62
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Cute",
+          "games": 68,
+          "recent": 40,
+          "recent_hits": 5,
+          "recent_median_reviews": 48
+        },
+        {
+          "atom": "Electronic Music",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Time Manipulation",
+        "setting": "Underwater",
+        "narrative": "Female Protagonist",
+        "tone": "Difficult",
+        "aesthetic": "Ambient"
+      },
+      "F": 1.934,
+      "z_coherence": 1.868,
+      "z_unavailability": 2.034,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "Alina of the Arena",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 3722,
+          "positive": 0.91,
+          "price": 8.24,
+          "gross_usd": 920078,
+          "peak_ccu": 64
+        },
+        {
+          "name": "StarVaders",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 1955,
+          "positive": 0.98,
+          "price": 18.74,
+          "gross_usd": 1099101,
+          "peak_ccu": 201
+        },
+        {
+          "name": "Phantom Rose 2 Sapphire",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 346,
+          "positive": 0.92,
+          "price": 11.99,
+          "gross_usd": 124456,
+          "peak_ccu": 3
+        },
+        {
+          "name": "Deck Hunter",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 323,
+          "positive": 0.7,
+          "price": 2.99,
+          "gross_usd": 28973,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "Aleksandr Golovkin",
+        "SUPERHOT Team",
+        "18Light Game Ltd."
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Manipulation",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 61
+        },
+        {
+          "atom": "Underwater",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Difficult",
+          "games": 102,
+          "recent": 52,
+          "recent_hits": 10,
+          "recent_median_reviews": 70
+        },
+        {
+          "atom": "Ambient",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Underground",
+        "setting": "Mars",
+        "narrative": "Faith",
+        "tone": "Dark Humor",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.923,
+      "z_coherence": 2.073,
+      "z_unavailability": 1.698,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "RUNGORE",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 889,
+          "positive": 0.89,
+          "price": 14.99,
+          "gross_usd": 399783,
+          "peak_ccu": 3
+        },
+        {
+          "name": "Trust Your Gut",
+          "shared_atoms": 3,
+          "year": 2026,
+          "reviews": 190,
+          "positive": 0.94,
+          "price": 7.99,
+          "gross_usd": 45543,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Primal Survivors",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 47,
+          "positive": 0.81,
+          "price": 0.99,
+          "gross_usd": 1395,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Balatro",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "Griftlands",
+          "shared_atoms": 2,
+          "year": 2021,
+          "reviews": 13950,
+          "positive": 0.94,
+          "price": 6.79,
+          "gross_usd": 2841615,
+          "peak_ccu": 74
+        }
+      ],
+      "nearest_developers": [
+        "Megapop",
+        "Post Mortem Pixels",
+        "Sakari Games"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Underground",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 20
+        },
+        {
+          "atom": "Mars",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Faith",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 747
+        },
+        {
+          "atom": "Dark Humor",
+          "games": 12,
+          "recent": 8,
+          "recent_hits": 1,
+          "recent_median_reviews": 108
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Time Manipulation",
+        "setting": "Snow",
+        "narrative": "Nonlinear",
+        "tone": "Difficult",
+        "aesthetic": "Anime"
+      },
+      "F": 1.919,
+      "z_coherence": 1.924,
+      "z_unavailability": 1.912,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "Alina of the Arena",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 3722,
+          "positive": 0.91,
+          "price": 8.24,
+          "gross_usd": 920078,
+          "peak_ccu": 64
+        },
+        {
+          "name": "StarVaders",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 1955,
+          "positive": 0.98,
+          "price": 18.74,
+          "gross_usd": 1099101,
+          "peak_ccu": 201
+        },
+        {
+          "name": "Vivid Knight",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 1656,
+          "positive": 0.9,
+          "price": 11.99,
+          "gross_usd": 595663,
+          "peak_ccu": 6
+        },
+        {
+          "name": "Dragon Eclipse",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 199,
+          "positive": 0.68,
+          "price": 6.49,
+          "gross_usd": 38745,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "toR Studio",
+        "SaintHeiser",
+        "SUPERHOT Team"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Manipulation",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 61
+        },
+        {
+          "atom": "Snow",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Nonlinear",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 23
+        },
+        {
+          "atom": "Difficult",
+          "games": 102,
+          "recent": 52,
+          "recent_hits": 10,
+          "recent_median_reviews": 70
+        },
+        {
+          "atom": "Anime",
+          "games": 52,
+          "recent": 28,
+          "recent_hits": 3,
+          "recent_median_reviews": 113
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Automation",
+        "setting": "Magic",
+        "narrative": "Villain Protagonist",
+        "tone": "Wholesome",
+        "aesthetic": "Hand-drawn"
+      },
+      "F": 1.908,
+      "z_coherence": 2.427,
+      "z_unavailability": 1.13,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Ruff Ghanor",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 747,
+          "positive": 0.91,
+          "price": 19.99,
+          "gross_usd": 447975,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Deathless. The Hero Quest",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 724,
+          "positive": 0.87,
+          "price": 24.99,
+          "gross_usd": 542782,
+          "peak_ccu": 26
+        },
+        {
+          "name": "Fhtagn Simulator",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 524,
+          "positive": 0.9,
+          "price": 7.99,
+          "gross_usd": 125602,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Loopstructor",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 348,
+          "positive": 0.84,
+          "price": 6.99,
+          "gross_usd": 72975,
+          "peak_ccu": 0
+        },
+        {
+          "name": "MistsBook",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 52,
+          "positive": 1.0,
+          "price": 3.59,
+          "gross_usd": 5600,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Megapop",
+        "Sinkhole Studio",
+        "Chibig"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Automation",
+          "games": 9,
+          "recent": 8,
+          "recent_hits": 0,
+          "recent_median_reviews": 96
+        },
+        {
+          "atom": "Magic",
+          "games": 52,
+          "recent": 31,
+          "recent_hits": 3,
+          "recent_median_reviews": 51
+        },
+        {
+          "atom": "Villain Protagonist",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 6
+        },
+        {
+          "atom": "Wholesome",
+          "games": 4,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 27
+        },
+        {
+          "atom": "Hand-drawn",
+          "games": 48,
+          "recent": 26,
+          "recent_hits": 2,
+          "recent_median_reviews": 75
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Logic",
+        "setting": "Pirates",
+        "narrative": "Dynamic Narration",
+        "tone": "Cute",
+        "aesthetic": "Ambient"
+      },
+      "F": 1.897,
+      "z_coherence": 1.709,
+      "z_unavailability": 2.179,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "TaxingTiles",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 21,
+          "positive": 1.0,
+          "price": 0.59,
+          "gross_usd": 371,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Backpack Battles",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 14780,
+          "positive": 0.91,
+          "price": 11.99,
+          "gross_usd": 5316366,
+          "peak_ccu": 1806
+        },
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "Dicey Dungeons",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 11114,
+          "positive": 0.9,
+          "price": 3.74,
+          "gross_usd": 1246990,
+          "peak_ccu": 71
+        },
+        {
+          "name": "Cobalt Core",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 3512,
+          "positive": 0.97,
+          "price": 9.99,
+          "gross_usd": 1052546,
+          "peak_ccu": 36
+        }
+      ],
+      "nearest_developers": [
+        "Finite Reflection Studios",
+        "Spritewrench",
+        "kuklam studios"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Logic",
+          "games": 14,
+          "recent": 9,
+          "recent_hits": 0,
+          "recent_median_reviews": 15
+        },
+        {
+          "atom": "Pirates",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 62
+        },
+        {
+          "atom": "Dynamic Narration",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Cute",
+          "games": 68,
+          "recent": 40,
+          "recent_hits": 5,
+          "recent_median_reviews": 48
+        },
+        {
+          "atom": "Ambient",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Swordplay",
+        "setting": "Magic",
+        "narrative": "Faith",
+        "tone": "Nostalgia",
+        "aesthetic": "Hand-drawn"
+      },
+      "F": 1.887,
+      "z_coherence": 2.26,
+      "z_unavailability": 1.326,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Ruff Ghanor",
+          "shared_atoms": 4,
+          "year": 2024,
+          "reviews": 747,
+          "positive": 0.91,
+          "price": 19.99,
+          "gross_usd": 447975,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Deathless. The Hero Quest",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 724,
+          "positive": 0.87,
+          "price": 24.99,
+          "gross_usd": 542782,
+          "peak_ccu": 26
+        },
+        {
+          "name": "Gamble Tower",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 35,
+          "positive": 0.97,
+          "price": 5.99,
+          "gross_usd": 6289,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Learn Japanese: Yuke and the Book of Yokai",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 29,
+          "positive": 0.93,
+          "price": 10.49,
+          "gross_usd": 9126,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Alchemia: Creatio Ex Nihilo",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 23,
+          "positive": 0.91,
+          "price": 13.99,
+          "gross_usd": 9653,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Metthink",
+        "Megapop",
+        "Doot"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Swordplay",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 212
+        },
+        {
+          "atom": "Magic",
+          "games": 52,
+          "recent": 31,
+          "recent_hits": 3,
+          "recent_median_reviews": 51
+        },
+        {
+          "atom": "Faith",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 747
+        },
+        {
+          "atom": "Nostalgia",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Hand-drawn",
+          "games": 48,
+          "recent": 26,
+          "recent_hits": 2,
+          "recent_median_reviews": 75
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Mining",
+        "setting": "Sci-fi",
+        "narrative": "Choices Matter",
+        "tone": "Immersive",
+        "aesthetic": "Minimalist"
+      },
+      "F": 1.886,
+      "z_coherence": 2.339,
+      "z_unavailability": 1.207,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Griftlands",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 13950,
+          "positive": 0.94,
+          "price": 6.79,
+          "gross_usd": 2841615,
+          "peak_ccu": 74
+        },
+        {
+          "name": "Commander Quest",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 2142,
+          "positive": 0.77,
+          "price": 9.59,
+          "gross_usd": 616253,
+          "peak_ccu": 91
+        },
+        {
+          "name": "Tower Tactics: Liberation",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 1126,
+          "positive": 0.89,
+          "price": 6.49,
+          "gross_usd": 219232,
+          "peak_ccu": 11
+        },
+        {
+          "name": "FORWARD: Escape the Fold - Ultimate Edition",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 643,
+          "positive": 0.86,
+          "price": 4.99,
+          "gross_usd": 96257,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Cube Chaos",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 509,
+          "positive": 0.96,
+          "price": 9.59,
+          "gross_usd": 146439,
+          "peak_ccu": 11
+        }
+      ],
+      "nearest_developers": [
+        "Interdimensional Games Inc",
+        "Ludokultur",
+        "asraworks"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Mining",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 20
+        },
+        {
+          "atom": "Sci-fi",
+          "games": 44,
+          "recent": 18,
+          "recent_hits": 0,
+          "recent_median_reviews": 19
+        },
+        {
+          "atom": "Choices Matter",
+          "games": 78,
+          "recent": 46,
+          "recent_hits": 5,
+          "recent_median_reviews": 71
+        },
+        {
+          "atom": "Immersive",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Minimalist",
+          "games": 30,
+          "recent": 18,
+          "recent_hits": 1,
+          "recent_median_reviews": 53
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Typing",
+        "setting": "Snow",
+        "narrative": "Female Protagonist",
+        "tone": "Gothic",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.863,
+      "z_coherence": 2.257,
+      "z_unavailability": 1.272,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Alina of the Arena",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 3722,
+          "positive": 0.91,
+          "price": 8.24,
+          "gross_usd": 920078,
+          "peak_ccu": 64
+        },
+        {
+          "name": "White Night Dream",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 237,
+          "positive": 0.89,
+          "price": 0.99,
+          "gross_usd": 7038,
+          "peak_ccu": 1
+        },
+        {
+          "name": "ダンジョンアーティファクト",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 135,
+          "positive": 0.95,
+          "price": 9.99,
+          "gross_usd": 40459,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Metal Queen Dungeon",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 31,
+          "positive": 0.87,
+          "price": 3.99,
+          "gross_usd": 3710,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Mayhem Maidens",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 24,
+          "positive": 0.92,
+          "price": 7.49,
+          "gross_usd": 5392,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "Gray Boss",
+        "Planescape Game Studio",
+        "Spyridon Thalassinos"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Typing",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 94
+        },
+        {
+          "atom": "Snow",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Gothic",
+          "games": 2,
+          "recent": 2,
+          "recent_hits": 0,
+          "recent_median_reviews": 44
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Bullet Time",
+        "setting": "Pirates",
+        "narrative": "Dynamic Narration",
+        "tone": "Funny",
+        "aesthetic": "Anime"
+      },
+      "F": 1.862,
+      "z_coherence": 1.593,
+      "z_unavailability": 2.264,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Yamafuda! 2nd station",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 227,
+          "positive": 0.97,
+          "price": 6.49,
+          "gross_usd": 44196,
+          "peak_ccu": 1
+        },
+        {
+          "name": "幻斋阴阳录 Genzai:Serialization",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 90,
+          "positive": 0.83,
+          "price": 3.99,
+          "gross_usd": 10773,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "Meme Mayhem",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 6064,
+          "positive": 0.8,
+          "price": 12.74,
+          "gross_usd": 2317660,
+          "peak_ccu": 225
+        },
+        {
+          "name": "Alina of the Arena",
+          "shared_atoms": 2,
+          "year": 2022,
+          "reviews": 3722,
+          "positive": 0.91,
+          "price": 8.24,
+          "gross_usd": 920078,
+          "peak_ccu": 64
+        }
+      ],
+      "nearest_developers": [
+        "Mixed Realms Pte Ltd",
+        "Spritewrench",
+        "AIVIK LLC"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Bullet Time",
+          "games": 2,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Pirates",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 62
+        },
+        {
+          "atom": "Dynamic Narration",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Funny",
+          "games": 26,
+          "recent": 15,
+          "recent_hits": 1,
+          "recent_median_reviews": 96
+        },
+        {
+          "atom": "Anime",
+          "games": 52,
+          "recent": 28,
+          "recent_hits": 3,
+          "recent_median_reviews": 113
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Character Customization",
+        "setting": "Sci-fi",
+        "narrative": "Lore-Rich",
+        "tone": "Dark Humor",
+        "aesthetic": "Ambient"
+      },
+      "F": 1.854,
+      "z_coherence": 2.296,
+      "z_unavailability": 1.191,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Griftlands",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 13950,
+          "positive": 0.94,
+          "price": 6.79,
+          "gross_usd": 2841615,
+          "peak_ccu": 74
+        },
+        {
+          "name": "Mech Armada",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 639,
+          "positive": 0.81,
+          "price": 3.99,
+          "gross_usd": 76488,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Zet Zillions",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 614,
+          "positive": 0.89,
+          "price": 3.99,
+          "gross_usd": 73495,
+          "peak_ccu": 23
+        },
+        {
+          "name": "Breach Wanderers",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 396,
+          "positive": 0.89,
+          "price": 5.09,
+          "gross_usd": 60469,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Souls of White Star",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 162,
+          "positive": 0.86,
+          "price": 4.49,
+          "gross_usd": 21821,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Shiny Shoe",
+        "Post Mortem Pixels",
+        "Corrosive Studios LLC"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Character Customization",
+          "games": 13,
+          "recent": 6,
+          "recent_hits": 0,
+          "recent_median_reviews": 41
+        },
+        {
+          "atom": "Sci-fi",
+          "games": 44,
+          "recent": 18,
+          "recent_hits": 0,
+          "recent_median_reviews": 19
+        },
+        {
+          "atom": "Lore-Rich",
+          "games": 10,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 486
+        },
+        {
+          "atom": "Dark Humor",
+          "games": 12,
+          "recent": 8,
+          "recent_hits": 1,
+          "recent_median_reviews": 108
+        },
+        {
+          "atom": "Ambient",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Time Manipulation",
+        "setting": "Tanks",
+        "narrative": "Nonlinear",
+        "tone": "Difficult",
+        "aesthetic": "Anime"
+      },
+      "F": 1.854,
+      "z_coherence": 1.851,
+      "z_unavailability": 1.858,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "Alina of the Arena",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 3722,
+          "positive": 0.91,
+          "price": 8.24,
+          "gross_usd": 920078,
+          "peak_ccu": 64
+        },
+        {
+          "name": "StarVaders",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 1955,
+          "positive": 0.98,
+          "price": 18.74,
+          "gross_usd": 1099101,
+          "peak_ccu": 201
+        },
+        {
+          "name": "Vivid Knight",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 1656,
+          "positive": 0.9,
+          "price": 11.99,
+          "gross_usd": 595663,
+          "peak_ccu": 6
+        },
+        {
+          "name": "Dragon Eclipse",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 199,
+          "positive": 0.68,
+          "price": 6.49,
+          "gross_usd": 38745,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "SaintHeiser",
+        "Yakiniku Banzai",
+        "24Frame"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Manipulation",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 61
+        },
+        {
+          "atom": "Tanks",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Nonlinear",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 23
+        },
+        {
+          "atom": "Difficult",
+          "games": 102,
+          "recent": 52,
+          "recent_hits": 10,
+          "recent_median_reviews": 70
+        },
+        {
+          "atom": "Anime",
+          "games": 52,
+          "recent": 28,
+          "recent_hits": 3,
+          "recent_median_reviews": 113
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Bullet Time",
+        "setting": "Superhero",
+        "narrative": "Silent Protagonist",
+        "tone": "Difficult",
+        "aesthetic": "Voxel"
+      },
+      "F": 1.854,
+      "z_coherence": 1.794,
+      "z_unavailability": 1.943,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Slay the Spire",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 182277,
+          "positive": 0.98,
+          "price": 2.49,
+          "gross_usd": 13616091,
+          "peak_ccu": 15038
+        },
+        {
+          "name": "Balatro",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "Monster Train",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 21868,
+          "positive": 0.96,
+          "price": 7.49,
+          "gross_usd": 4913739,
+          "peak_ccu": 595
+        },
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "Across the Obelisk",
+          "shared_atoms": 2,
+          "year": 2022,
+          "reviews": 11866,
+          "positive": 0.82,
+          "price": 9.99,
+          "gross_usd": 3556240,
+          "peak_ccu": 531
+        }
+      ],
+      "nearest_developers": [
+        "Mixed Realms Pte Ltd",
+        "Blazing Planet Studio",
+        "G1 Playground"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Bullet Time",
+          "games": 2,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Superhero",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 4
+        },
+        {
+          "atom": "Silent Protagonist",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 45
+        },
+        {
+          "atom": "Difficult",
+          "games": 102,
+          "recent": 52,
+          "recent_hits": 10,
+          "recent_median_reviews": 70
+        },
+        {
+          "atom": "Voxel",
+          "games": 2,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Logic",
+        "setting": "Horses",
+        "narrative": "Lore-Rich",
+        "tone": "Cute",
+        "aesthetic": "Ambient"
+      },
+      "F": 1.851,
+      "z_coherence": 1.92,
+      "z_unavailability": 1.747,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Epic Auto Towers",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 662,
+          "positive": 0.71,
+          "price": 11.99,
+          "gross_usd": 238121,
+          "peak_ccu": 33
+        },
+        {
+          "name": "TaxingTiles",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 21,
+          "positive": 1.0,
+          "price": 0.59,
+          "gross_usd": 371,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Backpack Battles",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 14780,
+          "positive": 0.91,
+          "price": 11.99,
+          "gross_usd": 5316366,
+          "peak_ccu": 1806
+        },
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "Dicey Dungeons",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 11114,
+          "positive": 0.9,
+          "price": 3.74,
+          "gross_usd": 1246990,
+          "peak_ccu": 71
+        }
+      ],
+      "nearest_developers": [
+        "Finite Reflection Studios",
+        "Five Percents",
+        "Planescape Game Studio"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Logic",
+          "games": 14,
+          "recent": 9,
+          "recent_hits": 0,
+          "recent_median_reviews": 15
+        },
+        {
+          "atom": "Horses",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 662
+        },
+        {
+          "atom": "Lore-Rich",
+          "games": 10,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 486
+        },
+        {
+          "atom": "Cute",
+          "games": 68,
+          "recent": 40,
+          "recent_hits": 5,
+          "recent_median_reviews": 48
+        },
+        {
+          "atom": "Ambient",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Dice",
+        "setting": "Space",
+        "narrative": "Transhumanism",
+        "tone": "Difficult",
+        "aesthetic": "Cartoony"
+      },
+      "F": 1.85,
+      "z_coherence": 2.274,
+      "z_unavailability": 1.213,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Astrea: Six-Sided Oracles",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 4129,
+          "positive": 0.92,
+          "price": 16.24,
+          "gross_usd": 2011648,
+          "peak_ccu": 56
+        },
+        {
+          "name": "SpellRogue",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 1235,
+          "positive": 0.88,
+          "price": 9.99,
+          "gross_usd": 370129,
+          "peak_ccu": 81
+        },
+        {
+          "name": "Pirates Outlaws",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 701,
+          "positive": 0.83,
+          "price": 5.99,
+          "gross_usd": 125969,
+          "peak_ccu": 7
+        },
+        {
+          "name": "Coin Crypt",
+          "shared_atoms": 3,
+          "year": 2014,
+          "reviews": 600,
+          "positive": 0.86,
+          "price": 4.99,
+          "gross_usd": 89820,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Deck Hunter",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 323,
+          "positive": 0.7,
+          "price": 2.99,
+          "gross_usd": 28973,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "Mixed Realms Pte Ltd",
+        "Jump Over The Age",
+        "Post Mortem Pixels"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Dice",
+          "games": 15,
+          "recent": 11,
+          "recent_hits": 4,
+          "recent_median_reviews": 50
+        },
+        {
+          "atom": "Space",
+          "games": 21,
+          "recent": 11,
+          "recent_hits": 0,
+          "recent_median_reviews": 62
+        },
+        {
+          "atom": "Transhumanism",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Difficult",
+          "games": 102,
+          "recent": 52,
+          "recent_hits": 10,
+          "recent_median_reviews": 70
+        },
+        {
+          "atom": "Cartoony",
+          "games": 37,
+          "recent": 25,
+          "recent_hits": 2,
+          "recent_median_reviews": 76
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Bullet Time",
+        "setting": "Fantasy",
+        "narrative": "Nonlinear",
+        "tone": "Wholesome",
+        "aesthetic": "Anime"
+      },
+      "F": 1.848,
+      "z_coherence": 1.931,
+      "z_unavailability": 1.723,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Yao-Guai Hunter",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 1930,
+          "positive": 0.84,
+          "price": 12.74,
+          "gross_usd": 737646,
+          "peak_ccu": 55
+        },
+        {
+          "name": "Vivid Knight",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 1656,
+          "positive": 0.9,
+          "price": 11.99,
+          "gross_usd": 595663,
+          "peak_ccu": 6
+        },
+        {
+          "name": "Phantom Rose",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 803,
+          "positive": 0.78,
+          "price": 14.99,
+          "gross_usd": 361109,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Zet Zillions",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 614,
+          "positive": 0.89,
+          "price": 3.99,
+          "gross_usd": 73495,
+          "peak_ccu": 23
+        },
+        {
+          "name": "FAIRY TAIL: DUNGEONS",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 571,
+          "positive": 0.93,
+          "price": 9.79,
+          "gross_usd": 167702,
+          "peak_ccu": 5
+        }
+      ],
+      "nearest_developers": [
+        "Mixed Realms Pte Ltd",
+        "Supernova Games",
+        "Chibig"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Bullet Time",
+          "games": 2,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Fantasy",
+          "games": 168,
+          "recent": 88,
+          "recent_hits": 7,
+          "recent_median_reviews": 39
+        },
+        {
+          "atom": "Nonlinear",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 23
+        },
+        {
+          "atom": "Wholesome",
+          "games": 4,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 27
+        },
+        {
+          "atom": "Anime",
+          "games": 52,
+          "recent": 28,
+          "recent_hits": 3,
+          "recent_median_reviews": 113
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Swordplay",
+        "setting": "Snow",
+        "narrative": "Lore-Rich",
+        "tone": "Nostalgia",
+        "aesthetic": "Hand-drawn"
+      },
+      "F": 1.847,
+      "z_coherence": 1.82,
+      "z_unavailability": 1.889,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Ruff Ghanor",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 747,
+          "positive": 0.91,
+          "price": 19.99,
+          "gross_usd": 447975,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Zoeti",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 403,
+          "positive": 0.66,
+          "price": 12.99,
+          "gross_usd": 157049,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Backpack Battles",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 14780,
+          "positive": 0.91,
+          "price": 11.99,
+          "gross_usd": 5316366,
+          "peak_ccu": 1806
+        },
+        {
+          "name": "Griftlands",
+          "shared_atoms": 2,
+          "year": 2021,
+          "reviews": 13950,
+          "positive": 0.94,
+          "price": 6.79,
+          "gross_usd": 2841615,
+          "peak_ccu": 74
+        },
+        {
+          "name": "Ring of Pain",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 4805,
+          "positive": 0.92,
+          "price": 5.99,
+          "gross_usd": 863458,
+          "peak_ccu": 32
+        }
+      ],
+      "nearest_developers": [
+        "Jagex Ltd",
+        "Gray Boss",
+        "AQUAPLUS"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Swordplay",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 212
+        },
+        {
+          "atom": "Snow",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Lore-Rich",
+          "games": 10,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 486
+        },
+        {
+          "atom": "Nostalgia",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Hand-drawn",
+          "games": 48,
+          "recent": 26,
+          "recent_hits": 2,
+          "recent_median_reviews": 75
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Typing",
+        "setting": "Dark Fantasy",
+        "narrative": "Faith",
+        "tone": "Epic",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.84,
+      "z_coherence": 1.873,
+      "z_unavailability": 1.792,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "9 Kings",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 5252,
+          "positive": 0.93,
+          "price": 9.99,
+          "gross_usd": 1574024,
+          "peak_ccu": 6920
+        },
+        {
+          "name": "Seraph's Last Stand",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 4118,
+          "positive": 0.94,
+          "price": 0.99,
+          "gross_usd": 122304,
+          "peak_ccu": 22
+        },
+        {
+          "name": "Alina of the Arena",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 3722,
+          "positive": 0.91,
+          "price": 8.24,
+          "gross_usd": 920078,
+          "peak_ccu": 64
+        },
+        {
+          "name": "FORWARD: Escape the Fold - Ultimate Edition",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 643,
+          "positive": 0.86,
+          "price": 4.99,
+          "gross_usd": 96257,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Necroking",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 628,
+          "positive": 0.84,
+          "price": 1.99,
+          "gross_usd": 37491,
+          "peak_ccu": 89
+        }
+      ],
+      "nearest_developers": [
+        "Sad Socket",
+        "Steel Mantis",
+        "Awoker Games"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Typing",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 94
+        },
+        {
+          "atom": "Dark Fantasy",
+          "games": 45,
+          "recent": 22,
+          "recent_hits": 3,
+          "recent_median_reviews": 32
+        },
+        {
+          "atom": "Faith",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 747
+        },
+        {
+          "atom": "Epic",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Loot",
+        "setting": "Sci-fi",
+        "narrative": "Female Protagonist",
+        "tone": "Dark",
+        "aesthetic": "Instrumental Music"
+      },
+      "F": 1.838,
+      "z_coherence": 2.066,
+      "z_unavailability": 1.496,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Backpack Battles",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 14780,
+          "positive": 0.91,
+          "price": 11.99,
+          "gross_usd": 5316366,
+          "peak_ccu": 1806
+        },
+        {
+          "name": "Beneath Oresa",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 1437,
+          "positive": 0.78,
+          "price": 24.99,
+          "gross_usd": 1077318,
+          "peak_ccu": 6
+        },
+        {
+          "name": "Theseus Protocol",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 370,
+          "positive": 0.7,
+          "price": 9.99,
+          "gross_usd": 110889,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Zero Division",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 266,
+          "positive": 0.87,
+          "price": 6.49,
+          "gross_usd": 51790,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Valefor",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 151,
+          "positive": 0.7,
+          "price": 14.99,
+          "gross_usd": 67904,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "One Up Plus Entertainment",
+        "Jon Nielsen",
+        "Ludokultur"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Loot",
+          "games": 11,
+          "recent": 7,
+          "recent_hits": 1,
+          "recent_median_reviews": 273
+        },
+        {
+          "atom": "Sci-fi",
+          "games": 44,
+          "recent": 18,
+          "recent_hits": 0,
+          "recent_median_reviews": 19
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Dark",
+          "games": 22,
+          "recent": 10,
+          "recent_hits": 1,
+          "recent_median_reviews": 170
+        },
+        {
+          "atom": "Instrumental Music",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Typing",
+        "setting": "Sci-fi",
+        "narrative": "Lore-Rich",
+        "tone": "Dark",
+        "aesthetic": "Instrumental Music"
+      },
+      "F": 1.836,
+      "z_coherence": 1.781,
+      "z_unavailability": 1.92,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Ring of Pain",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 4805,
+          "positive": 0.92,
+          "price": 5.99,
+          "gross_usd": 863458,
+          "peak_ccu": 32
+        },
+        {
+          "name": "Shadowveil: Legend of The Five Rings",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 396,
+          "positive": 0.76,
+          "price": 12.49,
+          "gross_usd": 148381,
+          "peak_ccu": 8
+        },
+        {
+          "name": "Zero Division",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 266,
+          "positive": 0.87,
+          "price": 6.49,
+          "gross_usd": 51790,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Unders_core",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 24,
+          "positive": 0.67,
+          "price": 11.99,
+          "gross_usd": 8632,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Griftlands",
+          "shared_atoms": 2,
+          "year": 2021,
+          "reviews": 13950,
+          "positive": 0.94,
+          "price": 6.79,
+          "gross_usd": 2841615,
+          "peak_ccu": 74
+        }
+      ],
+      "nearest_developers": [
+        "Anarch Entertainment",
+        "Heaven Brotherhood",
+        "Old School Vibes"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Typing",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 94
+        },
+        {
+          "atom": "Sci-fi",
+          "games": 44,
+          "recent": 18,
+          "recent_hits": 0,
+          "recent_median_reviews": 19
+        },
+        {
+          "atom": "Lore-Rich",
+          "games": 10,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 486
+        },
+        {
+          "atom": "Dark",
+          "games": 22,
+          "recent": 10,
+          "recent_hits": 1,
+          "recent_median_reviews": 170
+        },
+        {
+          "atom": "Instrumental Music",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Music-Based Procedural Generation",
+        "setting": "Snow",
+        "narrative": "Satire",
+        "tone": "Wholesome",
+        "aesthetic": "Minimalist"
+      },
+      "F": 1.836,
+      "z_coherence": 1.993,
+      "z_unavailability": 1.601,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "IT Startup: Tech Fodder",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 27,
+          "positive": 1.0,
+          "price": 4.99,
+          "gross_usd": 4041,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Commander Quest",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 2142,
+          "positive": 0.77,
+          "price": 9.59,
+          "gross_usd": 616253,
+          "peak_ccu": 91
+        },
+        {
+          "name": "Tower Tactics: Liberation",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 1126,
+          "positive": 0.89,
+          "price": 6.49,
+          "gross_usd": 219232,
+          "peak_ccu": 11
+        },
+        {
+          "name": "Pawnbarian",
+          "shared_atoms": 2,
+          "year": 2021,
+          "reviews": 822,
+          "positive": 0.9,
+          "price": 9.99,
+          "gross_usd": 246353,
+          "peak_ccu": 5
+        },
+        {
+          "name": "FORWARD: Escape the Fold - Ultimate Edition",
+          "shared_atoms": 2,
+          "year": 2022,
+          "reviews": 643,
+          "positive": 0.86,
+          "price": 4.99,
+          "gross_usd": 96257,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "Nukearts Studio",
+        "Art Games Studio S.A.",
+        "Gray Boss"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Music-Based Procedural Generation",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Snow",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Satire",
+          "games": 2,
+          "recent": 2,
+          "recent_hits": 0,
+          "recent_median_reviews": 138
+        },
+        {
+          "atom": "Wholesome",
+          "games": 4,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 27
+        },
+        {
+          "atom": "Minimalist",
+          "games": 30,
+          "recent": 18,
+          "recent_hits": 1,
+          "recent_median_reviews": 53
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Heist",
+        "setting": "Supernatural",
+        "narrative": "Female Protagonist",
+        "tone": "Epic",
+        "aesthetic": "Anime"
+      },
+      "F": 1.836,
+      "z_coherence": 2.044,
+      "z_unavailability": 1.523,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "Alina of the Arena",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 3722,
+          "positive": 0.91,
+          "price": 8.24,
+          "gross_usd": 920078,
+          "peak_ccu": 64
+        },
+        {
+          "name": "StarVaders",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 1955,
+          "positive": 0.98,
+          "price": 18.74,
+          "gross_usd": 1099101,
+          "peak_ccu": 201
+        },
+        {
+          "name": "Phantom Rose",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 803,
+          "positive": 0.78,
+          "price": 14.99,
+          "gross_usd": 361109,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Yohane the Parhelion - NUMAZU in the MIRAGE -",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 523,
+          "positive": 0.92,
+          "price": 8.99,
+          "gross_usd": 141053,
+          "peak_ccu": 3
+        }
+      ],
+      "nearest_developers": [
+        "Renka",
+        "PixelGreeds",
+        "Four Circle Interactive"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Heist",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Supernatural",
+          "games": 6,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 190
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Epic",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Anime",
+          "games": 52,
+          "recent": 28,
+          "recent_hits": 3,
+          "recent_median_reviews": 113
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Underground",
+        "setting": "Supernatural",
+        "narrative": "Politics",
+        "tone": "Funny",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.833,
+      "z_coherence": 1.982,
+      "z_unavailability": 1.608,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Cobalt Core",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 3512,
+          "positive": 0.97,
+          "price": 9.99,
+          "gross_usd": 1052546,
+          "peak_ccu": 36
+        },
+        {
+          "name": "Necroking",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 628,
+          "positive": 0.84,
+          "price": 1.99,
+          "gross_usd": 37491,
+          "peak_ccu": 89
+        },
+        {
+          "name": "Crush the Industry",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 250,
+          "positive": 0.93,
+          "price": 7.49,
+          "gross_usd": 56175,
+          "peak_ccu": 17
+        },
+        {
+          "name": "Curtain Call",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 152,
+          "positive": 0.88,
+          "price": 5.59,
+          "gross_usd": 25490,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Million Monster Militia",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 86,
+          "positive": 0.9,
+          "price": 9.99,
+          "gross_usd": 25774,
+          "peak_ccu": 4
+        }
+      ],
+      "nearest_developers": [
+        "Sempiternal Rain",
+        "Old School Vibes",
+        "Megapop"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Underground",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 20
+        },
+        {
+          "atom": "Supernatural",
+          "games": 6,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 190
+        },
+        {
+          "atom": "Politics",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Funny",
+          "games": 26,
+          "recent": 15,
+          "recent_hits": 1,
+          "recent_median_reviews": 96
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Typing",
+        "setting": "Supernatural",
+        "narrative": "Female Protagonist",
+        "tone": "Epic",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.828,
+      "z_coherence": 2.105,
+      "z_unavailability": 1.412,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Alina of the Arena",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 3722,
+          "positive": 0.91,
+          "price": 8.24,
+          "gross_usd": 920078,
+          "peak_ccu": 64
+        },
+        {
+          "name": "Necroking",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 628,
+          "positive": 0.84,
+          "price": 1.99,
+          "gross_usd": 37491,
+          "peak_ccu": 89
+        },
+        {
+          "name": "White Night Dream",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 237,
+          "positive": 0.89,
+          "price": 0.99,
+          "gross_usd": 7038,
+          "peak_ccu": 1
+        },
+        {
+          "name": "ダンジョンアーティファクト",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 135,
+          "positive": 0.95,
+          "price": 9.99,
+          "gross_usd": 40459,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Metal Queen Dungeon",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 31,
+          "positive": 0.87,
+          "price": 3.99,
+          "gross_usd": 3710,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "@unepic_fran",
+        "Massive Galaxy Studios",
+        "Moonroof Studios"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Typing",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 94
+        },
+        {
+          "atom": "Supernatural",
+          "games": 6,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 190
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Epic",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Typing",
+        "setting": "Supernatural",
+        "narrative": "Female Protagonist",
+        "tone": "Unforgiving",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.825,
+      "z_coherence": 2.195,
+      "z_unavailability": 1.27,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Alina of the Arena",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 3722,
+          "positive": 0.91,
+          "price": 8.24,
+          "gross_usd": 920078,
+          "peak_ccu": 64
+        },
+        {
+          "name": "Necroking",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 628,
+          "positive": 0.84,
+          "price": 1.99,
+          "gross_usd": 37491,
+          "peak_ccu": 89
+        },
+        {
+          "name": "White Night Dream",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 237,
+          "positive": 0.89,
+          "price": 0.99,
+          "gross_usd": 7038,
+          "peak_ccu": 1
+        },
+        {
+          "name": "ダンジョンアーティファクト",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 135,
+          "positive": 0.95,
+          "price": 9.99,
+          "gross_usd": 40459,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Metal Queen Dungeon",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 31,
+          "positive": 0.87,
+          "price": 3.99,
+          "gross_usd": 3710,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Old School Vibes",
+        "Sensen Games",
+        "SkyBrave"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Typing",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 94
+        },
+        {
+          "atom": "Supernatural",
+          "games": 6,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 190
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Unforgiving",
+          "games": 4,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 232
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Heist",
+        "setting": "Snow",
+        "narrative": "Nonlinear",
+        "tone": "Dark",
+        "aesthetic": "Hand-drawn"
+      },
+      "F": 1.825,
+      "z_coherence": 2.149,
+      "z_unavailability": 1.34,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Deck of Ashes",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 1047,
+          "positive": 0.72,
+          "price": 4.99,
+          "gross_usd": 156735,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Nadir: A Grimdark Deckbuilder",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 315,
+          "positive": 0.63,
+          "price": 7.99,
+          "gross_usd": 75505,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Draft of Darkness",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 309,
+          "positive": 0.94,
+          "price": 5.99,
+          "gross_usd": 55527,
+          "peak_ccu": 5
+        },
+        {
+          "name": "Alchemia: Creatio Ex Nihilo",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 23,
+          "positive": 0.91,
+          "price": 13.99,
+          "gross_usd": 9653,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Backpack Battles",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 14780,
+          "positive": 0.91,
+          "price": 11.99,
+          "gross_usd": 5316366,
+          "peak_ccu": 1806
+        }
+      ],
+      "nearest_developers": [
+        "Gray Boss",
+        "Stas Paty9mkin",
+        "toR Studio"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Heist",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Snow",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Nonlinear",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 23
+        },
+        {
+          "atom": "Dark",
+          "games": 22,
+          "recent": 10,
+          "recent_hits": 1,
+          "recent_median_reviews": 170
+        },
+        {
+          "atom": "Hand-drawn",
+          "games": 48,
+          "recent": 26,
+          "recent_hits": 2,
+          "recent_median_reviews": 75
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Swordplay",
+        "setting": "Snow",
+        "narrative": "Satire",
+        "tone": "Dark",
+        "aesthetic": "Hand-drawn"
+      },
+      "F": 1.824,
+      "z_coherence": 1.97,
+      "z_unavailability": 1.605,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Deck of Ashes",
+          "shared_atoms": 3,
+          "year": 2020,
+          "reviews": 1047,
+          "positive": 0.72,
+          "price": 4.99,
+          "gross_usd": 156735,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Nadir: A Grimdark Deckbuilder",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 315,
+          "positive": 0.63,
+          "price": 7.99,
+          "gross_usd": 75505,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Backpack Battles",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 14780,
+          "positive": 0.91,
+          "price": 11.99,
+          "gross_usd": 5316366,
+          "peak_ccu": 1806
+        },
+        {
+          "name": "Griftlands",
+          "shared_atoms": 2,
+          "year": 2021,
+          "reviews": 13950,
+          "positive": 0.94,
+          "price": 6.79,
+          "gross_usd": 2841615,
+          "peak_ccu": 74
+        },
+        {
+          "name": "Ring of Pain",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 4805,
+          "positive": 0.92,
+          "price": 5.99,
+          "gross_usd": 863458,
+          "peak_ccu": 32
+        }
+      ],
+      "nearest_developers": [
+        "Gray Boss",
+        "Black Eye Games",
+        "Spectral Illusions"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Swordplay",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 212
+        },
+        {
+          "atom": "Snow",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Satire",
+          "games": 2,
+          "recent": 2,
+          "recent_hits": 0,
+          "recent_median_reviews": 138
+        },
+        {
+          "atom": "Dark",
+          "games": 22,
+          "recent": 10,
+          "recent_hits": 1,
+          "recent_median_reviews": 170
+        },
+        {
+          "atom": "Hand-drawn",
+          "games": 48,
+          "recent": 26,
+          "recent_hits": 2,
+          "recent_median_reviews": 75
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Swordplay",
+        "setting": "Snow",
+        "narrative": "Female Protagonist",
+        "tone": "Difficult",
+        "aesthetic": "Ambient"
+      },
+      "F": 1.824,
+      "z_coherence": 1.729,
+      "z_unavailability": 1.966,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "Alina of the Arena",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 3722,
+          "positive": 0.91,
+          "price": 8.24,
+          "gross_usd": 920078,
+          "peak_ccu": 64
+        },
+        {
+          "name": "StarVaders",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 1955,
+          "positive": 0.98,
+          "price": 18.74,
+          "gross_usd": 1099101,
+          "peak_ccu": 201
+        },
+        {
+          "name": "Phantom Rose 2 Sapphire",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 346,
+          "positive": 0.92,
+          "price": 11.99,
+          "gross_usd": 124456,
+          "peak_ccu": 3
+        },
+        {
+          "name": "Deck Hunter",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 323,
+          "positive": 0.7,
+          "price": 2.99,
+          "gross_usd": 28973,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "Finite Reflection Studios",
+        "No Pest Productions",
+        "FibreTigre"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Swordplay",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 212
+        },
+        {
+          "atom": "Snow",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Difficult",
+          "games": 102,
+          "recent": 52,
+          "recent_hits": 10,
+          "recent_median_reviews": 70
+        },
+        {
+          "atom": "Ambient",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Swordplay",
+        "setting": "Fantasy",
+        "narrative": "Villain Protagonist",
+        "tone": "Nostalgia",
+        "aesthetic": "Cartoony"
+      },
+      "F": 1.822,
+      "z_coherence": 2.339,
+      "z_unavailability": 1.046,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Yao-Guai Hunter",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 1930,
+          "positive": 0.84,
+          "price": 12.74,
+          "gross_usd": 737646,
+          "peak_ccu": 55
+        },
+        {
+          "name": "Dicefolk",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 893,
+          "positive": 0.9,
+          "price": 7.49,
+          "gross_usd": 200657,
+          "peak_ccu": 12
+        },
+        {
+          "name": "Deathless. The Hero Quest",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 724,
+          "positive": 0.87,
+          "price": 24.99,
+          "gross_usd": 542782,
+          "peak_ccu": 26
+        },
+        {
+          "name": "Breach Wanderers",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 396,
+          "positive": 0.89,
+          "price": 5.09,
+          "gross_usd": 60469,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Cards of Cthulhu",
+          "shared_atoms": 3,
+          "year": 2016,
+          "reviews": 327,
+          "positive": 0.73,
+          "price": 0.49,
+          "gross_usd": 4806,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "Nerdook Productions",
+        "Adi Zhavo",
+        "Dimps Corporation"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Swordplay",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 212
+        },
+        {
+          "atom": "Fantasy",
+          "games": 168,
+          "recent": 88,
+          "recent_hits": 7,
+          "recent_median_reviews": 39
+        },
+        {
+          "atom": "Villain Protagonist",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 6
+        },
+        {
+          "atom": "Nostalgia",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Cartoony",
+          "games": 37,
+          "recent": 25,
+          "recent_hits": 2,
+          "recent_median_reviews": 76
+        }
+      ]
+    },
+    {
+      "rank": 51,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Time Manipulation",
+        "setting": "Lovecraftian",
+        "narrative": "Choices Matter",
+        "tone": "Epic",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.819,
+      "z_coherence": 2.029,
+      "z_unavailability": 1.503,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Balatro",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "Die in the Dungeon",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 1897,
+          "positive": 0.91,
+          "price": 11.24,
+          "gross_usd": 639668,
+          "peak_ccu": 166
+        },
+        {
+          "name": "FORWARD: Escape the Fold - Ultimate Edition",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 643,
+          "positive": 0.86,
+          "price": 4.99,
+          "gross_usd": 96257,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Hero of Fate",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 536,
+          "positive": 0.81,
+          "price": 0.89,
+          "gross_usd": 14311,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Spin Hero",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 534,
+          "positive": 0.79,
+          "price": 4.79,
+          "gross_usd": 76735,
+          "peak_ccu": 19
+        }
+      ],
+      "nearest_developers": [
+        "Awoker Games",
+        "Sad Socket",
+        "Remedy Entertainment"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Manipulation",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 61
+        },
+        {
+          "atom": "Lovecraftian",
+          "games": 10,
+          "recent": 5,
+          "recent_hits": 1,
+          "recent_median_reviews": 232
+        },
+        {
+          "atom": "Choices Matter",
+          "games": 78,
+          "recent": 46,
+          "recent_hits": 5,
+          "recent_median_reviews": 71
+        },
+        {
+          "atom": "Epic",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 52,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Swordplay",
+        "setting": "Fantasy",
+        "narrative": "Faith",
+        "tone": "Surreal",
+        "aesthetic": "Minimalist"
+      },
+      "F": 1.815,
+      "z_coherence": 2.26,
+      "z_unavailability": 1.148,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Commander Quest",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 2142,
+          "positive": 0.77,
+          "price": 9.59,
+          "gross_usd": 616253,
+          "peak_ccu": 91
+        },
+        {
+          "name": "Ruff Ghanor",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 747,
+          "positive": 0.91,
+          "price": 19.99,
+          "gross_usd": 447975,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Dog And Goblin",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 154,
+          "positive": 0.78,
+          "price": 4.79,
+          "gross_usd": 22129,
+          "peak_ccu": 3
+        },
+        {
+          "name": "Turtle Riders",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 96,
+          "positive": 0.77,
+          "price": 3.39,
+          "gross_usd": 9763,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Into the Restless Ruins",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 88,
+          "positive": 0.86,
+          "price": 10.49,
+          "gross_usd": 27693,
+          "peak_ccu": 11
+        }
+      ],
+      "nearest_developers": [
+        "Metthink",
+        "LEAP Game Studios",
+        "asraworks"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Swordplay",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 212
+        },
+        {
+          "atom": "Fantasy",
+          "games": 168,
+          "recent": 88,
+          "recent_hits": 7,
+          "recent_median_reviews": 39
+        },
+        {
+          "atom": "Faith",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 747
+        },
+        {
+          "atom": "Surreal",
+          "games": 11,
+          "recent": 7,
+          "recent_hits": 0,
+          "recent_median_reviews": 52
+        },
+        {
+          "atom": "Minimalist",
+          "games": 30,
+          "recent": 18,
+          "recent_hits": 1,
+          "recent_median_reviews": 53
+        }
+      ]
+    },
+    {
+      "rank": 53,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Underground",
+        "setting": "Submarine",
+        "narrative": "Faith",
+        "tone": "Wholesome",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.809,
+      "z_coherence": 1.558,
+      "z_unavailability": 2.186,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Primal Survivors",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 47,
+          "positive": 0.81,
+          "price": 0.99,
+          "gross_usd": 1395,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Balatro",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "Luck be a Landlord",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 10630,
+          "positive": 0.93,
+          "price": 4.99,
+          "gross_usd": 1591311,
+          "peak_ccu": 149
+        },
+        {
+          "name": "9 Kings",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 5252,
+          "positive": 0.93,
+          "price": 9.99,
+          "gross_usd": 1574024,
+          "peak_ccu": 6920
+        },
+        {
+          "name": "Shogun Showdown",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 4904,
+          "positive": 0.96,
+          "price": 7.49,
+          "gross_usd": 1101928,
+          "peak_ccu": 162
+        }
+      ],
+      "nearest_developers": [
+        "Odencat",
+        "Megapop",
+        "Philosophical School of Games"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Underground",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 20
+        },
+        {
+          "atom": "Submarine",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Faith",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 747
+        },
+        {
+          "atom": "Wholesome",
+          "games": 4,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 27
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 54,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Underground",
+        "setting": "Pirates",
+        "narrative": "Villain Protagonist",
+        "tone": "Nostalgia",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.808,
+      "z_coherence": 1.63,
+      "z_unavailability": 2.075,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Luck be a Landlord",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 10630,
+          "positive": 0.93,
+          "price": 4.99,
+          "gross_usd": 1591311,
+          "peak_ccu": 149
+        },
+        {
+          "name": "Fhtagn Simulator",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 524,
+          "positive": 0.9,
+          "price": 7.99,
+          "gross_usd": 125602,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Primal Survivors",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 47,
+          "positive": 0.81,
+          "price": 0.99,
+          "gross_usd": 1395,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Balatro",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "9 Kings",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 5252,
+          "positive": 0.93,
+          "price": 9.99,
+          "gross_usd": 1574024,
+          "peak_ccu": 6920
+        }
+      ],
+      "nearest_developers": [
+        "Terrible Toybox",
+        "Adi Zhavo",
+        "Megapop"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Underground",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 20
+        },
+        {
+          "atom": "Pirates",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 62
+        },
+        {
+          "atom": "Villain Protagonist",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 6
+        },
+        {
+          "atom": "Nostalgia",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 55,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Typing",
+        "setting": "Supernatural",
+        "narrative": "Politics",
+        "tone": "Funny",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.808,
+      "z_coherence": 1.849,
+      "z_unavailability": 1.746,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Cobalt Core",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 3512,
+          "positive": 0.97,
+          "price": 9.99,
+          "gross_usd": 1052546,
+          "peak_ccu": 36
+        },
+        {
+          "name": "Necroking",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 628,
+          "positive": 0.84,
+          "price": 1.99,
+          "gross_usd": 37491,
+          "peak_ccu": 89
+        },
+        {
+          "name": "Crush the Industry",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 250,
+          "positive": 0.93,
+          "price": 7.49,
+          "gross_usd": 56175,
+          "peak_ccu": 17
+        },
+        {
+          "name": "Curtain Call",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 152,
+          "positive": 0.88,
+          "price": 5.59,
+          "gross_usd": 25490,
+          "peak_ccu": 4
+        },
+        {
+          "name": "Million Monster Militia",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 86,
+          "positive": 0.9,
+          "price": 9.99,
+          "gross_usd": 25774,
+          "peak_ccu": 4
+        }
+      ],
+      "nearest_developers": [
+        "Sempiternal Rain",
+        "ARTE France",
+        "Kyle Seeley"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Typing",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 94
+        },
+        {
+          "atom": "Supernatural",
+          "games": 6,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 190
+        },
+        {
+          "atom": "Politics",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Funny",
+          "games": 26,
+          "recent": 15,
+          "recent_hits": 1,
+          "recent_median_reviews": 96
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 56,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Time Manipulation",
+        "setting": "Pirates",
+        "narrative": "Female Protagonist",
+        "tone": "Unforgiving",
+        "aesthetic": "Ambient"
+      },
+      "F": 1.807,
+      "z_coherence": 1.132,
+      "z_unavailability": 2.82,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Backpack Battles",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 14780,
+          "positive": 0.91,
+          "price": 11.99,
+          "gross_usd": 5316366,
+          "peak_ccu": 1806
+        },
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "月圆之夜 (Night of Full Moon)",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 10432,
+          "positive": 0.83,
+          "price": 0.0,
+          "gross_usd": 0,
+          "peak_ccu": 487
+        },
+        {
+          "name": "Wildfrost",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 8176,
+          "positive": 0.82,
+          "price": 11.99,
+          "gross_usd": 2940907,
+          "peak_ccu": 114
+        },
+        {
+          "name": "Backpack Hero",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 7692,
+          "positive": 0.88,
+          "price": 9.99,
+          "gross_usd": 2305292,
+          "peak_ccu": 248
+        }
+      ],
+      "nearest_developers": [
+        "Deep Green Games",
+        "Old School Vibes",
+        "SkyBrave"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Manipulation",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 61
+        },
+        {
+          "atom": "Pirates",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 62
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Unforgiving",
+          "games": 4,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 232
+        },
+        {
+          "atom": "Ambient",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 57,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Typing",
+        "setting": "Zombies",
+        "narrative": "Female Protagonist",
+        "tone": "Gothic",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.807,
+      "z_coherence": 2.307,
+      "z_unavailability": 1.056,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Alina of the Arena",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 3722,
+          "positive": 0.91,
+          "price": 8.24,
+          "gross_usd": 920078,
+          "peak_ccu": 64
+        },
+        {
+          "name": "Necroking",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 628,
+          "positive": 0.84,
+          "price": 1.99,
+          "gross_usd": 37491,
+          "peak_ccu": 89
+        },
+        {
+          "name": "White Night Dream",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 237,
+          "positive": 0.89,
+          "price": 0.99,
+          "gross_usd": 7038,
+          "peak_ccu": 1
+        },
+        {
+          "name": "ダンジョンアーティファクト",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 135,
+          "positive": 0.95,
+          "price": 9.99,
+          "gross_usd": 40459,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Bees vs Zombees",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 82,
+          "positive": 0.94,
+          "price": 4.79,
+          "gross_usd": 11783,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "Planescape Game Studio",
+        "G1 Playground",
+        "Spyridon Thalassinos"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Typing",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 94
+        },
+        {
+          "atom": "Zombies",
+          "games": 6,
+          "recent": 3,
+          "recent_hits": 1,
+          "recent_median_reviews": 628
+        },
+        {
+          "atom": "Female Protagonist",
+          "games": 36,
+          "recent": 15,
+          "recent_hits": 3,
+          "recent_median_reviews": 104
+        },
+        {
+          "atom": "Gothic",
+          "games": 2,
+          "recent": 2,
+          "recent_hits": 0,
+          "recent_median_reviews": 44
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 58,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Building",
+        "setting": "Horses",
+        "narrative": "Faith",
+        "tone": "Relaxing",
+        "aesthetic": "Hand-drawn"
+      },
+      "F": 1.806,
+      "z_coherence": 2.325,
+      "z_unavailability": 1.028,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Cardboard Town",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 1824,
+          "positive": 0.82,
+          "price": 3.99,
+          "gross_usd": 218332,
+          "peak_ccu": 12
+        },
+        {
+          "name": "Ruff Ghanor",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 747,
+          "positive": 0.91,
+          "price": 19.99,
+          "gross_usd": 447975,
+          "peak_ccu": 2
+        },
+        {
+          "name": "ROGUE LIGHT DECK BUILDER",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 549,
+          "positive": 0.96,
+          "price": 2.79,
+          "gross_usd": 45951,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Loopstructor",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 348,
+          "positive": 0.84,
+          "price": 6.99,
+          "gross_usd": 72975,
+          "peak_ccu": 0
+        },
+        {
+          "name": "ELEMENTAIL",
+          "shared_atoms": 3,
+          "year": 2026,
+          "reviews": 30,
+          "positive": 0.93,
+          "price": 8.99,
+          "gross_usd": 8091,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Cozy Bee Games",
+        "Stratera Games",
+        "Independent Arts Software"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Building",
+          "games": 19,
+          "recent": 12,
+          "recent_hits": 0,
+          "recent_median_reviews": 74
+        },
+        {
+          "atom": "Horses",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 662
+        },
+        {
+          "atom": "Faith",
+          "games": 2,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 747
+        },
+        {
+          "atom": "Relaxing",
+          "games": 39,
+          "recent": 27,
+          "recent_hits": 1,
+          "recent_median_reviews": 21
+        },
+        {
+          "atom": "Hand-drawn",
+          "games": 48,
+          "recent": 26,
+          "recent_hits": 2,
+          "recent_median_reviews": 75
+        }
+      ]
+    },
+    {
+      "rank": 59,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Archery",
+        "setting": "Snow",
+        "narrative": "Lore-Rich",
+        "tone": "Nostalgia",
+        "aesthetic": "Pixel Graphics"
+      },
+      "F": 1.806,
+      "z_coherence": 1.648,
+      "z_unavailability": 2.043,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Hero of Fate",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 536,
+          "positive": 0.81,
+          "price": 0.89,
+          "gross_usd": 14311,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Balatro",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "Luck be a Landlord",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 10630,
+          "positive": 0.93,
+          "price": 4.99,
+          "gross_usd": 1591311,
+          "peak_ccu": 149
+        },
+        {
+          "name": "9 Kings",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 5252,
+          "positive": 0.93,
+          "price": 9.99,
+          "gross_usd": 1574024,
+          "peak_ccu": 6920
+        },
+        {
+          "name": "Shogun Showdown",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 4904,
+          "positive": 0.96,
+          "price": 7.49,
+          "gross_usd": 1101928,
+          "peak_ccu": 162
+        }
+      ],
+      "nearest_developers": [
+        "Old School Vibes",
+        "Jagex Ltd",
+        "Planescape Game Studio"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Archery",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Snow",
+          "games": 1,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Lore-Rich",
+          "games": 10,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 486
+        },
+        {
+          "atom": "Nostalgia",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Pixel Graphics",
+          "games": 109,
+          "recent": 79,
+          "recent_hits": 5,
+          "recent_median_reviews": 34
+        }
+      ]
+    },
+    {
+      "rank": 60,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Swordplay",
+        "setting": "Bikes",
+        "narrative": "Transhumanism",
+        "tone": "Difficult",
+        "aesthetic": "Voxel"
+      },
+      "F": 1.806,
+      "z_coherence": 1.581,
+      "z_unavailability": 2.143,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Slay the Spire",
+          "shared_atoms": 2,
+          "year": 2019,
+          "reviews": 182277,
+          "positive": 0.98,
+          "price": 2.49,
+          "gross_usd": 13616091,
+          "peak_ccu": 15038
+        },
+        {
+          "name": "Balatro",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "Monster Train",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 21868,
+          "positive": 0.96,
+          "price": 7.49,
+          "gross_usd": 4913739,
+          "peak_ccu": 595
+        },
+        {
+          "name": "Chrono Ark",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 12267,
+          "positive": 0.9,
+          "price": 17.49,
+          "gross_usd": 6436494,
+          "peak_ccu": 286
+        },
+        {
+          "name": "Across the Obelisk",
+          "shared_atoms": 2,
+          "year": 2022,
+          "reviews": 11866,
+          "positive": 0.82,
+          "price": 9.99,
+          "gross_usd": 3556240,
+          "peak_ccu": 531
+        }
+      ],
+      "nearest_developers": [
+        "Doborog Games",
+        "G1 Playground",
+        "PiBoSo"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Swordplay",
+          "games": 3,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 212
+        },
+        {
+          "atom": "Bikes",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Transhumanism",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Difficult",
+          "games": 102,
+          "recent": 52,
+          "recent_hits": 10,
+          "recent_median_reviews": 70
+        },
+        {
+          "atom": "Voxel",
+          "games": 2,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 61,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Base-Building",
+        "setting": "Offroad",
+        "narrative": "Lore-Rich",
+        "tone": "Cute",
+        "aesthetic": "Cartoony"
+      },
+      "F": 1.801,
+      "z_coherence": 2.32,
+      "z_unavailability": 1.023,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Warriors of the Nile 2",
+          "shared_atoms": 3,
+          "year": 2022,
+          "reviews": 1106,
+          "positive": 0.88,
+          "price": 7.49,
+          "gross_usd": 248518,
+          "peak_ccu": 3
+        },
+        {
+          "name": "Dicefolk",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 893,
+          "positive": 0.9,
+          "price": 7.49,
+          "gross_usd": 200657,
+          "peak_ccu": 12
+        },
+        {
+          "name": "我的人生",
+          "shared_atoms": 3,
+          "year": 2025,
+          "reviews": 418,
+          "positive": 0.63,
+          "price": 5.59,
+          "gross_usd": 70098,
+          "peak_ccu": 9
+        },
+        {
+          "name": "Deck Hunter",
+          "shared_atoms": 3,
+          "year": 2019,
+          "reviews": 323,
+          "positive": 0.7,
+          "price": 2.99,
+          "gross_usd": 28973,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Monmusu Gladiator",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 175,
+          "positive": 0.95,
+          "price": 2.49,
+          "gross_usd": 13072,
+          "peak_ccu": 0
+        }
+      ],
+      "nearest_developers": [
+        "Bone Nail",
+        "KDream",
+        "Planescape Game Studio"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Base-Building",
+          "games": 17,
+          "recent": 12,
+          "recent_hits": 1,
+          "recent_median_reviews": 234
+        },
+        {
+          "atom": "Offroad",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Lore-Rich",
+          "games": 10,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 486
+        },
+        {
+          "atom": "Cute",
+          "games": 68,
+          "recent": 40,
+          "recent_hits": 5,
+          "recent_median_reviews": 48
+        },
+        {
+          "atom": "Cartoony",
+          "games": 37,
+          "recent": 25,
+          "recent_hits": 2,
+          "recent_median_reviews": 76
+        }
+      ]
+    },
+    {
+      "rank": 62,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Building",
+        "setting": "Horses",
+        "narrative": "Transhumanism",
+        "tone": "Wholesome",
+        "aesthetic": "Ambient"
+      },
+      "F": 1.798,
+      "z_coherence": 1.307,
+      "z_unavailability": 2.535,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Backpack Hero",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 7692,
+          "positive": 0.88,
+          "price": 9.99,
+          "gross_usd": 2305292,
+          "peak_ccu": 248
+        },
+        {
+          "name": "Cardboard Town",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 1824,
+          "positive": 0.82,
+          "price": 3.99,
+          "gross_usd": 218332,
+          "peak_ccu": 12
+        },
+        {
+          "name": "Terracards",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 696,
+          "positive": 0.85,
+          "price": 6.29,
+          "gross_usd": 131335,
+          "peak_ccu": 11
+        },
+        {
+          "name": "Epic Auto Towers",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 662,
+          "positive": 0.71,
+          "price": 11.99,
+          "gross_usd": 238121,
+          "peak_ccu": 33
+        },
+        {
+          "name": "ORX",
+          "shared_atoms": 2,
+          "year": 2022,
+          "reviews": 627,
+          "positive": 0.72,
+          "price": 9.99,
+          "gross_usd": 187911,
+          "peak_ccu": 5
+        }
+      ],
+      "nearest_developers": [
+        "AHEARTFULOFGAMES",
+        "Independent Arts Software",
+        "Moonroof Studios"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Building",
+          "games": 19,
+          "recent": 12,
+          "recent_hits": 0,
+          "recent_median_reviews": 74
+        },
+        {
+          "atom": "Horses",
+          "games": 1,
+          "recent": 1,
+          "recent_hits": 0,
+          "recent_median_reviews": 662
+        },
+        {
+          "atom": "Transhumanism",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Wholesome",
+          "games": 4,
+          "recent": 4,
+          "recent_hits": 0,
+          "recent_median_reviews": 27
+        },
+        {
+          "atom": "Ambient",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 63,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Minigames",
+        "setting": "Submarine",
+        "narrative": "Choices Matter",
+        "tone": "Relaxing",
+        "aesthetic": "Comic Book"
+      },
+      "F": 1.797,
+      "z_coherence": 2.172,
+      "z_unavailability": 1.233,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Balatro",
+          "shared_atoms": 3,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "Griftlands",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 13950,
+          "positive": 0.94,
+          "price": 6.79,
+          "gross_usd": 2841615,
+          "peak_ccu": 74
+        },
+        {
+          "name": "LuckLand",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 445,
+          "positive": 0.95,
+          "price": 4.04,
+          "gross_usd": 53934,
+          "peak_ccu": 1
+        },
+        {
+          "name": "Roll",
+          "shared_atoms": 3,
+          "year": 2021,
+          "reviews": 408,
+          "positive": 0.92,
+          "price": 4.99,
+          "gross_usd": 61077,
+          "peak_ccu": 0
+        },
+        {
+          "name": "White Night Dream",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 237,
+          "positive": 0.89,
+          "price": 0.99,
+          "gross_usd": 7038,
+          "peak_ccu": 1
+        }
+      ],
+      "nearest_developers": [
+        "KDream",
+        "Big Blue Bubble",
+        "Renka"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Minigames",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Submarine",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Choices Matter",
+          "games": 78,
+          "recent": 46,
+          "recent_hits": 5,
+          "recent_median_reviews": 71
+        },
+        {
+          "atom": "Relaxing",
+          "games": 39,
+          "recent": 27,
+          "recent_hits": 1,
+          "recent_median_reviews": 21
+        },
+        {
+          "atom": "Comic Book",
+          "games": 11,
+          "recent": 9,
+          "recent_hits": 2,
+          "recent_median_reviews": 51
+        }
+      ]
+    },
+    {
+      "rank": 64,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Character Customization",
+        "setting": "Bikes",
+        "narrative": "Satire",
+        "tone": "Relaxing",
+        "aesthetic": "Voxel"
+      },
+      "F": 1.796,
+      "z_coherence": 1.967,
+      "z_unavailability": 1.541,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Balatro",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 153566,
+          "positive": 0.98,
+          "price": 12.74,
+          "gross_usd": 58692925,
+          "peak_ccu": 17123
+        },
+        {
+          "name": "Tower Tactics: Liberation",
+          "shared_atoms": 2,
+          "year": 2023,
+          "reviews": 1126,
+          "positive": 0.89,
+          "price": 6.49,
+          "gross_usd": 219232,
+          "peak_ccu": 11
+        },
+        {
+          "name": "Mech Armada",
+          "shared_atoms": 2,
+          "year": 2022,
+          "reviews": 639,
+          "positive": 0.81,
+          "price": 3.99,
+          "gross_usd": 76488,
+          "peak_ccu": 2
+        },
+        {
+          "name": "ROGUE LIGHT DECK BUILDER",
+          "shared_atoms": 2,
+          "year": 2025,
+          "reviews": 549,
+          "positive": 0.96,
+          "price": 2.79,
+          "gross_usd": 45951,
+          "peak_ccu": 2
+        },
+        {
+          "name": "Solitairica",
+          "shared_atoms": 2,
+          "year": 2016,
+          "reviews": 539,
+          "positive": 0.77,
+          "price": 4.99,
+          "gross_usd": 80688,
+          "peak_ccu": 5
+        }
+      ],
+      "nearest_developers": [
+        "G1 Playground",
+        "AppleCoffee",
+        "RPGames"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Character Customization",
+          "games": 13,
+          "recent": 6,
+          "recent_hits": 0,
+          "recent_median_reviews": 41
+        },
+        {
+          "atom": "Bikes",
+          "games": 0,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        },
+        {
+          "atom": "Satire",
+          "games": 2,
+          "recent": 2,
+          "recent_hits": 0,
+          "recent_median_reviews": 138
+        },
+        {
+          "atom": "Relaxing",
+          "games": 39,
+          "recent": 27,
+          "recent_hits": 1,
+          "recent_median_reviews": 21
+        },
+        {
+          "atom": "Voxel",
+          "games": 2,
+          "recent": 0,
+          "recent_hits": 0,
+          "recent_median_reviews": null
+        }
+      ]
+    },
+    {
+      "rank": 65,
+      "atoms": {
+        "genre": "Roguelike Deckbuilder",
+        "mechanic": "Time Manipulation",
+        "setting": "Mythology",
+        "narrative": "Satire",
+        "tone": "Dark",
+        "aesthetic": "2.5D"
+      },
+      "F": 1.794,
+      "z_coherence": 2.073,
+      "z_unavailability": 1.375,
+      "games_with_all_atoms": 0,
+      "nearest_games": [
+        {
+          "name": "Draft of Darkness",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 309,
+          "positive": 0.94,
+          "price": 5.99,
+          "gross_usd": 55527,
+          "peak_ccu": 5
+        },
+        {
+          "name": "Godfist",
+          "shared_atoms": 3,
+          "year": 2023,
+          "reviews": 32,
+          "positive": 0.91,
+          "price": 1.39,
+          "gross_usd": 1334,
+          "peak_ccu": 0
+        },
+        {
+          "name": "Ring of Pain",
+          "shared_atoms": 2,
+          "year": 2020,
+          "reviews": 4805,
+          "positive": 0.92,
+          "price": 5.99,
+          "gross_usd": 863458,
+          "peak_ccu": 32
+        },
+        {
+          "name": "Banners of Ruin",
+          "shared_atoms": 2,
+          "year": 2021,
+          "reviews": 3053,
+          "positive": 0.79,
+          "price": 4.99,
+          "gross_usd": 457034,
+          "peak_ccu": 9
+        },
+        {
+          "name": "Menace from the Deep",
+          "shared_atoms": 2,
+          "year": 2024,
+          "reviews": 1704,
+          "positive": 0.85,
+          "price": 9.34,
+          "gross_usd": 477460,
+          "peak_ccu": 28
+        }
+      ],
+      "nearest_developers": [
+        "Dejobaan Games",
+        "Megapop",
+        "Digital Crafter"
+      ],
+      "market_base": [
+        "Roguelike Deckbuilder"
+      ],
+      "ingredients": [
+        {
+          "atom": "Time Manipulation",
+          "games": 3,
+          "recent": 3,
+          "recent_hits": 0,
+          "recent_median_reviews": 61
+        },
+        {
+          "atom": "Mythology",
+          "games": 19,
+          "recent": 11,
+          "recent_hits": 0,
+          "recent_median_reviews": 60
+        },
+        {
+          "atom": "Satire",
+          "games": 2,
+          "recent": 2,
+          "recent_hits": 0,
+          "recent_median_reviews": 138
+        },
+        {
+          "atom": "Dark",
+          "games": 22,
+          "recent": 10,
+          "recent_hits": 1,
+          "recent_median_reviews": 170
+        },
+        {
+          "atom": "2.5D",
+          "games": 7,
+          "recent": 5,
+          "recent_hits": 0,
+          "recent_median_reviews": 10
+        }
+      ]
+    }
+  ]
+}

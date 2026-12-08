@@ -1,6 +1,7 @@
 # raw dataset and caches (re-download / rebuild, see README)
 data/games.csv
 data/corpus.pkl
+data/market.pkl
 data/llm/batch_state.json
 __pycache__/
 *.pyc

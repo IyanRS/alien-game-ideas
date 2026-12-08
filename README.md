@@ -287,6 +287,62 @@ atoms would need sources outside games.
 LLM judges are useful for cheap, consistent comparisons between versions of this tool. They don't stand in
 for a human reader: they disagree with the one we have and can't see repetition across a set.
 
+## Anchored mode and market numbers
+
+A designer usually starts from something: a genre they know, a mechanic they want to build. `--anchor` fixes
+those atoms and searches only the other slots:
+
+```
+python sample.py --anchor "Roguelike Deckbuilder" --beta 0.4 --k 15
+python sample.py --anchor Fishing "Online Co-Op" --k 15            # an anchor's facet is added if missing
+python sample.py --atoms llm --facets genre mechanic premise mood ambience --anchor "Colony Sim"
+```
+
+- A name can be any unique part of an atom name; an ambiguous one lists the matches.
+- z-scores are measured against random sets *with the same anchors*, so the floors mean "coherent and
+  unavailable for an idea built on this anchor".
+- Overlap and reuse limits in selection count the free slots only, since every idea shares the anchors.
+
+### Steam numbers (`market.py`)
+
+`market.py` reads every released game with tags (83.7k, snapshot to December 2026), including the ones with
+fewer than 20 reviews that the sampler's corpus drops, so flops are counted. Per game: reviews (the usual
+sales proxy), list price, rough gross (reviews × 30 × price, an order of magnitude only), and peak concurrent
+players at snapshot time (is anyone still playing it?). "Recent" means released in the last 3 years. A hit is
+≥ 1,000 reviews (about 30k owners) and a flop is < 10.
+
+Every idea in `sample.py`'s output now carries:
+- **nearest games** with year, reviews, positive share, price, gross and current players. Ties go to the
+  better-selling game. In anchored mode only games that have the anchors count, so these are the competitors.
+- **ingredients**: for each other Steam-tag atom, how many games combine it with the base (the anchors, or
+  the genre when nothing is anchored), how many of those are recent, and how many were hits. This shows which
+  parts of an idea are proven next to the anchor and which have never been tried, which is where both the
+  novelty and the risk are. Story, mood and ambience atoms have no Steam numbers and are skipped.
+- `anchor_market` (once per file): supply, trend and hit/flop rates for the anchor on its own, as a baseline.
+
+Example (`ideas_anchor_roguelike-deckbuilder_beta0.4.json`): the anchor has 443 games, 240 of them recent
+(trend 2.3×: a crowded, growing field), and 9% of the recent ones are hits. A typical idea mixes
+proven ingredients (Pixel Graphics 109 games, Choices Matter 78) with one or two untried ones (Western 3,
+Werewolves 0, Underwater 0).
+
+### Why the numbers aren't in the score
+
+Giving each atom a sales value and adding it to F looks tempting, but the per-atom table
+(`python market.py atoms`, saved as `market_atoms.csv`) shows three problems:
+
+- **Tags follow success.** Players add tags, and they add more of them, and evaluative ones, to games that
+  sold. *Great Soundtrack* has a 54% hit rate but a trend of 0.1: new games haven't had time to collect it.
+  Recent games with 20+ tags have 4× the median reviews of those with 8. Part of any atom's "value" is
+  reverse causation.
+- **Sales concentrate.** The top 10 atoms of each facet take 52–69% of recent review volume. A sales term
+  would pull every idea toward the same few atoms, the repetition the reuse penalty exists to prevent.
+- **"Dead" and "bad" are different things.** Fighting is shrinking (trend 0.56) yet 18% of its recent games
+  are hits, because few new ones compete. Hidden Object is growing (1.34) with a 1% hit rate and 52% flops.
+  Across atoms, growth tells you nothing about the hit rate (Spearman −0.05).
+
+So the numbers are shown next to each idea, not optimised. They describe the neighbourhood an idea lands in;
+judging it is the designer's job.
+
 ## Known limitations
 
 - **Seven-atom sets are sparse on a 5k-game trial.** Story-atom ideas reach only z(C) of about +1 to +2.7, and
