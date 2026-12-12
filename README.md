@@ -1,6 +1,7 @@
 # Alien game ideas
 
-A prototype that applies *The Alien Space of Science* (arXiv 2603.01092) to video game ideas. It looks for
+A prototype that applies [*The Alien Space of Science: Sampling Coherent but Cognitively Unavailable Research
+Directions*](https://arxiv.org/abs/2603.01092) (Artiles et al., 2026) to video game ideas. It looks for
 combinations of genre, mechanic, setting, story, tone and aesthetic that **make sense** (coherent) but that
 **no existing developer is close to** (cognitively unavailable). Claude then turns each combination into a pitch.
 
