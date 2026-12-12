@@ -1,6 +1,6 @@
 # Blind review
 
-Sources are hidden. Rate each pitch, then run `python blind.py --score blind_review.md`.
+Sources are hidden. Rate each pitch, then run `python blind.py --score results/review/blind_review.md`.
 
 ---
 

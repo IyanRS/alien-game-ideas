@@ -1,6 +1,6 @@
 # Revisión a ciegas
 
-Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ por un número) y luego ejecuta `python blind.py --score blind_review_es.md`.
+Las fuentes están ocultas. Valora cada propuesta del 1 al 5 (sustituye cada _ por un número) y luego ejecuta `python blind.py --score results/review/blind_review_es.md`.
 
 ---
 

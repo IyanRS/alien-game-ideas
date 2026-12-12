@@ -15,6 +15,7 @@ from pathlib import Path
 import anthropic
 
 from decode import MODEL, SYSTEM
+from paths import PITCHES, out_path
 
 FORMAT = SYSTEM.split("Format (markdown, under 350 words):", 1)[1]
 SYSTEM_BASE = ("You are a senior game designer. Pitch original video game ideas that are unusual but coherent: "
@@ -69,7 +70,7 @@ def main():
     except anthropic.AuthenticationError:
         raise SystemExit("No Claude API credentials. Run `ant auth login` or set ANTHROPIC_API_KEY.")
 
-    out = Path(f"pitches_baseline_{args.mode}{'' if args.n <= 15 else args.n}.md")
+    out = out_path(PITCHES, f"pitches_baseline_{args.mode}{'' if args.n <= 15 else args.n}.md")
     sections = [f"# Baseline pitches ({args.mode}, plain Claude)\n"]
     sections += [f"## {i}. baseline\n\n{t}\n" for i, t in enumerate(texts, 1) if t]
     out.write_text("\n".join(sections), encoding="utf-8")

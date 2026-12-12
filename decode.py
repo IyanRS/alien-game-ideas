@@ -1,7 +1,7 @@
 """Turn sampled atom sets into readable game pitches with Claude.
 
-    python decode.py ideas_beta0.5.json              # calls the API, writes pitches_beta0.5.md
-    python decode.py ideas_beta0.5.json --dry-run    # only writes the prompts
+    python decode.py results/ideas/ideas_beta0.5.json   # calls the API, writes results/pitches/pitches_beta0.5.md
+    python decode.py results/ideas/ideas_beta0.5.json --dry-run   # only writes the prompts
 
 Credentials: `ant auth login`, or set ANTHROPIC_API_KEY.
 """
@@ -12,6 +12,8 @@ import json
 from pathlib import Path
 
 import anthropic
+
+from paths import PITCHES, out_path
 
 MODEL = "claude-opus-5-5"
 
@@ -61,7 +63,7 @@ def main():
     stem = Path(args.ideas).stem.replace("ideas", "pitches")
 
     if args.dry_run:
-        out = Path(f"{stem}_prompts.md")
+        out = out_path(PITCHES, f"{stem}_prompts.md")
         parts = [f"## System\n\n{SYSTEM}\n"]
         parts += [f"## Idea {i['rank']}\n\n{prompt_for(i, data['facets'])}\n" for i in ideas]
         out.write_text("\n".join(parts), encoding="utf-8")
@@ -103,7 +105,7 @@ def main():
         results = list(pool.map(pitch, ideas))   # keeps rank order
     sections = [f"# Pitches (beta = {data['beta']})\n"] + [r for r in results if r]
 
-    out = Path(f"{stem}.md")
+    out = out_path(PITCHES, f"{stem}.md")
     out.write_text("\n".join(sections), encoding="utf-8")
     print(f"wrote {out}")
 

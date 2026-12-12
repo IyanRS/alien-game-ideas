@@ -9,6 +9,8 @@ import json
 
 import numpy as np
 
+from paths import IDEAS, out_path
+
 from alien import (DEFAULT_IDEA_FACETS, Availability, Coherence, Scorer, exact_matches,
                    get_corpus, local_search, nearest_games, random_faceted_sets, select_diverse)
 
@@ -68,7 +70,7 @@ def main():
     # runners-up that are not near-duplicates of a chosen idea: nothing good is silently dropped
     reserve = [describe(r, i) for r, i in enumerate(reserve[:args.reserve], len(ideas) + 1)]
 
-    out = args.out or f"ideas_{'llm_' if args.atoms == 'llm' else ''}beta{args.beta:.1f}.json"
+    out = args.out or out_path(IDEAS, f"ideas_{'llm_' if args.atoms == 'llm' else ''}beta{args.beta:.1f}.json")
     with open(out, "w", encoding="utf-8") as f:
         json.dump({"beta": args.beta, "atoms": args.atoms, "facets": args.facets,
                    "reuse_penalty": args.reuse_penalty, "ideas": ideas, "reserve": reserve}, f, indent=2, ensure_ascii=False)

@@ -6,7 +6,7 @@
 Judges: Claude Opus 5.5 and Claude Sonnet 5.5 (--judges). Two models from one family still share tastes, and
 the plain-Claude baseline is close to their own default style, so check judges against human ratings before
 trusting them: `absolute` reports agreement with any ratings already filled in blind_review_es.md / blind_review.md.
-Results are cached in data/llm/judge_cache.json and summaries written to judge_absolute.json / judge_pairwise.json.
+Results are cached in data/llm/judge_cache.json and summaries written to results/eval/judge_absolute.json / judge_pairwise.json.
 """
 
 import argparse
@@ -23,6 +23,7 @@ import numpy as np
 
 from blind import KEY, RATING_RE, pitches
 from llm_atoms import LLM_DIR
+from paths import EVAL, REVIEW, out_path
 
 CACHE = LLM_DIR / "judge_cache.json"
 JUDGES = {"opus": "claude-opus-5-5", "sonnet": "claude-sonnet-5-5"}
@@ -90,9 +91,9 @@ def run(jobs, fn, workers=8):
 def human_ratings():
     """Filled-in ratings from the review files, by pitch id: (originality, coherence, want)."""
     out = {}
-    for path in ("blind_review.md", "blind_review_es.md"):
-        if Path(path).exists():
-            text = Path(path).read_text(encoding="utf-8")
+    for path in (REVIEW / "blind_review.md", REVIEW / "blind_review_es.md"):
+        if path.exists():
+            text = path.read_text(encoding="utf-8")
             for pid, block in re.findall(r"^## (P\d+)\n(.*?)(?=^## P\d+|\Z)", text, flags=re.M | re.S):
                 m = re.search(RATING_RE, block)
                 if m:
@@ -107,7 +108,7 @@ def spearman(a, b):
 
 def cmd_absolute(args, judge):
     key = json.loads(KEY.read_text())
-    text = Path("blind_review.md").read_text(encoding="utf-8")
+    text = (REVIEW / "blind_review.md").read_text(encoding="utf-8")
     items = {pid: re.split(r"^\*\*Rating:\*\*", b, flags=re.M)[0].strip().replace("#### ", "### ", 1)
              for pid, b in re.findall(r"^## (P\d+)\n(.*?)(?=^---\s*$|^## P\d+|\Z)", text, flags=re.M | re.S)}
     jobs = [(j, pid) for j in args.judges for pid in items]
@@ -144,8 +145,9 @@ def cmd_absolute(args, judge):
             rho = [spearman([human[p][i] for p in common], [scores[j][p][i] for p in common]) for i in range(3)]
             report["agreement_with_human"][j] = {"n": len(common), **dict(zip(CRITERIA, np.round(rho, 2).tolist()))}
             print(f"  {j:7} " + ", ".join(f"{c} {r:+.2f}" for c, r in zip(CRITERIA, rho)))
-    Path("judge_absolute.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
-    print("-> judge_absolute.json")
+    out = out_path(EVAL, "judge_absolute.json")
+    out.write_text(json.dumps(report, indent=1), encoding="utf-8")
+    print(f"-> {out}")
 
 
 def cmd_pairwise(args, judge):
@@ -193,6 +195,7 @@ def cmd_pairwise(args, judge):
         print(f"  {j:7} " + ", ".join(f"{c} {rate[c]:.2f} [{ci[c][0]:.2f}-{ci[c][1]:.2f}]" for c in CRITERIA)
               + f"   (first-shown pitch wins originality {first_wins:.0%})")
     out = Path(args.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(report, indent=1), encoding="utf-8")
     print(f"-> {out}")
 
@@ -208,7 +211,7 @@ def main():
     p.add_argument("--pairs", type=int, default=30)
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--judges", nargs="+", default=list(JUDGES), choices=list(JUDGES))
-    p.add_argument("--out", default="judge_pairwise.json")
+    p.add_argument("--out", default=str(EVAL / "judge_pairwise.json"))
     args = ap.parse_args()
     try:
         judge = Judge()
