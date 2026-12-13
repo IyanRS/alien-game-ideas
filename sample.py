@@ -29,7 +29,7 @@ import numpy as np
 from alien import (DEFAULT_IDEA_FACETS, Availability, Coherence, Scorer, exact_matches, find_atom,
                    get_corpus, local_search, nearest_game_ids, random_faceted_sets, select_diverse)
 from market import HIT_REVIEWS, fmt_money, game_card, ingredients, load_market, neighbourhood
-
+from paths import IDEAS, out_path
 
 
 def main():
@@ -153,9 +153,9 @@ def main():
         out = args.out
     elif anchors:
         slug = re.sub(r"[^a-z0-9]+", "-", "_".join(anchors).lower()).strip("-")
-        out = f"ideas_{'llm_' if args.atoms == 'llm' else ''}anchor_{slug}_beta{args.beta:.1f}.json"
+        out = out_path(IDEAS, f"ideas_{'llm_' if args.atoms == 'llm' else ''}anchor_{slug}_beta{args.beta:.1f}.json")
     else:
-        out = f"ideas_{'llm_' if args.atoms == 'llm' else ''}{'outside-' + args.outside + '_' if args.outside else ''}beta{args.beta:.1f}.json"
+        out = out_path(IDEAS, f"ideas_{'llm_' if args.atoms == 'llm' else ''}{'outside-' + args.outside + '_' if args.outside else ''}beta{args.beta:.1f}.json")
     anchor_market = neighbourhood(market, anchors) if (market is not None and anchors) else None
     with open(out, "w", encoding="utf-8") as f:
         json.dump({"beta": args.beta, "atoms": args.atoms, "outside": args.outside,

@@ -48,6 +48,7 @@ import pandas as pd
 import requests
 
 from alien import LLM_DIR, Coherence, get_corpus
+from paths import EVAL
 from validate import auc, faceted_set_of
 
 STORY = ["premise", "conflict", "theme", "protagonist", "place", "mood", "ambience"]
@@ -258,7 +259,7 @@ def main():
                     help="effort for a Claude --llm")
     ap.add_argument("--chat-url", default="http://localhost:1234/v1/chat/completions")
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--out", default="bridge.json")
+    ap.add_argument("--out", default=str(EVAL / "bridge.json"))
     args = ap.parse_args()
     picker = Picker(args.chat_url, args.llm, effort=args.effort) if args.llm else None
 
@@ -464,6 +465,7 @@ def main():
             report["claude_usage"] = {**picker.usage, "new_calls": picker.calls, "effort": args.effort}
             print(f"\nClaude: {picker.calls} new calls, {picker.usage['input']:,} input and "
                   f"{picker.usage['output']:,} output tokens")
+    Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     Path(args.out).write_text(json.dumps(report, indent=2))
 
 

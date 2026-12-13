@@ -14,6 +14,8 @@ from itertools import combinations
 import numpy as np
 import pandas as pd
 
+from paths import EVAL, out_path
+
 from alien import (DEFAULT_IDEA_FACETS, Availability, Coherence, Scorer, get_corpus,
                    random_faceted_sets)
 
@@ -151,7 +153,7 @@ def main():
     for e in examples:
         print("  ", e)
 
-    with open("validation.json" if args.atoms == "tags" else "validation_llm.json", "w", encoding="utf-8") as f:
+    with open(out_path(EVAL, "validation.json" if args.atoms == "tags" else "validation_llm.json"), "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2)
 
 

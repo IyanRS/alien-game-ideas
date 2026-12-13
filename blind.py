@@ -1,17 +1,18 @@
 """Blind comparison of pitch sets, plus a diversity measure.
 
-    python blind.py pitches_llm_beta0.5.md pitches_baseline_independent.md --n 15
+    python blind.py results/pitches/pitches_llm_beta0.5.md results/pitches/pitches_baseline_independent.md --n 15
     python blind.py a.md b.md:30 --n 15      # file:n overrides --n for that file
-        -> blind_review.md   pitches shuffled, sources hidden, a rating line under each
-        -> blind_key.json    which pitch came from which file
+        -> results/review/blind_review.md   pitches shuffled, sources hidden, a rating line under each
+        -> results/review/blind_key.json    which pitch came from which file (gitignored)
         -> prints diversity per source (no API calls)
 
 After rating, fill in the scores in blind_review.md and run
-    python blind.py --score blind_review.md
+    python blind.py --score results/review/blind_review.md
 
---out names another review file (its key goes next to it as <name>_key.json), so earlier reviews are kept:
+--out names another review file (its key goes next to it as <name>_key.json), so earlier reviews are kept;
+a bare file name goes in results/review/:
     python blind.py a.md b.md --out blind_review_outside.md
-    python blind.py --score blind_review_outside.md      # or its translation, blind_review_outside_es.md
+    python blind.py --score results/review/blind_review_outside.md   # or its translation, blind_review_outside_es.md
 """
 
 import argparse
@@ -22,8 +23,10 @@ from pathlib import Path
 
 import numpy as np
 
-KEY = Path("blind_key.json")
-REVIEW = Path("blind_review.md")
+from paths import REVIEW as REVIEW_DIR
+
+KEY = REVIEW_DIR / "blind_key.json"
+REVIEW = REVIEW_DIR / "blind_review.md"
 RATING_LINE = "**Rating:** originality _/5 · coherence _/5 · want to make it _/5"
 RATING_RE = (r"(?:originality|originalidad) (\d)\s*/5 · (?:coherence|coherencia) (\d)\s*/5 · "
              r"(?:want to make it|ganas de hacerlo) (\d)\s*/5")   # also matches translate_review.py's Spanish line
@@ -85,6 +88,9 @@ def key_for(review):
 
 
 def build(files, n, seed, review=REVIEW):
+    review = Path(review)
+    if review.parent == Path("."):
+        review = REVIEW_DIR / review      # a bare name goes with the other reviews
     rng = random.Random(seed)
     items = []
     print(f"{'source':45s} {'n':>3s} {'Vendi':>6s} {'near-dup':>9s} {'mean cos':>9s}")
@@ -97,13 +103,14 @@ def build(files, n, seed, review=REVIEW):
         print(f"{f:45s} {len(ps):3d} {v:6.1f} {near:9.0%} {mc:9.3f}")
         items += [(f, p) for p in ps]
     rng.shuffle(items)
-    lines = ["# Blind review\n", f"Sources are hidden. Rate each pitch, then run `python blind.py --score {review}`.\n"]
+    lines = ["# Blind review\n", f"Sources are hidden. Rate each pitch, then run `python blind.py --score {review.as_posix()}`.\n"]
     key = {}
     for i, (f, p) in enumerate(items, 1):
         pid = f"P{i:02d}"
-        key[pid] = f
+        key[pid] = Path(f).name
         lines.append(f"---\n\n## {pid}\n\n{p.replace('### ', '#### ', 1)}\n\n{RATING_LINE}\n")
-    Path(review).write_text("\n".join(lines), encoding="utf-8")
+    review.parent.mkdir(parents=True, exist_ok=True)
+    review.write_text("\n".join(lines), encoding="utf-8")
     key_for(review).write_text(json.dumps(key, indent=2))
     print(f"{len(items)} pitches -> {review} (key in {key_for(review)}; don't open it before rating)")
 

@@ -1,8 +1,47 @@
 # Alien game ideas
 
-A prototype that applies *The Alien Space of Science* (arXiv 2603.01092) to video game ideas. It looks for
+A prototype that applies [*The Alien Space of Science: Sampling Coherent but Cognitively Unavailable Research
+Directions*](https://arxiv.org/abs/2603.01092) (Artiles et al., 2026) to video game ideas. It looks for
 combinations of genre, mechanic, setting, story, tone and aesthetic that **make sense** (coherent) but that
 **no existing developer is close to** (cognitively unavailable). Claude then turns each combination into a pitch.
+
+This is a research experiment, not a product: the question is whether the paper's method finds game ideas
+that plain LLM brainstorming doesn't.
+
+## Findings at a glance
+
+- **The coherence model predicts what gets made next.** Trained on Steam games released before 2023, its top 1%
+  of never-before-seen combinations holds 21× chance of the combinations that later appeared in at least 3
+  games, and 31× with Claude-extracted story atoms. The paper reports 36× on its own data.
+- **The sampler covers more ground than plain Claude.** Over 100 pitches against 95 from plain Opus, it uses
+  more distinct concepts on every facet, including the four it never steers (conflict: 38 vs 28 effective
+  atoms). Plain Opus has a strong house style: 40 of its 95 pitches are about working an everyday job.
+- **It wins on appeal, not on originality.** In blind head-to-head judging at β = 0.5, Opus and Sonnet
+  prefer the sampler's pitches about 9 times in 10 for appeal but find plain Opus more original. Raising β
+  doesn't close the gap: ideas no developer has built yet still read as mashups of familiar game parts.
+- **Subjects from outside games buy originality at the cost of appeal.** Premises like a court interpreter or
+  hired mourners, bridged into the sampler, beat the normal sampler on originality 0.85 of the time in Opus's
+  head-to-head judging, but lose on appeal; plain Opus is still the most original, and the most repetitive as a slate.
+- **LLM judges are not a stand-in for people.** They agree with each other (rank correlation 0.63–0.79)
+  but not with human ratings (−0.09 to +0.27), and they can't see repetition across a set.
+
+To see the output, start with [`pitches_llm5_prompt2.md`](results/pitches/pitches_llm5_prompt2.md)
+(current sampler and prompt) and compare it with
+[`pitches_baseline_batch100.md`](results/pitches/pitches_baseline_batch100.md) (plain Opus).
+
+## Repository layout
+
+| path | contents |
+|---|---|
+| `*.py` | the pipeline: `alien.py` (models), `sample.py`, `decode.py`, `validate.py`, evaluation scripts; `market.py` (Steam numbers), `bridge.py` / `outside.py` (atoms from outside games), `expand.py` (grow a concept brief) |
+| `paths.py` | where every script writes by default (the `results/` folders below) |
+| [`concepts/`](concepts) | developers' concept briefs for `expand.py` |
+| [`results/ideas/`](results/ideas) | sampled atom sets with scores, nearest real games and developers |
+| [`results/pitches/`](results/pitches) | Claude's pitches from the sampler and from the plain-Claude baselines |
+| [`results/eval/`](results/eval) | validation, concept coverage, LLM-judge and bridge summaries, per-atom market table |
+| [`results/review/`](results/review) | blind review sheets for human rating (English and Spanish) |
+| [`results/concepts/`](results/concepts) | `expand.py` directions for a concept (the answer key is gitignored) |
+| [`data/llm/`](data/llm) | extracted story atoms, vocabulary and API caches, so reruns don't pay again |
 
 ## Pipeline
 
@@ -13,12 +52,12 @@ combinations of genre, mechanic, setting, story, tone and aesthetic that **make 
 | Coherence C | 43M-parameter transformer, set log-likelihood | pairwise log-linear model: smoothed PMI + low-rank prior + tag frequency (`alien.Coherence`) |
 | Availability | dual encoder over author repertoires | developer repertoires: smoothed per-tag lift; median of the 10 closest developers (`alien.Availability`) |
 | Sampling | score all 3.4M triples | one atom per facet (6 by default); local search with soft floors on both scores, then diverse selection (`sample.py`) |
-| Decoder | Claude turns atoms into an idea | `decode.py` (Claude Opus 5.5) |
+| Decoder | Claude turns atoms into an idea | `decode.py` (Claude Sonnet 5.5; Opus 5.5 for the batches before December 2026) |
 
 Score: `F = (1 − β)·z(C) + β·z(U)`, with z-scores taken against random faceted sets.
 β = 0 gives the most plausible combinations, β = 1 the most alien ones.
 
-## Validation (`validate.py` → `validation.json`)
+## Validation (`validate.py` → [`validation.json`](results/eval/validation.json))
 
 Fit on games released before 2023 (32k), tested on 2023–2026 releases (11.6k).
 
@@ -40,11 +79,11 @@ Fit on games released before 2023 (32k), tested on 2023–2026 releases (11.6k).
 ## Run
 
 ```
-pip install pandas pyarrow anthropic requests
+pip install -r requirements.txt
 python validate.py
-python sample.py --beta 0.5 --k 25          # -> ideas_beta0.5.json
-python decode.py ideas_beta0.5.json         # -> pitches_beta0.5.md (needs credentials)
-python decode.py ideas_beta0.5.json --dry-run
+python sample.py --beta 0.5 --k 25          # -> results/ideas/ideas_beta0.5.json
+python decode.py results/ideas/ideas_beta0.5.json   # -> results/pitches/pitches_beta0.5.md (needs credentials)
+python decode.py results/ideas/ideas_beta0.5.json --dry-run
 ```
 
 `data/games.csv` (526 MB) is not in the repo. Get it from the dataset above:
@@ -60,7 +99,8 @@ Useful knobs: `--beta`, `--floor-c` / `--floor-u` (minimum z-scores, default 1.0
 (tags too vague to be atoms).
 
 Decoder credentials: `ant auth login`, or set `ANTHROPIC_API_KEY`. The decoder enables the API's server-side
-refusal fallback (`fallbacks="default"`), so a request Opus declines is retried on another model.
+refusal fallback (`fallbacks="default"`), so a declined request is retried on another model (not for Haiku).
+`--model` picks another decoder and `--out` another file name (a bare name goes in `results/pitches/`).
 
 ## Story, mood and ambience atoms (`llm_atoms.py`)
 
@@ -82,27 +122,27 @@ Then use the same tools with `--atoms llm`:
 ```
 python validate.py --atoms llm               # held-out AUC and future-combination recovery on the trial set
 python sample.py --atoms llm --beta 0.5      # ideas over genre, mechanic, place, premise, theme, mood, ambience
-python decode.py ideas_llm_beta0.5.json
+python decode.py results/ideas/ideas_llm_beta0.5.json
 ```
 
 ### Is it better than plain Claude?
 
 ```
 python baseline.py --n 15 --mode independent     # same pitch format, no atoms
-python blind.py pitches_llm_beta0.5.md pitches_baseline_independent.md --n 15
-python coverage.py pitches_llm5_100.md pitches_baseline_batch100.md --n 95   # concept coverage
+python blind.py results/pitches/pitches_llm_beta0.5.md results/pitches/pitches_baseline_independent.md --n 15
+python coverage.py results/pitches/pitches_llm5_100.md results/pitches/pitches_baseline_batch100.md --n 95   # concept coverage
 ```
 
 `blind.py` prints a diversity score per source (Vendi score and near-duplicate share, as in the paper) and
-writes `blind_review.md`: the pitches shuffled, sources hidden, with a rating line under each. Rate them, then
-run `python blind.py --score blind_review.md`.
+writes [`blind_review.md`](results/review/blind_review.md): the pitches shuffled, sources hidden, with a rating line under each. Rate them, then
+run `python blind.py --score results/review/blind_review.md`.
 
 ### Trial results (5,008 games, December 2026)
 
 Tagging gave about 2 atoms per facet per game from a 418-atom vocabulary, across 793 atoms once Steam tags
 are included.
 
-**Validation** (`validation_llm.json`, train before 2023, test 2023 on):
+**Validation** ([`validation_llm.json`](results/eval/validation_llm.json), train before 2023, test 2023 on):
 - Coherence AUC is 0.986 vs random sets and 0.714 vs one atom swapped.
 - The top 1% of unseen combinations holds **31×** chance of the future triples. Steam tags on 44k games gave 21×.
 - The β trade-off has the same shape as with tags. Lift is 37× at β=0, 12× at β=0.5, and about 1× at β=0.7.
@@ -111,7 +151,7 @@ are included.
 
 | source | Vendi | near-dup | mean cos |
 |---|---|---|---|
-| this sampler (`pitches_llm_beta0.5.md`) | 14.7 | 0% | 0.052 |
+| this sampler ([`pitches_llm_beta0.5.md`](results/pitches/pitches_llm_beta0.5.md)) | 14.7 | 0% | 0.052 |
 | plain Opus, 15 independent calls | 13.6 | 13% | 0.115 |
 | plain Opus, one call asking for 15 | 14.8 | 0% | 0.044 |
 
@@ -123,25 +163,25 @@ They differ in kind:
   to the games and developers nearest to it.
 
 **Fewer facets.** Same β=0.5, 20 ideas each:
-- **5 facets** (genre, mechanic, premise, mood, ambience; `ideas_llm5_beta0.5.json`, `pitches_llm5_beta0.5.md`):
+- **5 facets** (genre, mechanic, premise, mood, ambience; [`ideas_llm5_beta0.5.json`](results/ideas/ideas_llm5_beta0.5.json), [`pitches_llm5_beta0.5.md`](results/pitches/pitches_llm5_beta0.5.md)):
   - The nearest real games share 3 of 5 atoms, against 2–3 of 7.
   - The pitches are tighter and need less rescuing, with no loss of diversity (Vendi 14.7, 0% near-dup).
   - This is the current default candidate.
-- **4 facets** (genre, premise, place, mood; `ideas_llm4_beta0.5.json`): reads like mad-libs, e.g. Hockey +
+- **4 facets** (genre, premise, place, mood; [`ideas_llm4_beta0.5.json`](results/ideas/ideas_llm4_beta0.5.json)): reads like mad-libs, e.g. Hockey +
   relic quest + fantasy overworld. With one slot for form, all the novelty comes from putting an odd genre
   into a stock story frame, and Musou shows up 3 times. Not decoded.
 
 ### At volume: 100 sampler ideas vs 95 from plain Opus
 
-- **Sampler:** 5 facets, β=0.5, 2,000 seeds. Output in `ideas_llm5_100.json` and `pitches_llm5_100.md`.
+- **Sampler:** 5 facets, β=0.5, 2,000 seeds. Output in [`ideas_llm5_100.json`](results/ideas/ideas_llm5_100.json) and [`pitches_llm5_100.md`](results/pitches/pitches_llm5_100.md).
 - **Plain Opus:** one conversation, 20 pitches per turn, each turn told to differ from everything above. Run with
-  `baseline.py --mode batch --n 100 --per-call 20`; output in `pitches_baseline_batch100.md`. That turn gave
+  `baseline.py --mode batch --n 100 --per-call 20`; output in [`pitches_baseline_batch100.md`](results/pitches/pitches_baseline_batch100.md). That turn gave
   95 real pitches after headers were dropped.
 
 **Word-level diversity is a tie.** Vendi/n is 0.94 for the sampler and 0.96 for plain Opus, with 0%
 near-duplicates for both. Remembering its own earlier pitches is enough for Opus to avoid repeating words.
 
-**Concept coverage favours the sampler** (`coverage.py`, `coverage.json`). The same Haiku tagger and story
+**Concept coverage favours the sampler** (`coverage.py`, [`coverage.json`](results/eval/coverage.json)). The same Haiku tagger and story
 vocabulary used for real games tags all 190 pitches. The table gives the effective number of atoms used per
 facet:
 
@@ -176,7 +216,7 @@ less of the total.
 ### Tuning: atom reuse and decoder drift
 
 **Where the repetition came from.** Selection already allowed each atom in at most 3 ideas. The repeats in
-the pitches came from the decoder, not the sampler. `python coverage.py ... --ideas ideas_llm5_100.json`
+the pitches came from the decoder, not the sampler. `python coverage.py ... --ideas results/ideas/ideas_llm5_100.json`
 reports, for each facet, how often the sampled atom survives in its pitch and which atoms Opus adds on its own:
 
 | facet | sampled atom kept | most often added by Opus |
@@ -187,8 +227,8 @@ reports, for each facet, how often the sampled atom survives in its pitch and wh
 
 `decode.py`'s prompt now makes the atoms the whole spine and names these defaults to avoid.
 
-**Measured on the first 30 ideas, old prompt vs new** (`pitches_llm5_prompt2.md`,
-`coverage_drift_before.json`, `coverage_drift_after.json`):
+**Measured on the first 30 ideas, old prompt vs new** ([`pitches_llm5_prompt2.md`](results/pitches/pitches_llm5_prompt2.md),
+[`coverage_drift_before.json`](results/eval/coverage_drift_before.json), [`coverage_drift_after.json`](results/eval/coverage_drift_after.json)):
 
 | | old prompt | new prompt |
 |---|---|---|
@@ -223,7 +263,7 @@ The 0.1 penalty is better than the hard cap on both score and breadth. `sample.p
 runners-up as `reserve` in the ideas JSON, so a strong idea left out of the selection is still there to read.
 Reserve ideas are never near-duplicates of a chosen one.
 
-The blind ratings in `blind_review.md` are the comparison that matters.
+The blind ratings in [`blind_review.md`](results/review/blind_review.md) are the comparison that matters.
 
 The current review holds 90 pitches:
 - 15 from the 7-facet sampler
@@ -234,27 +274,26 @@ The current review holds 90 pitches:
 Rebuild it with:
 
 ```
-python blind.py pitches_llm_beta0.5.md pitches_llm5_beta0.5.md pitches_llm5_prompt2.md:30     pitches_baseline_independent.md pitches_baseline_batch.md --n 15
-python translate_review.py        # optional: Spanish copy, blind_review_es.md (~$1.50-2 with Opus)
+python blind.py results/pitches/pitches_llm_beta0.5.md results/pitches/pitches_llm5_beta0.5.md results/pitches/pitches_llm5_prompt2.md:30 results/pitches/pitches_baseline_independent.md results/pitches/pitches_baseline_batch.md --n 15
+python translate_review.py        # optional: Spanish copy, results/review/blind_review_es.md (~$1.50-2 with Opus)
 ```
 
-`blind.py --score` reads either file. It now holds 60 pitches (7-facet,
-5-facet and both baselines) and is not rated yet.
+`blind.py --score` reads either file. So far 35 of the 90 have been rated, in the Spanish copy.
 
 ### LLM judges (`judge.py`)
 
 Opus 5.5 and Sonnet 5.5 judge each pitch blind to its source, using a 1–5 rubric for originality, coherence and
 appeal. Absolute scores cost about $1.50 for 90 pitches; head-to-head about $2 for 30 pairs.
 
-**Absolute scores** (`judge_absolute.json`, the 90 review pitches):
+**Absolute scores** ([`judge_absolute.json`](results/eval/judge_absolute.json), the 90 review pitches):
 - The two judges agree with each other: rank correlation 0.63–0.79.
 - They don't agree with the 35 human ratings: −0.09 to +0.27.
 - Every source scores about 4 on originality and coherence.
 - The separate-call baseline, 10 of whose 15 pitches are about bell-ringing, gets the *highest* originality
   (Opus 5.00). A judge sees one pitch at a time, so it can't notice repetition. The human reviewer did.
 
-**Head-to-head** (`judge_pairwise.json`): 30 random pairs of sampler pitches (5 facets, new prompt) against plain
-Opus at volume (`pitches_baseline_batch100.md`). Each pair is judged in both orders, which cancels the judges'
+**Head-to-head** ([`judge_pairwise.json`](results/eval/judge_pairwise.json)): 30 random pairs of sampler pitches (5 facets, new prompt) against plain
+Opus at volume ([`pitches_baseline_batch100.md`](results/pitches/pitches_baseline_batch100.md)). Each pair is judged in both orders, which cancels the judges'
 58–60% lean toward the pitch shown first. Win rate of the sampler, with 95% intervals:
 
 | judge | originality | coherence | appeal |
@@ -266,7 +305,7 @@ Both judges find plain Opus's niche, everyday-job pitches more original one pitc
 sampler's genre-grounded pitches far more appealing, with coherence about even. At β=0.5 the sampler trades
 per-pitch strangeness for appeal and breadth.
 
-**Raising β doesn't make the sampler more original** (`judge_pairwise_b0.6.json`, `judge_pairwise_b0.7.json`;
+**Raising β doesn't make the sampler more original** ([`judge_pairwise_b0.6.json`](results/eval/judge_pairwise_b0.6.json), [`judge_pairwise_b0.7.json`](results/eval/judge_pairwise_b0.7.json);
 20 pairs each against the same plain-Opus pool). Sampler win rate:
 
 | β | Opus orig | Sonnet orig | Opus coh | Sonnet coh | Opus appeal | Sonnet appeal |
@@ -320,7 +359,7 @@ Every idea in `sample.py`'s output now carries:
   novelty and the risk are. Story, mood and ambience atoms have no Steam numbers and are skipped.
 - `anchor_market` (once per file): supply, trend and hit/flop rates for the anchor on its own, as a baseline.
 
-Example (`ideas_anchor_roguelike-deckbuilder_beta0.4.json`): the anchor has 443 games, 240 of them recent
+Example ([`ideas_anchor_roguelike-deckbuilder_beta0.4.json`](results/ideas/ideas_anchor_roguelike-deckbuilder_beta0.4.json)): the anchor has 443 games, 240 of them recent
 (trend 2.3×: a crowded, growing field), and 9% of the recent ones are hits. A typical idea mixes
 proven ingredients (Pixel Graphics 109 games, Choices Matter 78) with one or two untried ones (Western 3,
 Werewolves 0, Underwater 0).
@@ -328,7 +367,7 @@ Werewolves 0, Underwater 0).
 ### Why the numbers aren't in the score
 
 Giving each atom a sales value and adding it to F looks tempting, but the per-atom table
-(`python market.py atoms`, saved as `market_atoms.csv`) shows three problems:
+(`python market.py atoms --csv results/eval/market_atoms.csv`, saved as [`market_atoms.csv`](results/eval/market_atoms.csv)) shows three problems:
 
 - **Tags follow success.** Players add tags, and they add more of them, and evaluative ones, to games that
   sold. *Great Soundtrack* has a 54% hit rate but a trend of 0.1: new games haven't had time to collect it.
@@ -357,7 +396,7 @@ scores of the game atoms it resembles. `bridge.py` tests that on story atoms, wh
 
 `facet mean` uses no text: every hidden atom gets the average row of its facet. `knn` is a similarity-weighted
 average over the 10 most similar visible atoms. `ridge` is a linear map from embedding to row. Results are in
-`bridge.json`:
+[`bridge.json`](results/eval/bridge.json):
 
 | predictor | story-form pairs (Spearman) | story-story pairs | real vs swapped 2023+ sets (AUC) |
 |---|---|---|---|
@@ -401,8 +440,8 @@ use it:
   highest. The model is asked about play, and the coherence matrix finds which known atoms go with that play.
 
 `llm+knn` and `llm+llm-form` average two predictors. Each picker makes one call per story atom (about 11
-minutes for 417 atoms), cached in `data/llm/bridge_picks.json`. Results are in `bridge.json` (no siblings
-hidden), `bridge_drop3.json` and `bridge_drop8.json`.
+minutes for 417 atoms), cached in `data/llm/bridge_picks.json`. Results are in [`bridge.json`](results/eval/bridge.json) (no siblings
+hidden), [`bridge_drop3.json`](results/eval/bridge_drop3.json) and [`bridge_drop8.json`](results/eval/bridge_drop8.json).
 
 Set-level AUC (chance 0.50, the model that saw the atoms 0.72), with story-form Spearman in brackets:
 
@@ -449,8 +488,8 @@ read on any new picker, before the full run.
 
 `--llm claude-haiku-5-5` (or any `claude-*` model) runs both pickers through the Claude API (`ant auth login`
 or `ANTHROPIC_API_KEY` first; `--effort` sets thinking depth, default medium). Answers go into the same cache
-under the model's name, and the run reports the tokens it used. Results: `bridge_haiku.json`,
-`bridge_haiku_drop3.json`, `bridge_haiku_drop8.json`. All three runs together were 1,678 calls, 3.57M input
+under the model's name, and the run reports the tokens it used. Results: [`bridge_haiku.json`](results/eval/bridge_haiku.json),
+[`bridge_haiku_drop3.json`](results/eval/bridge_haiku_drop3.json), [`bridge_haiku_drop8.json`](results/eval/bridge_haiku_drop8.json). All three runs together were 1,678 calls, 3.57M input
 and 0.68M output tokens, about $0.70.
 
 Set-level AUC, qwen → Haiku (story-form Spearman in brackets):
@@ -501,21 +540,21 @@ Each subject is bridged with Haiku, as in the hold-out test (two calls per subje
   premise as with a game premise (C −2.73 vs −2.70, U −0.580 vs −0.585, equal spreads). Mixed mode then
   gives them **10 of 20** ideas, close to their share of the pool (52 of 112).
 
-**Batch for review:** `ideas_llm_outside-only_beta0.5.json` → `pitches_llm_outside-only_beta0.5.md` (β=0.5,
+**Batch for review:** [`ideas_llm_outside-only_beta0.5.json`](results/ideas/ideas_llm_outside-only_beta0.5.json) → [`pitches_llm_outside-only_beta0.5.md`](results/pitches/pitches_llm_outside-only_beta0.5.md) (β=0.5,
 5 facets, 1,000 seeds, 20 ideas, 18 different subjects). It scores like the normal sampler (median z(C)
 1.60, z(U) 1.84). The control is a fresh normal batch with the same settings and decoder prompt, but a
-different seed so none of its ideas were in an earlier review: `ideas_llm5_control_beta0.5.json` →
-`pitches_llm5_control_beta0.5.md` (z(C) 1.83, z(U) 1.80).
+different seed so none of its ideas were in an earlier review: [`ideas_llm5_control_beta0.5.json`](results/ideas/ideas_llm5_control_beta0.5.json) →
+[`pitches_llm5_control_beta0.5.md`](results/pitches/pitches_llm5_control_beta0.5.md) (z(C) 1.83, z(U) 1.80).
 
 The question is the one the judges couldn't settle: do outside subjects buy the originality plain Opus gets
 from bell-ringing and khipu, while keeping the sampler's grounding in genres people play? Only a human reader
-can tell, so the comparison is a blind review: `blind_review_outside.md`, 15 pitches each from the outside
-batch, the control and plain Opus at volume (`pitches_baseline_batch100.md`, none of them reviewed before).
+can tell, so the comparison is a blind review: [`blind_review_outside.md`](results/review/blind_review_outside.md), 15 pitches each from the outside
+batch, the control and plain Opus at volume ([`pitches_baseline_batch100.md`](results/pitches/pitches_baseline_batch100.md), none of them reviewed before).
 
 ```
-python blind.py pitches_llm_outside-only_beta0.5.md pitches_llm5_control_beta0.5.md pitches_baseline_batch100.md --n 15 --out blind_review_outside.md
-python translate_review.py blind_review_outside.md       # optional Spanish copy
-python blind.py --score blind_review_outside.md          # after rating (or the _es file)
+python blind.py results/pitches/pitches_llm_outside-only_beta0.5.md results/pitches/pitches_llm5_control_beta0.5.md results/pitches/pitches_baseline_batch100.md --n 15 --out blind_review_outside.md
+python translate_review.py results/review/blind_review_outside.md       # optional Spanish copy
+python blind.py --score results/review/blind_review_outside.md          # after rating (or the _es file)
 ```
 
 ### Opus as the judge, set by set (`judge.py sets`)
@@ -525,11 +564,11 @@ repeating itself. `judge.py sets` gives Opus (effort high) all three sources at 
 the sources hidden behind set numbers. It runs once for each of the 6 orders of the sets, so position can't
 decide. For each set, Opus lists the patterns that recur across its pitches and the pitches whose parts don't
 fit together, and scores variety, originality, coherence and appeal from 1 to 10. Head-to-head pairs
-(`judge.py pairwise --judges opus`, 20 pairs each, both orders) back it up.
+(`judge.py pairwise --judges opus`, 20 pairs each, both orders) back it up. Results: [`judge_sets.json`](results/eval/judge_sets.json), [`judge_pairwise_outside_vs_control.json`](results/eval/judge_pairwise_outside_vs_control.json), [`judge_pairwise_outside_vs_baseline.json`](results/eval/judge_pairwise_outside_vs_baseline.json), [`judge_pairwise_control_vs_baseline.json`](results/eval/judge_pairwise_control_vs_baseline.json).
 
 ```
-python judge.py sets pitches_llm_outside-only_beta0.5.md pitches_llm5_control_beta0.5.md pitches_baseline_batch100.md
-python judge.py pairwise pitches_llm_outside-only_beta0.5.md pitches_llm5_control_beta0.5.md --pairs 20 --judges opus --out judge_pairwise_outside_vs_control.json
+python judge.py sets results/pitches/pitches_llm_outside-only_beta0.5.md results/pitches/pitches_llm5_control_beta0.5.md results/pitches/pitches_baseline_batch100.md --judge opus
+python judge.py pairwise results/pitches/pitches_llm_outside-only_beta0.5.md results/pitches/pitches_llm5_control_beta0.5.md --pairs 20 --judges opus --out results/eval/judge_pairwise_outside_vs_control.json
 ```
 
 | set judge, mean of 6 orders (sd ≤ 0.7) | variety | originality | coherence | appeal | pitches caught in a recurring pattern, per run |
@@ -574,8 +613,8 @@ decoder prompt also gained rules against the habits Opus found:
 - the look comes only from the ambience atom
 - the cheap test fits the risk
 
-Both batches were decoded again (`*_sonnet.md`). Sonnet then judged all five sets together over 10 orders,
-with each set in each position twice (`judge_sets_sonnet.json`, 722k input and 87k output tokens, about
+Both batches were decoded again ([`pitches_llm_outside-only_beta0.5_sonnet.md`](results/pitches/pitches_llm_outside-only_beta0.5_sonnet.md), [`pitches_llm5_control_beta0.5_sonnet.md`](results/pitches/pitches_llm5_control_beta0.5_sonnet.md)). Sonnet then judged all five sets together over 10 orders,
+with each set in each position twice ([`judge_sets_sonnet.json`](results/eval/judge_sets_sonnet.json), 722k input and 87k output tokens, about
 $2.30).
 
 | Sonnet set judge, mean of 10 orders (sd ≤ 0.9) | variety | originality | coherence | appeal |
@@ -599,6 +638,27 @@ $2.30).
   the highest variety (7.6, where Opus gave 5.7), so it sees repetition without scoring it. For reading
   a set as a whole, Opus is worth the cost; Sonnet is fine for pairwise comparisons and decoding.
 
+## Growing a developer's concept (`expand.py`)
+
+The sampler starts from nothing; most developers start from a concept. `expand.py` takes their brief, in their
+own words, and the Steam tags it pins down:
+
+```
+python expand.py concepts/underwater.md --anchor Underwater Voxel   # -> results/concepts/concept_underwater.md
+python expand.py concepts/underwater.md --anchor Underwater Voxel --sheet-only   # only print the data sheet
+```
+
+It builds a data sheet for the anchors from `market.py`: how their games sell, the best sellers, and which
+genres, mechanics, tones and settings sit next to them, with which pairings have hits. Sonnet 5.5 then writes
+four directions for the game twice, once with the data sheet and once from the brief alone. Each direction
+is a different answer to "what is this game?" (genre, core loop, goal). Both versions go into one file in
+random order, so the developer picks blind. Which version had the data, the sheet itself and the evidence
+behind each data-backed direction go to `concept_<name>_key.md`, which is gitignored like the review keys.
+
+First run: [`concept_underwater.md`](results/concepts/concept_underwater.md), from a brief for a voxel underwater
+game that grows spookier with depth. The blind pick hasn't been made yet, so there is no result on whether the
+data helps.
+
 ## Known limitations
 
 - **Seven-atom sets are sparse on a 5k-game trial.** Story-atom ideas reach only z(C) of about +1 to +2.7, and
@@ -609,3 +669,7 @@ $2.30).
 - **Availability is limited to Steam developers** with ≥ 3 qualifying games (3.5k). Individual designer credits
   (MobyGames) would be a better repertoire.
 - **Tags measure co-occurrence, not fun.** Treat the output as prompts for a designer, not a green light.
+
+## License
+
+MIT, see [`LICENSE`](LICENSE). The Steam dataset is MIT-licensed by its authors (linked above).

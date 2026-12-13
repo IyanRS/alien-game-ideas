@@ -20,6 +20,7 @@ import anthropic
 
 from facets import tag_to_facet
 from market import FLOP_REVIEWS, HIT_REVIEWS, RECENT_YEARS, load_market, neighbourhood, ingredients
+from paths import CONCEPTS, out_path
 
 MODEL = "claude-sonnet-5-5"
 FACET_ORDER = ["genre", "mechanic", "tone", "setting", "narrative", "aesthetic"]
@@ -162,8 +163,8 @@ def main():
     versions = [("data", with_data), ("brief only", plain)]
     rng.shuffle(versions)
     stem = re.sub(r"\W+", "-", Path(args.concept).stem).strip("-")
-    out = Path(f"concept_{stem}.md")
-    key = Path(f"concept_{stem}_key.md")
+    out = out_path(CONCEPTS, f"concept_{stem}.md")
+    key = out_path(CONCEPTS, f"concept_{stem}_key.md")
     out.write_text(
         f"# Directions for your concept\n\n> {brief.replace(chr(10), chr(10) + '> ')}\n\n"
         "Two versions, four directions each, in random order. Read both, then pick the version you would rather "

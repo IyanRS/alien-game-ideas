@@ -1,7 +1,7 @@
 """Concept coverage: tag pitches with the same story-atom vocabulary and tagger used for real games
 (llm_atoms.py), then compare how much of each facet's space every source covers.
 
-    python coverage.py pitches_llm5_100.md pitches_baseline_batch100.md --n 95
+    python coverage.py results/pitches/pitches_llm5_100.md results/pitches/pitches_baseline_batch100.md --n 95
 
 Text diversity (blind.py) only sees words. This sees concepts: two pitches about different bells in
 different villages share no words but the same place, mood and premise. For each facet it reports the number of
@@ -18,6 +18,7 @@ from pathlib import Path
 
 from blind import pitches
 from llm_atoms import LLM_DIR, client, tag_params, tag_schema, tag_system
+from paths import EVAL
 
 
 def tag_file(path, vocab):
@@ -50,7 +51,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("files", nargs="+")
     ap.add_argument("--n", type=int, default=None, help="compare the first n pitches of each file")
-    ap.add_argument("--out", default="coverage.json")
+    ap.add_argument("--out", default=str(EVAL / "coverage.json"))
     ap.add_argument("--ideas", default=None,
                     help="the ideas JSON the first file was decoded from: also report decoder drift, i.e. how often "
                          "each sampled atom survives in its pitch and which atoms the decoder adds on its own")
@@ -91,6 +92,7 @@ def main():
             added = Counter(x for a, got in pairs for x in got if x != a).most_common(3)
             report["drift"][facet] = {"kept": round(kept, 2), "added": added}
             print(f"  {facet:10} {kept:5.0%}   {added}")
+    Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     Path(args.out).write_text(json.dumps(report, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"-> {args.out}")
 
